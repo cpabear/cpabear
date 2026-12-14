@@ -11,6 +11,9 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **A roomier Ask AI.** On a computer, drag the left edge of the Ask AI panel to make it wider or narrower; it keeps the width you choose, and a double-click on the edge sets it back. Its questions and answers are now in the same sans-serif type as the rest of the panel, a little larger. Suggested questions sit under a "Suggested questions" heading.
+- **Ask AI under your answer.** The suggested questions for a multiple-choice question now sit under the explanation of the choice you picked, with "Ask your own question" after them. While the Ask AI panel is open, the question's Ask AI buttons close it.
+- **Ask AI without the page.** The label above Ask AI's message box, which names the question or section it reads first, has an x that takes that context away, so your next question goes without it. Undo puts it back.
 - **Practice sets.** Each chapter now has a practice set: more multiple-choice questions on the chapter, kept apart from the book and grouped by the chapter's sections, each group with a link to the section it tests. Find them on each section's practice page, beside the chapters' review sets. Ask AI works on them as in the chapters, with ready answers to their suggested questions. The sets hold 3,000 questions in all.
 - **Memory aids only where they exist.** Ask AI offers "Help me remember this rule" only on a question whose rule has a well-known memory aid, one that review courses and textbooks commonly teach, and its answer teaches that aid.
 - **Corrected: going concern in a review report, and donated scholarship funds.** Checking the book against new task-based simulations turned up two rules it had wrong in places:

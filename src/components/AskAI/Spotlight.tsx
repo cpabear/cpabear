@@ -136,7 +136,12 @@ export default function Spotlight(): React.JSX.Element | null {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         setEdge(panelEdge());
-        setCurrent(spot(currentView(), getAskState().question?.id ?? null, chapterOutline));
+        // With the context taken away (removeContext), Ask AI reads none
+        // of the page, so nothing is lit.
+        const ask = getAskState();
+        setCurrent(
+          ask.contextOff ? null : spot(currentView(), ask.question?.id ?? null, chapterOutline),
+        );
       });
     };
     update();

@@ -102,14 +102,18 @@ let release: (() => void) | null = null;
  * line has gone and scrolls by the difference, before the frame is drawn, so
  * the text never seems to move. The reader scrolling ends it. Desktop only:
  * on phones the panel is a sheet over the page, which keeps its layout.
+ *
+ * With `untilDone`, as while the reader drags the panel's edge, the hold
+ * lasts until the function it returns is called, and HOLD_MS after.
  */
-export function holdReadingPlace(): void {
+export function holdReadingPlace(options: { untilDone?: boolean } = {}): () => void {
+  const none = () => {};
   release?.();
-  if (!window.matchMedia("(min-width: 997px)").matches) return;
+  if (!window.matchMedia("(min-width: 997px)").matches) return none;
   // At the top of the chapter, the top is the place.
-  if (window.scrollY < 1) return;
+  if (window.scrollY < 1) return none;
   const chapter = document.querySelector("article .markdown");
-  if (!chapter) return;
+  if (!chapter) return none;
   const y = readingLine();
   // Text near the line's start, or further along where the start is a
   // control, such as a practice question's choices.
@@ -120,9 +124,9 @@ export function holdReadingPlace(): void {
       null,
     ) ?? blockAt(chapter, y);
   const top = measure();
-  if (top === null) return;
+  if (top === null) return none;
 
-  const started = performance.now();
+  let deadline = options.untilDone ? Infinity : performance.now() + HOLD_MS;
   const events = scrollEvents;
   events?.disable();
   let frame = 0;
@@ -145,7 +149,7 @@ export function holdReadingPlace(): void {
     }
     const by = now - top;
     if (Math.abs(by) >= 0.5) window.scrollTo({ top: window.scrollY + by, behavior: "instant" });
-    if (performance.now() - started < HOLD_MS) {
+    if (performance.now() < deadline) {
       frame = requestAnimationFrame(step);
       return;
     }
@@ -156,4 +160,7 @@ export function holdReadingPlace(): void {
     });
   };
   frame = requestAnimationFrame(step);
+  return () => {
+    if (release === end) deadline = performance.now() + HOLD_MS;
+  };
 }

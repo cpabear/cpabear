@@ -547,9 +547,9 @@
   outline-offset: 1px;
 }
 
-/* Under the reader's answer: Try again, and in the Ask AI trial
-   (AskMore.tsx) Ask AI beside it. The negative left margin lines the first
-   icon up with the explanation's text. */
+/* Under the reader's answer: Try again, and Ask AI beside it (AskMore.tsx).
+   The negative left margin lines the first icon up with the explanation's
+   text. */
 .answerActions {
   display: flex;
   flex-wrap: wrap;
@@ -562,8 +562,9 @@
   margin: 0;
 }
 
-/* The Ask AI trial (AskMore.tsx). Ask AI beside Try again: a text button
-   like it, in the link color, which underlines on hover. */
+/* Ask AI beside Try again: a text button like it, in the text color, which
+   moves a little toward the quiet gray on hover, as Try again does. The
+   answer's green or red fill would clash with the link color. */
 .askInline {
   display: flex;
   width: fit-content;
@@ -573,69 +574,41 @@
   border: none;
   border-radius: 6px;
   background: transparent;
-  color: var(--cpab-link-on-fill);
+  color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
   font-size: 1em;
   font-weight: 500;
   line-height: 1.5;
   cursor: pointer;
+  transition: color 0.12s;
 }
 
-.askInline svg,
-.askFilled svg {
+.askInline svg {
   width: 1em;
   height: 1em;
   flex-shrink: 0;
 }
 
 .askInline:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--cpab-link-accent);
-  text-underline-offset: 3px;
+  color: color-mix(in srgb, var(--mc-text) 70%, var(--mc-text-quiet));
 }
 
-/* Ask AI after the overall explanation: a pill in the link accent with
-   near-black text, like Ask AI's send button. */
-.askEnd {
-  margin-top: 1.25em;
-}
-
-.askFilled {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0.45em 1em;
-  border: none;
-  border-radius: 999px;
-  background: var(--cpab-link-accent);
-  color: var(--cpab-on-green);
-  font-family: var(--ifm-font-family-base);
-  font-size: 1em;
-  font-weight: 500;
-  line-height: 1.5;
-  cursor: pointer;
-  transition: filter 0.12s;
-}
-
-.askFilled:hover {
-  filter: brightness(1.08);
-}
-
-/* Suggested questions: after the overall explanation, under a label in
-   the link color; or under the reader's answer, the list alone. Each is a
-   text button in the link color, after an arrow, that takes a faint wash of
-   its own color on hover, so it works on the page and on an answer's
-   fill alike. */
+/* Suggested questions, under the reader's answer after its explanation,
+   under a label, then "Ask your own question". All in the text color, so
+   they sit on the answer's green or red fill: each a text button after an
+   arrow, that takes a faint wash of its own color on hover. One already
+   asked in this chat is gray. */
 .askPresets {
-  margin-top: 1.5em;
+  margin: 12px 0 2px;
 }
 
 .askPresetsLabel {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-bottom: 4px;
-  color: var(--ifm-color-primary);
+  margin-bottom: 2px;
+  color: var(--mc-text);
+  font-family: var(--ifm-font-family-base);
   font-size: 0.9286em; /* 13px */
   font-weight: 600;
 }
@@ -644,10 +617,6 @@
   width: 1.077em;
   height: 1.077em;
   flex-shrink: 0;
-}
-
-.askPresetsAnswer {
-  margin: 8px 0 2px;
 }
 
 .askPresetList {
@@ -669,7 +638,7 @@
   border: none;
   border-radius: 6px;
   background: transparent;
-  color: var(--ifm-color-primary);
+  color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
   font-size: 1em;
   font-weight: 500;
@@ -677,10 +646,6 @@
   text-align: left;
   cursor: pointer;
   transition: background-color 0.12s;
-}
-
-.askPresetsAnswer .askPreset {
-  color: var(--cpab-link-on-fill);
 }
 
 .askPreset:hover:not(:disabled) {
@@ -692,14 +657,9 @@
   opacity: 0.6;
 }
 
-.askPreset[data-used],
-.askPreset[data-own] {
+.askPreset[data-used] {
   color: var(--mc-text-quiet);
   font-weight: 400;
-}
-
-.askPreset[data-own]:hover {
-  color: var(--mc-text);
 }
 
 .askPresetIcon {
@@ -710,7 +670,6 @@
 }
 
 .askInline:focus-visible,
-.askFilled:focus-visible,
 .askPreset:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 1px;

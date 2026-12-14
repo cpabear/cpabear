@@ -986,6 +986,8 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
    which Infima leaves transparent in light mode. */
 :root {
   --cpab-page-background: #ffffff;
+  /* The panel's default width. The reader can drag its edge wider or
+     narrower, which sets this inline on <html> (AskAI/width.ts). */
   --ask-ai-width: clamp(22rem, 32vw, 28rem);
   /* Beside the open panel, the docs sidebar folds into a rail this wide
      when the chapter would have too little room
@@ -995,6 +997,14 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 [data-theme="dark"] {
   --cpab-page-background: var(--ifm-background-color);
+}
+
+/* While the reader drags the Ask AI panel's edge (width.ts), the pointer
+   keeps the resize cursor wherever it goes, and nothing gets selected. */
+html[data-ask-ai-resizing],
+html[data-ask-ai-resizing] * {
+  cursor: col-resize !important;
+  user-select: none !important;
 }
 
 /* Turned off in the reader settings: every way into Ask AI is hidden. */
