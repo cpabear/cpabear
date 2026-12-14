@@ -293,13 +293,14 @@ h6 {
   stroke: currentColor;
 }
 
-/* Chapter text size. The base is 17px on every screen. Readers can scale it
-   from 90% to 150% with the text size slider in the navbar
-   (src/components/ReaderSettings), which sets --cpab-text-scale inline on <html>.
-   Only chapter content scales: its text, headings, and components sized in
-   em. The navbar, sidebar, and table of contents keep their sizes. */
+/* Chapter text size. The base is 18.7px on every screen, 10% above the
+   17px the book started with. Headings keep Infima's sizes, except h4 (see
+   below). Readers can scale it from 90% to 150% with the text size slider in the navbar
+   (src/components/ReaderSettings), which sets --cpab-text-scale inline on
+   <html>. Only chapter content scales: its text, headings, and components
+   sized in em. The navbar, sidebar, and table of contents keep their sizes. */
 :root {
-  --cpab-text-base: 1.0625rem;
+  --cpab-text-base: 1.16875rem;
   --cpab-text-scale: 1;
 }
 
@@ -512,10 +513,10 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
 }
 
-/* Infima's h4 is 1rem, smaller than the 17px body text; 19px keeps it a step
-   above the text and below the 24px h3. */
+/* Infima's h4 is 1rem, smaller than the 18.7px body text; 21px keeps it a
+   step above the text and below the 24px h3. */
 .markdown h4 {
-  --ifm-h4-font-size: 1.1875rem;
+  --ifm-h4-font-size: 1.3125rem;
   font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
 }
 
@@ -866,7 +867,7 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 .pagination-nav__label {
   font-family: var(--cpab-font-body);
-  font-size: var(--cpab-text-base); /* body text size: 17px */
+  font-size: 1.0625rem; /* 17px: navigation, which keeps its size */
   font-weight: 500;
   line-height: 1.35;
 }

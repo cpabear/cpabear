@@ -1,7 +1,7 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
    page background, with the spotlight's bar along its left edge on desktop
    (Spotlight.tsx) in place of a border, and Inter throughout, with the
-   reader's messages and the answers at 16px. Fills are kept for
+   reader's messages and the answers at 17.6px. Fills are kept for
    the few things a reader acts on (the message box, the reader's own
    messages, and chips), and are soft grays with no borders. Answer text
    follows the reader's text size. */
@@ -238,7 +238,7 @@
 
 .lead {
   margin: 0 0 1rem;
-  font-size: 0.875rem;
+  font-size: 0.9625rem;
   line-height: 1.55;
   color: var(--ifm-color-emphasis-800);
 }
@@ -328,7 +328,7 @@
   background: transparent;
   color: var(--ifm-color-primary);
   font: inherit;
-  font-size: 0.875rem;
+  font-size: 0.9625rem;
   font-weight: 500;
   line-height: 1.4;
   text-align: left;
@@ -380,7 +380,7 @@
   padding: 0.5rem 0.85rem;
   border-radius: 14px;
   background: var(--ifm-color-emphasis-100);
-  font-size: calc(1rem * var(--cpab-text-scale, 1));
+  font-size: calc(1.1rem * var(--cpab-text-scale, 1));
   line-height: 1.5;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -418,15 +418,15 @@
   overflow: hidden;
 }
 
-/* An answer is in Inter, like the rest of the panel, at 16px, scaled with
-   the reader's text size. */
+/* An answer is in Inter, like the rest of the panel, at 17.6px (10% above
+   16px), scaled with the reader's text size. */
 .answerTurn {
   min-width: 0;
 }
 
 .answer {
   font-family: var(--ifm-font-family-base);
-  font-size: calc(1rem * var(--cpab-text-scale, 1));
+  font-size: calc(1.1rem * var(--cpab-text-scale, 1));
   line-height: 1.6;
   letter-spacing: var(--ifm-letter-spacing-base);
   overflow-wrap: break-word;
@@ -894,7 +894,7 @@
   background: transparent;
   color: var(--ifm-font-color-base);
   font: inherit;
-  font-size: 1rem;
+  font-size: 1.1rem;
   line-height: 1.4;
   resize: none;
 }
@@ -1129,7 +1129,7 @@
 
 /* Bigger text on phones keeps the browser from zooming into the box. */
 .sheet .input {
-  font-size: 1rem;
+  font-size: 1.1rem;
 }
 
 /* Over each list of suggested questions: a small heading in sentence case,

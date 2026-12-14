@@ -461,15 +461,25 @@
   color: #006e30;
 }
 
+/* Each choice's explanation: no card, only a bar on its left (in the right
+   or wrong accent on a verdict row), so it sits on the row's own fill. */
 .choiceExplanation {
   margin-top: 8px;
-  padding: 8px 10px;
+  padding: 2px 0 2px 12px;
   border-left: 3px solid var(--mc-border);
-  background: var(--mc-bg-subtle);
-  border-radius: 4px;
   font-size: 0.9643em; /* 13.5px */
   line-height: 1.6;
   color: #374151;
+}
+
+/* On phones, the explanation starts under the radio rather than the
+   choice's text, so the row's padding is its margin on both sides. The
+   radio's slot is 1.2857em of the choice's text, which is 1.3333em of the
+   explanation's, plus the 10px gap. */
+@media (max-width: 996px) {
+  .choiceExplanation {
+    margin-left: calc(-1.3333em - 10px);
+  }
 }
 
 .choiceExplanation p {
@@ -477,9 +487,18 @@
 }
 
 /* The verdict on the picked choice's explanation: its first line, in the
-   book's right or wrong color. */
-.verdict {
+   book's right or wrong color, with Try again (or Reset question) at the
+   right of the line. */
+.verdictRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 8px;
   margin: 0 0 4px;
+}
+
+.verdict {
   font-weight: 600;
 }
 
@@ -495,16 +514,17 @@
   margin-bottom: 0;
 }
 
-/* "Try again", or "Reset question" after a right answer, at the end of the
-   picked choice's explanation: a text button in the text color with no
-   border or fill, which moves a little toward the quiet gray on hover. The negative left margin lines its icon up with
-   the explanation's text. */
+/* "Try again", or "Reset question" after a right answer, at the right of
+   the verdict's line: a text button in the text color with no border or
+   fill, which moves a little toward the quiet gray on hover. The negative
+   margins keep the line's height and line its label up with the
+   explanation's right edge. */
 .retryBtn {
   display: flex;
   width: fit-content;
   align-items: center;
   gap: 5px;
-  margin: 4px 0 -3px -8px;
+  margin: -3px -8px -3px 0;
   padding: 3px 8px;
   border: none;
   border-radius: 6px;
@@ -547,52 +567,6 @@
   outline-offset: 1px;
 }
 
-/* Under the reader's answer: Try again, and Ask AI beside it (AskMore.tsx).
-   The negative left margin lines the first icon up with the explanation's
-   text. */
-.answerActions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 2px 4px;
-  margin: 4px 0 -3px -8px;
-}
-
-.answerActions .retryBtn {
-  margin: 0;
-}
-
-/* Ask AI beside Try again: a text button like it, in the text color, which
-   moves a little toward the quiet gray on hover, as Try again does. The
-   answer's green or red fill would clash with the link color. */
-.askInline {
-  display: flex;
-  width: fit-content;
-  align-items: center;
-  gap: 5px;
-  padding: 3px 8px;
-  border: none;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--mc-text);
-  font-family: var(--ifm-font-family-base);
-  font-size: 1em;
-  font-weight: 500;
-  line-height: 1.5;
-  cursor: pointer;
-  transition: color 0.12s;
-}
-
-.askInline svg {
-  width: 1em;
-  height: 1em;
-  flex-shrink: 0;
-}
-
-.askInline:hover {
-  color: color-mix(in srgb, var(--mc-text) 70%, var(--mc-text-quiet));
-}
-
 /* Suggested questions, under the reader's answer after its explanation,
    under a label, then "Ask your own question". All in the text color, so
    they sit on the answer's green or red fill: each a text button after an
@@ -606,7 +580,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-bottom: 2px;
+  margin-bottom: 6px;
   color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
   font-size: 0.9286em; /* 13px */
@@ -669,7 +643,6 @@
   flex-shrink: 0;
 }
 
-.askInline:focus-visible,
 .askPreset:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 1px;
@@ -690,12 +663,10 @@
 .choice[data-verdict="correct-selected"] .choiceExplanation,
 .choice[data-verdict="correct-missed"] .choiceExplanation {
   border-left-color: var(--cpab-right-accent);
-  background: #ffffff;
 }
 
 .choice[data-verdict="wrong-selected"] .choiceExplanation {
   border-left-color: var(--cpab-wrong-accent);
-  background: #ffffff;
 }
 
 /* In light mode, code inside green and red choice rows gets a tinted
@@ -812,23 +783,6 @@
 :global([data-theme="dark"]) .bodyMd pre code,
 :global([data-theme="dark"]) .choiceLabel pre code {
   background: transparent;
-}
-
-/* Explanation boxes in verdict rows use white in light mode; in dark mode
-   they take a translucent tint of the row color. */
-:global([data-theme="dark"])
-  .choice[data-verdict="correct-selected"]
-  .choiceExplanation,
-:global([data-theme="dark"])
-  .choice[data-verdict="correct-missed"]
-  .choiceExplanation {
-  background: color-mix(in srgb, var(--cpab-right-solid) 8%, transparent);
-}
-
-:global([data-theme="dark"])
-  .choice[data-verdict="wrong-selected"]
-  .choiceExplanation {
-  background: color-mix(in srgb, var(--cpab-wrong-solid) 8%, transparent);
 }
 
 /* Marks: the missed right answer's circle is a translucent green. (The

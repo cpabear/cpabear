@@ -6,7 +6,6 @@ import {
   ASK_AI_NAME,
   askAboutQuestion,
   askPreset,
-  closeAskAI,
   getAskState,
   useAskAI,
   usedKey,
@@ -16,40 +15,12 @@ import styles from "./styles.module.css";
 
 /**
  * Ways into Ask AI from a multiple-choice question once the reader has
- * answered, besides the button at the right of its label line. Under the
- * reader's own answer, after its explanation: the question's suggested
- * questions and "Ask your own question" under an "Ask AI about ..." label,
- * then Ask AI beside Try again. All in the text color, not the link color,
- * so they sit on the answer's green or red fill.
+ * answered, besides the button at the right of its label line (which also
+ * closes the panel while it is open). Under the reader's own answer, after
+ * its explanation: the question's suggested questions and "Ask your own
+ * question" under an "Ask AI about ..." label. All in the text color, not
+ * the link color, so they sit on the answer's green or red fill.
  */
-
-/** Ask AI beside Try again: opens the panel about the question, or closes
- *  it when it is open, like the button on the label line. */
-export function AskAIInline({
-  question,
-}: {
-  question: QuestionAttachment;
-}): React.JSX.Element {
-  const { open } = useAskAI();
-  return (
-    <button
-      type="button"
-      className={styles.askInline}
-      onClick={(event) => {
-        event.stopPropagation();
-        if (getAskState().open) closeAskAI();
-        else askAboutQuestion(question);
-      }}
-      title={open ? `Close ${ASK_AI_NAME}` : `${ASK_AI_NAME} about ${question.label}`}
-      aria-expanded={open}
-      aria-controls="ask-ai-panel"
-      data-ask-ai-control=""
-    >
-      <Sparkles aria-hidden />
-      {ASK_AI_NAME}
-    </button>
-  );
-}
 
 /** Opens Ask AI about the question and asks one of its suggested
  *  questions. A reader who is not signed in reads its saved answer, within

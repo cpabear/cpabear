@@ -11,7 +11,7 @@ import React, {
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import { reportAnswer } from "@site/src/components/AskAI/store";
-import { AskAIInline, InlinePresets } from "./AskMore";
+import { InlinePresets } from "./AskMore";
 import styles from "./styles.module.css";
 
 /**
@@ -265,28 +265,21 @@ export default function MultipleChoice({
                     <div id={labelId} className={styles.choiceLabel}>
                       {option.label}
                     </div>
-                    {/* The picked choice's explanation opens with the verdict.
-                        role="status" announces it to screen readers. */}
+                    {/* The picked choice's explanation opens with the verdict,
+                        and a way to answer again at the right of its line.
+                        role="status" announces the verdict to screen
+                        readers. */}
                     {submitted && (option.note || isSelected) ? (
                       <div className={styles.choiceExplanation}>
                         {isSelected ? (
-                          <div
-                            className={styles.verdict}
-                            data-state={option.correct ? "pass" : "fail"}
-                            role="status"
-                          >
-                            {option.correct ? "Correct!" : "Not quite"}
-                          </div>
-                        ) : null}
-                        {option.note}
-                        {/* Under the reader's own answer, where they finish
-                            reading: the suggested questions for Ask AI, then
-                            a way to answer again, and Ask AI. */}
-                        {isSelected && question ? (
-                          <InlinePresets question={question} />
-                        ) : null}
-                        {isSelected ? (
-                          <div className={styles.answerActions}>
+                          <div className={styles.verdictRow}>
+                            <div
+                              className={styles.verdict}
+                              data-state={option.correct ? "pass" : "fail"}
+                              role="status"
+                            >
+                              {option.correct ? "Correct!" : "Not quite"}
+                            </div>
                             <button
                               type="button"
                               className={styles.retryBtn}
@@ -298,10 +291,13 @@ export default function MultipleChoice({
                               <RotateCcw aria-hidden />
                               {option.correct ? "Reset question" : "Try again"}
                             </button>
-                            {question ? (
-                              <AskAIInline question={question} />
-                            ) : null}
                           </div>
+                        ) : null}
+                        {option.note}
+                        {/* Under the reader's own answer, where they finish
+                            reading: the suggested questions for Ask AI. */}
+                        {isSelected && question ? (
+                          <InlinePresets question={question} />
                         ) : null}
                       </div>
                     ) : null}
