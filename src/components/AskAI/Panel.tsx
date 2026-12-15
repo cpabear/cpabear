@@ -29,7 +29,7 @@ import {
   Undo2,
   X,
 } from "lucide-react";
-import WavingBear from "@site/brand/bears/bear-244-waving.svg";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import Answer from "./Answer";
 import { holdReadingPlace } from "./keepPlace";
 import { resetAskWidth, setAskWidth, widthLimits } from "./width";
@@ -77,6 +77,14 @@ import styles from "./panel.module.css";
 // sheet, like the reader settings. Both hold the same chat.
 
 const PHONE_QUERY = "(max-width: 996px)";
+
+// A polar bear gazing into a crystal ball (static/img/ask-ai), a 3D render
+// in the style of the home page's bears, under the intro before the first
+// question.
+function IntroBear() {
+  const src = useBaseUrl("/img/ask-ai/bear-crystal-ball.webp");
+  return <img src={src} alt="" width={194} height={256} />;
+}
 
 function useIsPhone(): boolean {
   return useSyncExternalStore(
@@ -400,11 +408,12 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
     }
   }, [phone, s.open, s.focusRequest]);
 
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
   return (
     <div className={styles.chat}>
       <header className={styles.header}>
         <Title className={styles.title}>
-          <Sparkles aria-hidden="true" />
+          <img className={styles.titleHat} src={hat} alt="" width={64} height={60} />
           {ASK_AI_NAME}
         </Title>
         <div className={styles.headerActions}>
@@ -782,7 +791,7 @@ function Conversation({
               />
             ) : null}
             <div className={styles.introArt} aria-hidden="true">
-              <WavingBear />
+              <IntroBear />
             </div>
           </div>
         ) : (

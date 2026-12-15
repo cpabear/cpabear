@@ -262,17 +262,35 @@ export default function MultipleChoice({
                     ) : null}
                   </span>
                   <div className={styles.choiceContent}>
-                    <div id={labelId} className={styles.choiceLabel}>
-                      {option.label}
+                    {/* On the picked choice, a way to answer again sits in
+                        the top right corner of its row, beside the choice. */}
+                    <div className={styles.choiceLabelRow}>
+                      <div id={labelId} className={styles.choiceLabel}>
+                        {option.label}
+                      </div>
+                      {submitted && isSelected ? (
+                        <button
+                          type="button"
+                          className={styles.retryBtn}
+                          onClick={(event) => {
+                            event.stopPropagation();
+                            retry();
+                          }}
+                        >
+                          <RotateCcw aria-hidden />
+                          {option.correct ? "Reset question" : "Try again"}
+                        </button>
+                      ) : null}
                     </div>
-                    {/* The picked choice's explanation opens with the verdict,
-                        and a way to answer again at the right of its line.
-                        role="status" announces the verdict to screen
+                    {/* The picked choice's explanation opens with the
+                        verdict. role="status" announces it to screen
                         readers. */}
                     {submitted && (option.note || isSelected) ? (
                       <div className={styles.choiceExplanation}>
-                        {isSelected ? (
-                          <div className={styles.verdictRow}>
+                        {/* The verdict and the explanation carry the bar;
+                            the suggested questions below it do not. */}
+                        <div className={styles.choiceExplanationText}>
+                          {isSelected ? (
                             <div
                               className={styles.verdict}
                               data-state={option.correct ? "pass" : "fail"}
@@ -280,20 +298,9 @@ export default function MultipleChoice({
                             >
                               {option.correct ? "Correct!" : "Not quite"}
                             </div>
-                            <button
-                              type="button"
-                              className={styles.retryBtn}
-                              onClick={(event) => {
-                                event.stopPropagation();
-                                retry();
-                              }}
-                            >
-                              <RotateCcw aria-hidden />
-                              {option.correct ? "Reset question" : "Try again"}
-                            </button>
-                          </div>
-                        ) : null}
-                        {option.note}
+                          ) : null}
+                          {option.note}
+                        </div>
                         {/* Under the reader's own answer, where they finish
                             reading: the suggested questions for Ask AI. */}
                         {isSelected && question ? (

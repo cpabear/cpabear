@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import { isCalculation } from "@site/src/components/AskAI/page";
 import { presetsFor, FIRST_PRESETS } from "@site/src/components/AskAI/presets";
 import {
@@ -46,10 +47,11 @@ export function InlinePresets({
   useEffect(() => setCalculation(isCalculation(question.id)), [question.id]);
   const presets = presetsFor({ question: question.id, calculation }).slice(0, FIRST_PRESETS);
   const attached = { ...question, calculation };
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
   return (
     <div className={styles.askPresets} data-ask-ai-control="">
       <div className={styles.askPresetsLabel} aria-hidden="true">
-        <Sparkles aria-hidden />
+        <img className={styles.askPresetsHat} src={hat} alt="" width={64} height={60} />
         {ASK_AI_NAME} about {question.label}
       </div>
       <ul className={styles.askPresetList} aria-label={`${ASK_AI_NAME} about ${question.label}`}>

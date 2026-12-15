@@ -18,7 +18,7 @@ import styles from "./styles.module.css";
 // whether Ask AI's buttons show. On desktop they open in a small panel under the button; on phones, in a
 // bottom sheet (Base UI's Drawer) that swipes down to close.
 //
-// Text size is a slider with thirteen stops, 5% apart, from 90% to 150%. The
+// Text size is a slider with thirteen stops, 5% apart, from 80% to 140%. The
 // choice is stored in localStorage and applied as the --cpab-text-scale
 // custom property on <html>, which src/css/custom.css uses to size chapter
 // text.
@@ -41,9 +41,9 @@ const SCALE_PROPERTY = "--cpab-text-scale";
 const PHONE_QUERY = "(max-width: 996px)";
 
 const STOPS = [
-  0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5,
+  0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4,
 ];
-const DEFAULT_INDEX = 2;
+const DEFAULT_INDEX = 4;
 
 // Values saved by the earlier four-preset control
 const LEGACY_VALUES: Record<string, number> = {

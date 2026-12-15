@@ -301,15 +301,16 @@
   cursor: default;
 }
 
-/* Post-submit verdicts. */
+/* Post-submit verdicts: a soft wash of the palette's right and wrong
+   fills, so the row reads as green or red without shouting. */
 .choice[data-verdict="correct-selected"],
 .choice[data-verdict="correct-missed"] {
-  background: var(--cpab-right-fill);
+  background: color-mix(in srgb, var(--cpab-right-fill) 55%, var(--ifm-background-color));
   box-shadow: none;
 }
 
 .choice[data-verdict="wrong-selected"] {
-  background: var(--cpab-wrong-fill);
+  background: color-mix(in srgb, var(--cpab-wrong-fill) 55%, var(--ifm-background-color));
   box-shadow: none;
 }
 
@@ -355,6 +356,13 @@
 /* Once answered, the rings of the choices that get no mark fade back. */
 .choice[data-locked="true"][data-verdict="neutral"] .choiceInput {
   opacity: 0.6;
+}
+
+/* The choice, with Try again beside it on the picked row. */
+.choiceLabelRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
 }
 
 .choiceLabel {
@@ -461,25 +469,42 @@
   color: #006e30;
 }
 
-/* Each choice's explanation: no card, only a bar on its left (in the right
-   or wrong accent on a verdict row), so it sits on the row's own fill. */
+/* Each choice's explanation: no card, only a 2px bar on its left (in the
+   right or wrong accent on a verdict row), so it sits on the row's own
+   fill. The bar runs down from the middle of the radio beside the verdict
+   and the explanation, and the text lines up with the choice's. The
+   radio's slot is 1.2857em of the choice's text, which is 1.3333em of the
+   explanation's, and the 10px gap follows it, so the slot's middle is
+   0.6667em + 10px to the left of the text. */
 .choiceExplanation {
+  --mc-bar: var(--mc-border);
   margin-top: 8px;
-  padding: 2px 0 2px 12px;
-  border-left: 3px solid var(--mc-border);
   font-size: 0.9643em; /* 13.5px */
   line-height: 1.6;
   color: #374151;
 }
 
-/* On phones, the explanation starts under the radio rather than the
-   choice's text, so the row's padding is its margin on both sides. The
-   radio's slot is 1.2857em of the choice's text, which is 1.3333em of the
-   explanation's, plus the 10px gap. */
-@media (max-width: 996px) {
-  .choiceExplanation {
-    margin-left: calc(-1.3333em - 10px);
-  }
+.choiceExplanationText {
+  position: relative;
+  padding: 2px 0;
+}
+
+.choiceExplanationText::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-0.6667em - 11px);
+  width: 2px;
+  background: var(--mc-bar);
+}
+
+/* On the picked choice, the suggested questions follow the explanation,
+   and the bar stops short of them, fading out into the space above their
+   label. */
+.choice[data-verdict$="-selected"] .choiceExplanationText::before {
+  bottom: -14px;
+  background: linear-gradient(to bottom, var(--mc-bar) calc(100% - 28px), transparent);
 }
 
 .choiceExplanation p {
@@ -487,18 +512,9 @@
 }
 
 /* The verdict on the picked choice's explanation: its first line, in the
-   book's right or wrong color, with Try again (or Reset question) at the
-   right of the line. */
-.verdictRow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0 8px;
-  margin: 0 0 4px;
-}
-
+   book's right or wrong color. */
 .verdict {
+  margin: 0 0 4px;
   font-weight: 600;
 }
 
@@ -514,16 +530,18 @@
   margin-bottom: 0;
 }
 
-/* "Try again", or "Reset question" after a right answer, at the right of
-   the verdict's line: a text button in the text color with no border or
-   fill, which moves a little toward the quiet gray on hover. The negative
-   margins keep the line's height and line its label up with the
-   explanation's right edge. */
+/* "Try again", or "Reset question" after a right answer, in the top right
+   corner of the picked choice's row, on the baseline of the choice's first
+   line: a small text button in the text color with no border or fill,
+   which moves a little toward the quiet gray on hover. The negative
+   margins keep the line's height and line its label up with the row's
+   padding. */
 .retryBtn {
   display: flex;
+  flex-shrink: 0;
   width: fit-content;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   margin: -3px -8px -3px 0;
   padding: 3px 8px;
   border: none;
@@ -531,7 +549,7 @@
   background: transparent;
   color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
-  font-size: 1em;
+  font-size: 0.8571em; /* 12px */
   font-weight: 500;
   line-height: 1.5;
   cursor: pointer;
@@ -573,23 +591,27 @@
    arrow, that takes a faint wash of its own color on hover. One already
    asked in this chat is gray. */
 .askPresets {
-  margin: 12px 0 2px;
+  margin: 24px 0 2px;
 }
 
 .askPresetsLabel {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-bottom: 6px;
+  margin-bottom: 12px;
   color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
   font-size: 0.9286em; /* 13px */
   font-weight: 600;
 }
 
-.askPresetsLabel svg {
-  width: 1.077em;
-  height: 1.077em;
+/* The logo bear's hat, a 3D render in neutral grays
+   (static/img/ask-ai/hat.webp, 64 by 60 pixels, about twice its largest size),
+   so it reads on the green and red rows in both color modes. */
+.askPresetsHat {
+  width: 1.15em;
+  margin-right: 3px;
+  height: auto;
   flex-shrink: 0;
 }
 
@@ -615,15 +637,26 @@
   color: var(--mc-text);
   font-family: var(--ifm-font-family-base);
   font-size: 1em;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.5;
   text-align: left;
   cursor: pointer;
-  transition: background-color 0.12s;
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
 }
 
-.askPreset:hover:not(:disabled) {
-  background: color-mix(in srgb, currentColor 9%, transparent);
+/* No fill on hover: the question slides 3px to the right and its text
+   moves partway to the quiet gray, as Try again's does. */
+.askPreset:hover:not(:disabled):not([data-used]) {
+  color: color-mix(in srgb, var(--mc-text) 60%, var(--mc-text-quiet));
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .askPreset:hover:not(:disabled):not([data-used]) {
+    transform: none;
+  }
 }
 
 .askPreset:disabled {
@@ -662,11 +695,11 @@
 
 .choice[data-verdict="correct-selected"] .choiceExplanation,
 .choice[data-verdict="correct-missed"] .choiceExplanation {
-  border-left-color: var(--cpab-right-accent);
+  --mc-bar: var(--cpab-right-accent);
 }
 
 .choice[data-verdict="wrong-selected"] .choiceExplanation {
-  border-left-color: var(--cpab-wrong-accent);
+  --mc-bar: var(--cpab-wrong-accent);
 }
 
 /* In light mode, code inside green and red choice rows gets a tinted
@@ -758,11 +791,11 @@
 
 :global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
 :global([data-theme="dark"]) .choice[data-verdict="correct-missed"] {
-  background: color-mix(in srgb, var(--cpab-right-solid) 15%, transparent);
+  background: color-mix(in srgb, var(--cpab-right-solid) 9%, transparent);
 }
 
 :global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] {
-  background: color-mix(in srgb, var(--cpab-wrong-solid) 15%, transparent);
+  background: color-mix(in srgb, var(--cpab-wrong-solid) 9%, transparent);
 }
 
 :global([data-theme="dark"]) .choiceLabel code,
