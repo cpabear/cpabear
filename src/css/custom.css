@@ -293,13 +293,14 @@ h6 {
   stroke: currentColor;
 }
 
-/* Chapter text size. The base is 17px on every screen. Readers can scale it
-   from 90% to 150% with the text size slider in the navbar
-   (src/components/ReaderSettings), which sets --cpab-text-scale inline on <html>.
-   Only chapter content scales: its text, headings, and components sized in
-   em. The navbar, sidebar, and table of contents keep their sizes. */
+/* Chapter text size. The base is 18px on every screen. Headings keep
+   Infima's sizes, except h4 (see below). Readers can scale it from 80% to
+   140% with the text size slider in the navbar
+   (src/components/ReaderSettings), which sets --cpab-text-scale inline on
+   <html>. Only chapter content scales: its text, headings, and components
+   sized in em. The navbar, sidebar, and table of contents keep their sizes. */
 :root {
-  --cpab-text-base: 1.0625rem;
+  --cpab-text-base: 1.125rem;
   --cpab-text-scale: 1;
 }
 
@@ -512,10 +513,10 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h3-font-size) * var(--cpab-text-scale));
 }
 
-/* Infima's h4 is 1rem, smaller than the 17px body text; 19px keeps it a step
-   above the text and below the 24px h3. */
+/* Infima's h4 is 1rem, smaller than the 18px body text; 21px keeps it a
+   step above the text and below the 24px h3. */
 .markdown h4 {
-  --ifm-h4-font-size: 1.1875rem;
+  --ifm-h4-font-size: 1.3125rem;
   font-size: calc(var(--ifm-h4-font-size) * var(--cpab-text-scale));
 }
 
@@ -866,7 +867,7 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 .pagination-nav__label {
   font-family: var(--cpab-font-body);
-  font-size: var(--cpab-text-base); /* body text size: 17px */
+  font-size: 1.0625rem; /* 17px: navigation, which keeps its size */
   font-weight: 500;
   line-height: 1.35;
 }
@@ -986,6 +987,8 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
    which Infima leaves transparent in light mode. */
 :root {
   --cpab-page-background: #ffffff;
+  /* The panel's default width. The reader can drag its edge wider or
+     narrower, which sets this inline on <html> (AskAI/width.ts). */
   --ask-ai-width: clamp(22rem, 32vw, 28rem);
   /* Beside the open panel, the docs sidebar folds into a rail this wide
      when the chapter would have too little room
@@ -995,6 +998,14 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 [data-theme="dark"] {
   --cpab-page-background: var(--ifm-background-color);
+}
+
+/* While the reader drags the Ask AI panel's edge (width.ts), the pointer
+   keeps the resize cursor wherever it goes, and nothing gets selected. */
+html[data-ask-ai-resizing],
+html[data-ask-ai-resizing] * {
+  cursor: col-resize !important;
+  user-select: none !important;
 }
 
 /* Turned off in the reader settings: every way into Ask AI is hidden. */

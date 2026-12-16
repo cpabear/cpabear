@@ -1,7 +1,7 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
    page background, with the spotlight's bar along its left edge on desktop
-   (Spotlight.tsx) in place of a border, Inter
-   for the interface, and the chapter serif for answers. Fills are kept for
+   (Spotlight.tsx) in place of a border, and Inter throughout, with the
+   reader's messages and the answers at 16px. Fills are kept for
    the few things a reader acts on (the message box, the reader's own
    messages, and chips), and are soft grays with no borders. Answer text
    follows the reader's text size. */
@@ -31,6 +31,53 @@
   display: none;
 }
 
+/* The handle along the panel's left edge that drags it wider or narrower
+   (width.ts). It straddles the spotlight's bar, and shows on hover as a
+   soft gray line around the bar, darker while it is dragged. */
+.resizer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -5px;
+  z-index: 1;
+  width: 10px;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.resizer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3px;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--ifm-color-emphasis-300);
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.resizer:hover::after {
+  opacity: 1;
+  transition-delay: 150ms;
+}
+
+.resizer[data-dragging]::after {
+  background: var(--ifm-color-emphasis-500);
+  opacity: 1;
+  transition-delay: 0s;
+}
+
+.resizer:focus-visible {
+  outline: none;
+}
+
+.resizer:focus-visible::after {
+  background: var(--ifm-color-primary);
+  opacity: 1;
+}
+
 /* Header: the name on the left, New chat and the panel toggle (which
    closes it) on the right. */
 .header {
@@ -53,10 +100,10 @@
   letter-spacing: var(--ifm-letter-spacing-headings);
 }
 
-.title svg {
-  width: 1.1rem;
-  height: 1.1rem;
-  color: var(--cpab-link-accent);
+/* The logo bear's hat (static/img/ask-ai/hat.webp), in neutral grays. */
+.titleHat {
+  width: 1.5rem;
+  height: auto;
 }
 
 .headerActions {
@@ -117,6 +164,7 @@
 .feedbackClose:focus-visible,
 .feedbackSend:focus-visible,
 .chipRemove:focus-visible,
+.undo:focus-visible,
 .providerButton:focus-visible,
 .primaryButton:focus-visible,
 .send:focus-visible {
@@ -195,9 +243,8 @@
   color: var(--ifm-color-emphasis-800);
 }
 
-/* Before the first question: the lead, any suggested questions, and a bear
-   waving hello (brand/bears) in a light gray, centered in the space left
-   below them. */
+/* Before the first question: the lead, any suggested questions, and a
+   polar bear with a crystal ball, centered in the space left below them. */
 .intro {
   display: flex;
   flex-direction: column;
@@ -211,21 +258,13 @@
   align-items: center;
   justify-content: center;
   padding: 1.5rem 0;
-  color: var(--ifm-color-emphasis-300);
   pointer-events: none;
 }
 
-[data-theme="dark"] .introArt {
-  color: var(--ifm-color-emphasis-200);
-}
-
-.introArt svg {
-  width: 7.5rem;
-  height: auto;
-}
-
-.introArt path {
-  fill: currentColor;
+/* The image is 194 by 256 pixels, twice the size it shows at. */
+.introArt img {
+  width: auto;
+  height: 8rem;
 }
 
 /* Suggested questions: text buttons in the link color, one per line, that
@@ -267,8 +306,12 @@
   margin-top: -0.25rem;
 }
 
+/* Each suggested question follows lucide's arrow-right, as on a practice
+   question. */
 .suggestion {
-  display: block;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
   width: 100%;
   padding: 0.4rem 0.6rem;
   border: none;
@@ -281,11 +324,22 @@
   line-height: 1.4;
   text-align: left;
   cursor: pointer;
-  transition: background-color var(--ifm-transition-fast);
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
 }
 
-.suggestion:hover:not(:disabled) {
-  background: var(--ifm-color-emphasis-100);
+/* No fill on hover: the question slides 3px to the right and its text
+   moves a quarter of the way to the body text color. */
+.suggestion:hover:not(:disabled):not([data-used]) {
+  color: color-mix(in srgb, var(--ifm-color-primary) 75%, var(--ifm-font-color-base));
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .suggestion:hover:not(:disabled):not([data-used]) {
+    transform: none;
+  }
 }
 
 .suggestion:disabled {
@@ -293,16 +347,13 @@
   cursor: default;
 }
 
-/* One already asked in this chat: gray, after a check, and not clickable. */
+/* One already asked in this chat: gray, and not clickable. */
 .suggestion[data-used] {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.4rem;
   color: var(--ifm-color-emphasis-600);
   font-weight: 400;
 }
 
-.usedIcon {
+.suggestionIcon {
   flex: none;
   width: 1em;
   height: 1em;
@@ -331,7 +382,7 @@
   padding: 0.5rem 0.85rem;
   border-radius: 14px;
   background: var(--ifm-color-emphasis-100);
-  font-size: 0.875rem;
+  font-size: calc(1rem * var(--cpab-text-scale, 1));
   line-height: 1.5;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -369,15 +420,15 @@
   overflow: hidden;
 }
 
-/* An answer reads like the book: the chapter serif, at a little under the
-   chapter's size, scaled with the reader's text size. */
+/* An answer is in Inter, like the rest of the panel, at 16px, scaled with
+   the reader's text size. */
 .answerTurn {
   min-width: 0;
 }
 
 .answer {
-  font-family: var(--cpab-font-body);
-  font-size: calc(0.9375rem * var(--cpab-text-scale, 1));
+  font-family: var(--ifm-font-family-base);
+  font-size: calc(1rem * var(--cpab-text-scale, 1));
   line-height: 1.6;
   letter-spacing: var(--ifm-letter-spacing-base);
   overflow-wrap: break-word;
@@ -776,6 +827,40 @@
   cursor: pointer;
 }
 
+/* After the reader takes the context away: a quiet line with Undo. */
+.contextOff {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.undo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.4rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.undo:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.undo svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
 .chipRemove:hover {
   background: var(--ifm-color-emphasis-200);
   color: var(--ifm-font-color-base);
@@ -811,7 +896,7 @@
   background: transparent;
   color: var(--ifm-font-color-base);
   font: inherit;
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1.4;
   resize: none;
 }
@@ -1047,4 +1132,23 @@
 /* Bigger text on phones keeps the browser from zooming into the box. */
 .sheet .input {
   font-size: 1rem;
+}
+
+/* Over each list of suggested questions: a small heading in sentence case,
+   quiet, that says what they are. */
+.suggestionsHeading {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.suggestionsHeading svg {
+  flex: none;
+  width: 0.85rem;
+  height: 0.85rem;
 }

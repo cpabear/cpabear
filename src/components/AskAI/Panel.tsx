@@ -1,5 +1,6 @@
 import React, {
   useEffect,
+  useId,
   useLayoutEffect,
   useRef,
   useState,
@@ -16,6 +17,7 @@ import {
   BookOpen,
   Check,
   Copy,
+  ArrowRight,
   LogIn,
   Quote,
   ScrollText,
@@ -24,11 +26,13 @@ import {
   SquarePen,
   ThumbsDown,
   ThumbsUp,
+  Undo2,
   X,
 } from "lucide-react";
-import WavingBear from "@site/brand/bears/bear-244-waving.svg";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import Answer from "./Answer";
-import PanelIcon from "./PanelIcon";
+import { holdReadingPlace } from "./keepPlace";
+import { resetAskWidth, setAskWidth, widthLimits } from "./width";
 import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
@@ -50,8 +54,9 @@ import {
   newChat,
   openAskAI,
   rate,
-  removeQuestion,
+  removeContext,
   removeQuote,
+  restoreContext,
   setDraft,
   goToSignIn,
   signOut,
@@ -72,6 +77,14 @@ import styles from "./panel.module.css";
 // sheet, like the reader settings. Both hold the same chat.
 
 const PHONE_QUERY = "(max-width: 996px)";
+
+// A polar bear gazing into a crystal ball (static/img/ask-ai), a 3D render
+// in the style of the home page's bears, under the intro before the first
+// question.
+function IntroBear() {
+  const src = useBaseUrl("/img/ask-ai/bear-crystal-ball.webp");
+  return <img src={src} alt="" width={194} height={256} />;
+}
 
 function useIsPhone(): boolean {
   return useSyncExternalStore(
@@ -173,8 +186,139 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
       hidden={!open}
       onKeyDown={onKeyDown}
     >
+      {open ? <Resizer /> : null}
       <Chat phone={false} />
     </aside>
+  );
+}
+
+/** How far an arrow key moves the panel's edge, in pixels; with Shift, four
+ *  times as far. */
+const KEY_STEP = 16;
+
+/**
+ * The handle along the panel's left edge: drag it to make the panel wider
+ * or narrower, double-click it to go back to the default width (width.ts).
+ * With the keyboard it is a separator: the left and right arrows move it,
+ * Home and End go to the narrowest and widest. While the panel's width
+ * changes, the chapter's text wraps again, and the reader's place holds
+ * still (holdReadingPlace).
+ */
+function Resizer(): React.JSX.Element {
+  const ref = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState<number | null>(null);
+  const [limits, setLimits] = useState<{ min: number; max: number } | null>(null);
+  const [dragging, setDragging] = useState(false);
+
+  // The width the panel has, and the limits, for the separator's value.
+  const measure = () => {
+    const aside = ref.current?.parentElement;
+    if (!aside) return;
+    setWidth(Math.round(aside.getBoundingClientRect().width));
+    const next = widthLimits();
+    setLimits({ min: Math.round(next.min), max: Math.round(next.max) });
+  };
+  useLayoutEffect(() => {
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, []);
+
+  // The spotlight's bar and the folded sidebar follow the panel's edge.
+  const changed = () => {
+    window.dispatchEvent(new Event("ask-ai-view"));
+    measure();
+  };
+
+  const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0) return;
+    const handle = event.currentTarget;
+    const aside = handle.parentElement;
+    if (!aside) return;
+    event.preventDefault();
+    handle.setPointerCapture(event.pointerId);
+    const startX = event.clientX;
+    const startWidth = aside.getBoundingClientRect().width;
+    let last = startWidth;
+    let frame = 0;
+    const root = document.documentElement;
+    root.setAttribute("data-ask-ai-resizing", "");
+    setDragging(true);
+    const finish = holdReadingPlace({ untilDone: true });
+    const onMove = (move: PointerEvent) => {
+      // The panel grows to the left, as the edge moves left.
+      const wanted = startWidth + (startX - move.clientX);
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        last = setAskWidth(wanted);
+        changed();
+      });
+    };
+    const onEnd = () => {
+      cancelAnimationFrame(frame);
+      handle.removeEventListener("pointermove", onMove);
+      handle.removeEventListener("pointerup", onEnd);
+      handle.removeEventListener("pointercancel", onEnd);
+      handle.removeEventListener("lostpointercapture", onEnd);
+      root.removeAttribute("data-ask-ai-resizing");
+      setDragging(false);
+      if (Math.round(last) !== Math.round(startWidth)) setAskWidth(last, true);
+      finish();
+      changed();
+    };
+    handle.addEventListener("pointermove", onMove);
+    handle.addEventListener("pointerup", onEnd);
+    handle.addEventListener("pointercancel", onEnd);
+    handle.addEventListener("lostpointercapture", onEnd);
+  };
+
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    const aside = event.currentTarget.parentElement;
+    if (!aside) return;
+    const now = aside.getBoundingClientRect().width;
+    const step = event.shiftKey ? KEY_STEP * 4 : KEY_STEP;
+    const { min, max } = widthLimits();
+    const next =
+      event.key === "ArrowLeft"
+        ? now + step
+        : event.key === "ArrowRight"
+          ? now - step
+          : event.key === "Home"
+            ? min
+            : event.key === "End"
+              ? max
+              : null;
+    if (next === null) return;
+    event.preventDefault();
+    holdReadingPlace();
+    setAskWidth(next, true);
+    changed();
+  };
+
+  const onDoubleClick = () => {
+    holdReadingPlace();
+    resetAskWidth();
+    changed();
+  };
+
+  return (
+    <div
+      ref={ref}
+      className={styles.resizer}
+      role="separator"
+      aria-orientation="vertical"
+      aria-label={`Resize ${ASK_AI_NAME}`}
+      aria-controls="ask-ai-panel"
+      aria-valuenow={width ?? undefined}
+      aria-valuemin={limits?.min}
+      aria-valuemax={limits?.max}
+      title="Drag to resize. Double-click to reset."
+      tabIndex={0}
+      data-dragging={dragging ? "" : undefined}
+      onPointerDown={onPointerDown}
+      onKeyDown={onKeyDown}
+      onDoubleClick={onDoubleClick}
+    />
   );
 }
 
@@ -264,11 +408,12 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
     }
   }, [phone, s.open, s.focusRequest]);
 
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
   return (
     <div className={styles.chat}>
       <header className={styles.header}>
         <Title className={styles.title}>
-          <Sparkles aria-hidden="true" />
+          <img className={styles.titleHat} src={hat} alt="" width={64} height={60} />
           {ASK_AI_NAME}
         </Title>
         <div className={styles.headerActions}>
@@ -282,16 +427,15 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
               <SquarePen aria-hidden="true" />
             </IconButton>
           ) : null}
-          {/* The panel toggle, in place of a close button: the navbar's
-              button, with its icon flipped while the panel is open, as the
-              navbar's is. */}
+          {/* Closes the panel: lucide's X, so it does not repeat the
+              navbar's toggle beside it. */}
           {phone ? (
             <Drawer.Close
               className={clsx(styles.iconButton, styles.toggle)}
               aria-label={`Close ${ASK_AI_NAME}`}
               title={`Close ${ASK_AI_NAME}`}
             >
-              <PanelIcon flipped />
+              <X aria-hidden="true" />
             </Drawer.Close>
           ) : (
             <IconButton
@@ -300,7 +444,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
               className={styles.toggle}
               buttonRef={toggleRef}
             >
-              <PanelIcon flipped />
+              <X aria-hidden="true" />
             </IconButton>
           )}
         </div>
@@ -376,7 +520,6 @@ function Suggestions({
   question = null,
   used = [],
   disabled,
-  label = "Suggested questions",
   caption,
   signIn = false,
 }: {
@@ -385,32 +528,29 @@ function Suggestions({
   question?: QuestionAttachment | null;
   used?: string[];
   disabled: boolean;
-  label?: string;
-  /** Names the question the presets are about, above them. */
+  /** Names the question the presets are about, in the heading above them. */
   caption?: string;
   /** For a reader who is not signed in: questions only a live answer can
    *  answer, which go to sign-in, kept in the message box for after. */
   signIn?: boolean;
 }): React.JSX.Element | null {
+  const headingId = useId();
   if (items.length === 0) return null;
   return (
     <div>
-      {caption ? (
-        <p className={styles.suggestionsFor}>
-          <ScrollText aria-hidden="true" />
-          {caption}
-        </p>
-      ) : null}
+      {/* A small heading says these are suggested questions, and names the
+          question they are about when it is not the chat's own. */}
+      <p className={styles.suggestionsHeading} id={headingId}>
+        {caption ? <ScrollText aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
+        {caption ? `Suggested questions about ${caption}` : "Suggested questions"}
+      </p>
       {signIn ? (
         <p className={styles.suggestionsFor}>
           <LogIn aria-hidden="true" />
           Sign in to ask one of these
         </p>
       ) : null}
-      <ul
-        className={styles.suggestions}
-        aria-label={caption ? `${label} about ${caption}` : label}
-      >
+      <ul className={styles.suggestions} aria-labelledby={headingId}>
         {items.map((item) => {
           const done = used.includes(item.key);
           return (
@@ -429,8 +569,12 @@ function Suggestions({
                       : void ask({ text: item.label, suggested: true })
                 }
               >
-                {done ? <Check className={styles.usedIcon} aria-label="Asked:" /> : null}
-                {item.label}
+                {done ? (
+                  <ArrowRight className={styles.suggestionIcon} role="img" aria-label="Asked:" />
+                ) : (
+                  <ArrowRight className={styles.suggestionIcon} aria-hidden="true" />
+                )}
+                <span>{item.label}</span>
               </button>
             </li>
           );
@@ -475,7 +619,6 @@ function FollowUps({
           question={target}
           used={state.used}
           disabled={state.busy}
-          label="Ask next"
           caption={target.label}
         />
       </div>
@@ -492,7 +635,6 @@ function FollowUps({
           question={target}
           used={state.used}
           disabled={state.busy}
-          label="Ask next"
         />
       </div>
     );
@@ -505,7 +647,6 @@ function FollowUps({
         items={answer.followups.map((text) => ({ key: text, label: text }))}
         used={state.used}
         disabled={state.busy}
-        label={guest ? "Ask next, after signing in" : "Ask next"}
         signIn={guest}
       />
     </div>
@@ -650,7 +791,7 @@ function Conversation({
               />
             ) : null}
             <div className={styles.introArt} aria-hidden="true">
-              <WavingBear />
+              <IntroBear />
             </div>
           </div>
         ) : (
@@ -868,10 +1009,43 @@ function Attachments({
   removable?: boolean;
   reading?: Reading | null;
 }): React.JSX.Element | null {
+  // The reader took the context away: say so, with a way to put it back.
+  if (state.contextOff) {
+    return (
+      <div className={styles.attachments}>
+        <span className={styles.contextOff} role="status">
+          Context removed
+          {removable ? (
+            <button type="button" className={styles.undo} onClick={restoreContext}>
+              <Undo2 aria-hidden="true" />
+              Undo
+            </button>
+          ) : null}
+        </span>
+        {state.quotes.map((quote) => (
+          <QuoteChip key={quote.key} quote={quote} removable={removable} />
+        ))}
+      </div>
+    );
+  }
   const question = state.question && !state.questionSent ? state.question : null;
   // The question chip already says so when the reader is on that question.
   const where = reading && reading.id !== question?.id ? reading : null;
   if (!where && !question && state.quotes.length === 0) return null;
+  // Either chip's x takes the whole context away (removeContext): the
+  // chat's question and what the reader is on.
+  const remove = (label: string) =>
+    removable ? (
+      <button
+        type="button"
+        className={styles.chipRemove}
+        aria-label={`Remove ${label} from the context`}
+        title="Remove from the context"
+        onClick={removeContext}
+      >
+        <X aria-hidden="true" />
+      </button>
+    ) : null;
   return (
     <div className={styles.attachments}>
       {where ? (
@@ -885,41 +1059,45 @@ function Attachments({
             <BookOpen aria-hidden="true" />
           )}
           <span className={styles.chipText}>{where.label}</span>
+          {remove(where.label)}
         </span>
       ) : null}
       {question ? (
         <span className={styles.chip}>
           <ScrollText aria-hidden="true" />
           <span className={styles.chipText}>{question.label}</span>
-          {removable ? (
-            <button
-              type="button"
-              className={styles.chipRemove}
-              aria-label={`Remove ${question.label}`}
-              onClick={removeQuestion}
-            >
-              <X aria-hidden="true" />
-            </button>
-          ) : null}
+          {remove(question.label)}
         </span>
       ) : null}
       {state.quotes.map((quote) => (
-        <span key={quote.key} className={styles.chip} title={quote.text}>
-          <Quote aria-hidden="true" />
-          <span className={styles.chipText}>{quote.text}</span>
-          {removable ? (
-            <button
-              type="button"
-              className={styles.chipRemove}
-              aria-label="Remove the highlighted text"
-              onClick={() => removeQuote(quote.key)}
-            >
-              <X aria-hidden="true" />
-            </button>
-          ) : null}
-        </span>
+        <QuoteChip key={quote.key} quote={quote} removable={removable} />
       ))}
     </div>
+  );
+}
+
+function QuoteChip({
+  quote,
+  removable,
+}: {
+  quote: AskState["quotes"][number];
+  removable: boolean;
+}): React.JSX.Element {
+  return (
+    <span className={styles.chip} title={quote.text}>
+      <Quote aria-hidden="true" />
+      <span className={styles.chipText}>{quote.text}</span>
+      {removable ? (
+        <button
+          type="button"
+          className={styles.chipRemove}
+          aria-label="Remove the highlighted text"
+          onClick={() => removeQuote(quote.key)}
+        >
+          <X aria-hidden="true" />
+        </button>
+      ) : null}
+    </span>
   );
 }
 

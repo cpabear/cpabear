@@ -127,6 +127,21 @@ export type Notice = {
   message: string;
 };
 
+/** The reader took Ask AI's context away (the x on the chip over the
+ *  message box): the chat's question and what the reader was on. Until they
+ *  move to something else on the page, the next message goes without it.
+ *  `undo` is what Undo puts back. */
+export type ContextOff = {
+  /** What the reader was on when they took it away (focusKey), or null when
+   *  it was only the chat's question. */
+  key: string | null;
+  undo: {
+    question: QuestionAttachment | null;
+    questionSent: boolean;
+    target: QuestionAttachment | null;
+  };
+};
+
 export type AskState = {
   open: boolean;
   status: Status | null;
@@ -154,6 +169,9 @@ export type AskState = {
   target: QuestionAttachment | null;
   /** Saved answers played today in this browser while not signed in. */
   guestPlayed: number;
+  /** The context the reader took away, while it holds. Kept in memory
+   *  only. */
+  contextOff: ContextOff | null;
 };
 
 const initial: AskState = {
@@ -172,6 +190,7 @@ const initial: AskState = {
   used: [],
   target: null,
   guestPlayed: 0,
+  contextOff: null,
 };
 
 let state: AskState = initial;
@@ -370,6 +389,7 @@ export function askAboutQuestion(question: QuestionAttachment): void {
   // The reader is on this question now, which makes it the one the panel
   // suggests questions for.
   touchQuestion(question.id);
+  if (state.contextOff) set({ contextOff: null });
   const attached = withFacts(question);
   if (attached.kind === "multiple-choice") void loadSavedAnswers(attached.id);
   if (state.question?.id !== question.id) {
@@ -390,6 +410,16 @@ export function askAboutQuestion(question: QuestionAttachment): void {
  * about it, back.
  */
 export function updateTarget(view: ReturnType<typeof currentView>): void {
+  // While the reader has taken the context away, the place they took it
+  // from offers nothing. Moving on to something else brings Ask AI's
+  // context back.
+  if (state.contextOff) {
+    if (focusKey(view) === state.contextOff.key) {
+      if (state.target) set({ target: null });
+      return;
+    }
+    set({ contextOff: null });
+  }
   const focus = view?.focus?.kind === "question" ? view.focus.id : null;
   let next: QuestionAttachment | null = null;
   if (focus) {
@@ -420,6 +450,7 @@ export function usedKey(questionId: string | null | undefined, presetId: string)
  *  question. The chat goes on. */
 export function askPreset(presetId: string, question: QuestionAttachment): void {
   if (state.busy) return;
+  if (state.contextOff) set({ contextOff: null });
   if (state.question?.id !== question.id) set({ question, questionSent: false });
   void ask({ presetId });
 }
@@ -428,8 +459,49 @@ export function removeQuote(key: string): void {
   set({ quotes: state.quotes.filter((quote) => quote.key !== key) });
 }
 
-export function removeQuestion(): void {
-  set({ question: null, questionSent: false });
+/** What the reader is on, as a key that stays the same while they stay on
+ *  it, or null. */
+function focusKey(view: ReturnType<typeof currentView>): string | null {
+  const focus = view?.focus;
+  if (!focus) return null;
+  return `${window.location.pathname}#${focus.kind}:${focus.id ?? ""}`;
+}
+
+/**
+ * Takes Ask AI's context away, from the x on the chip over the message box:
+ * the chat's question, its suggested questions, and what the reader is on.
+ * The next message goes without them, until the reader moves on to another
+ * question or section, or asks about a question again. Undo
+ * (restoreContext) puts it all back.
+ */
+export function removeContext(): void {
+  set({
+    contextOff: {
+      key: focusKey(currentView()),
+      undo: {
+        question: state.question,
+        questionSent: state.questionSent,
+        target: state.target,
+      },
+    },
+    question: null,
+    questionSent: false,
+    target: null,
+  });
+  window.dispatchEvent(new Event("ask-ai-view"));
+}
+
+/** Puts back the context the reader took away. */
+export function restoreContext(): void {
+  const off = state.contextOff;
+  if (!off) return;
+  set({
+    contextOff: null,
+    question: off.undo.question,
+    questionSent: off.undo.questionSent,
+    target: off.undo.target,
+  });
+  window.dispatchEvent(new Event("ask-ai-view"));
 }
 
 export function setDraft(draft: string): void {
@@ -452,6 +524,7 @@ export function newChat(): void {
     notice: null,
     focusRequest: state.focusRequest + 1,
     used: [],
+    contextOff: null,
   });
 }
 
@@ -815,7 +888,8 @@ function contextForRequest(view: ReturnType<typeof currentView>): ChatContext {
       text: quote.text,
       section: quote.section,
     })),
-    view: view
+    // Taken away by the reader: the page goes without its view.
+    view: view && !state.contextOff
       ? { sections: view.sections, questions: view.questions, focus: view.focus }
       : null,
   };
@@ -907,14 +981,14 @@ export async function ask(input: {
     saved: savedSinceLastAnswer(),
   };
 
-  const where = whereNow(view);
+  const where = state.contextOff ? null : whereNow(view);
   const question = state.questionSent ? null : state.question;
   // The chat's question while the reader is still near it, else the
   // question they are on, else none: a section.
   const about =
     state.question && questionNear(state.question.id)
       ? state.question.id
-      : view?.focus?.kind === "question"
+      : view?.focus?.kind === "question" && !state.contextOff
         ? view.focus.id
         : null;
   const previous = [...state.messages]

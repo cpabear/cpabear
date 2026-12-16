@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
-import { ArrowRight, Check, MessageCircleQuestion, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import { isCalculation } from "@site/src/components/AskAI/page";
 import { presetsFor, FIRST_PRESETS } from "@site/src/components/AskAI/presets";
 import {
@@ -14,100 +15,13 @@ import {
 import styles from "./styles.module.css";
 
 /**
- * A trial of more ways into Ask AI from a multiple-choice question, besides
- * the button at the right of its label line, which stays. Once the reader
- * answers, the question offers Ask AI where they are reading:
- *
- * - "retry": an Ask AI button beside Try again, under the reader's answer.
- * - "end": an Ask AI button, filled in the link accent, after the overall
- *   explanation.
- * - "presets": the question's suggested questions after the overall
- *   explanation, each a click away from its answer.
- * - "presets-answer": the suggested questions under the reader's answer,
- *   above Try again.
- * - "retry-presets": Ask AI beside Try again, and the suggested questions
- *   after the overall explanation (the default).
- * - "header": neither, as before the trial.
- *
- * `?mcq-ask=<variant>` in the address picks one and keeps it for the tab
- * (sessionStorage), so the trial can be compared on a preview. Remove the
- * others once one is chosen.
+ * Ways into Ask AI from a multiple-choice question once the reader has
+ * answered, besides the button at the right of its label line (which also
+ * closes the panel while it is open). Under the reader's own answer, after
+ * its explanation: the question's suggested questions and "Ask your own
+ * question" under an "Ask AI about ..." label. All in the text color, not
+ * the link color, so they sit on the answer's green or red fill.
  */
-export type AskVariant =
-  | "header"
-  | "retry"
-  | "end"
-  | "presets"
-  | "presets-answer"
-  | "retry-presets";
-
-const VARIANTS: AskVariant[] = [
-  "header",
-  "retry",
-  "end",
-  "presets",
-  "presets-answer",
-  "retry-presets",
-];
-const DEFAULT_VARIANT: AskVariant = "retry-presets";
-const STORAGE_KEY = "cpabear-mcq-ask";
-
-function readVariant(): AskVariant {
-  try {
-    const param = new URLSearchParams(window.location.search).get("mcq-ask");
-    if (param && (VARIANTS as string[]).includes(param)) {
-      window.sessionStorage.setItem(STORAGE_KEY, param);
-      return param as AskVariant;
-    }
-    const stored = window.sessionStorage.getItem(STORAGE_KEY);
-    if (stored && (VARIANTS as string[]).includes(stored)) return stored as AskVariant;
-  } catch {
-    // Storage blocked: the default.
-  }
-  return DEFAULT_VARIANT;
-}
-
-/** The trial's variant. The server renders the default; the address can
- *  change it once the page is running. */
-export function useAskVariant(): AskVariant {
-  const [variant, setVariant] = useState<AskVariant>(DEFAULT_VARIANT);
-  useEffect(() => setVariant(readVariant()), []);
-  return variant;
-}
-
-export const showsRetryButton = (variant: AskVariant) =>
-  variant === "retry" || variant === "retry-presets";
-export const showsEndButton = (variant: AskVariant) => variant === "end";
-export const showsEndPresets = (variant: AskVariant) =>
-  variant === "presets" || variant === "retry-presets";
-export const showsAnswerPresets = (variant: AskVariant) =>
-  variant === "presets-answer";
-
-/** An Ask AI button inside the question: beside Try again, or after the
- *  overall explanation. */
-export function AskAIInline({
-  question,
-  filled = false,
-}: {
-  question: QuestionAttachment;
-  /** In the link accent, as a pill, rather than a text button. */
-  filled?: boolean;
-}): React.JSX.Element {
-  return (
-    <button
-      type="button"
-      className={filled ? styles.askFilled : styles.askInline}
-      onClick={(event) => {
-        event.stopPropagation();
-        askAboutQuestion(question);
-      }}
-      data-ask-ai-control=""
-    >
-      <Sparkles aria-hidden />
-      {filled ? `${ASK_AI_NAME} about this question` : ASK_AI_NAME}
-    </button>
-  );
-}
 
 /** Opens Ask AI about the question and asks one of its suggested
  *  questions. A reader who is not signed in reads its saved answer, within
@@ -118,16 +32,13 @@ function askFromQuestion(question: QuestionAttachment, presetId: string): void {
   if (state.question) askPreset(presetId, state.question);
 }
 
-/** The question's suggested questions, as text buttons in the link color,
- *  with the ones already asked in this chat checked. */
+/** The question's suggested questions, then a way to ask anything else,
+ *  as text buttons in the text color after an arrow. The ones already
+ *  asked in this chat are gray. */
 export function InlinePresets({
   question,
-  place,
 }: {
   question: QuestionAttachment;
-  /** After the overall explanation, with a label and a way to ask anything
-   *  else; or under the reader's answer, the list alone. */
-  place: "end" | "answer";
 }): React.JSX.Element {
   const { used, busy } = useAskAI();
   // Whether the choices are amounts decides the third question; the page
@@ -136,17 +47,13 @@ export function InlinePresets({
   useEffect(() => setCalculation(isCalculation(question.id)), [question.id]);
   const presets = presetsFor({ question: question.id, calculation }).slice(0, FIRST_PRESETS);
   const attached = { ...question, calculation };
+  const hat = useBaseUrl("/img/ask-ai/hat.webp");
   return (
-    <div
-      className={place === "end" ? styles.askPresets : styles.askPresetsAnswer}
-      data-ask-ai-control=""
-    >
-      {place === "end" ? (
-        <div className={styles.askPresetsLabel}>
-          <Sparkles aria-hidden />
-          {ASK_AI_NAME} about {question.label}
-        </div>
-      ) : null}
+    <div className={styles.askPresets} data-ask-ai-control="">
+      <div className={styles.askPresetsLabel} aria-hidden="true">
+        <img className={styles.askPresetsHat} src={hat} alt="" width={64} height={60} />
+        {ASK_AI_NAME} about {question.label}
+      </div>
       <ul className={styles.askPresetList} aria-label={`${ASK_AI_NAME} about ${question.label}`}>
         {presets.map((preset) => {
           const done = used.includes(usedKey(question.id, preset.id));
@@ -163,7 +70,7 @@ export function InlinePresets({
                 }}
               >
                 {done ? (
-                  <Check className={styles.askPresetIcon} aria-label="Asked:" />
+                  <ArrowRight className={styles.askPresetIcon} role="img" aria-label="Asked:" />
                 ) : (
                   <ArrowRight className={styles.askPresetIcon} aria-hidden />
                 )}
@@ -172,22 +79,19 @@ export function InlinePresets({
             </li>
           );
         })}
-        {place === "end" ? (
-          <li>
-            <button
-              type="button"
-              className={styles.askPreset}
-              data-own=""
-              onClick={(event) => {
-                event.stopPropagation();
-                askAboutQuestion(attached);
-              }}
-            >
-              <MessageCircleQuestion className={styles.askPresetIcon} aria-hidden />
-              Ask your own question
-            </button>
-          </li>
-        ) : null}
+        <li>
+          <button
+            type="button"
+            className={styles.askPreset}
+            onClick={(event) => {
+              event.stopPropagation();
+              askAboutQuestion(attached);
+            }}
+          >
+            <ArrowRight className={styles.askPresetIcon} aria-hidden />
+            Ask your own question
+          </button>
+        </li>
       </ul>
     </div>
   );

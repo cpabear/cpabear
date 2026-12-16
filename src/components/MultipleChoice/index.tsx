@@ -11,15 +11,7 @@ import React, {
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import { reportAnswer } from "@site/src/components/AskAI/store";
-import {
-  AskAIInline,
-  InlinePresets,
-  showsAnswerPresets,
-  showsEndButton,
-  showsEndPresets,
-  showsRetryButton,
-  useAskVariant,
-} from "./AskMore";
+import { InlinePresets } from "./AskMore";
 import styles from "./styles.module.css";
 
 /**
@@ -127,8 +119,6 @@ export default function MultipleChoice({
   const [submitted, setSubmitted] = useState(false);
   const groupName = useId();
   const cardRef = useRef<HTMLElement>(null);
-  // More ways into Ask AI once the reader has answered (a trial: AskMore.tsx)
-  const askVariant = useAskVariant();
   const question = id
     ? { id, label: badge, kind: "multiple-choice" as const }
     : null;
@@ -272,45 +262,49 @@ export default function MultipleChoice({
                     ) : null}
                   </span>
                   <div className={styles.choiceContent}>
-                    <div id={labelId} className={styles.choiceLabel}>
-                      {option.label}
+                    {/* On the picked choice, a way to answer again sits in
+                        the top right corner of its row, beside the choice. */}
+                    <div className={styles.choiceLabelRow}>
+                      <div id={labelId} className={styles.choiceLabel}>
+                        {option.label}
+                      </div>
+                      {submitted && isSelected ? (
+                        <button
+                          type="button"
+                          className={styles.retryBtn}
+                          onClick={(event) => {
+                            event.stopPropagation();
+                            retry();
+                          }}
+                        >
+                          <RotateCcw aria-hidden />
+                          {option.correct ? "Reset question" : "Try again"}
+                        </button>
+                      ) : null}
                     </div>
-                    {/* The picked choice's explanation opens with the verdict.
-                        role="status" announces it to screen readers. */}
+                    {/* The picked choice's explanation opens with the
+                        verdict. role="status" announces it to screen
+                        readers. */}
                     {submitted && (option.note || isSelected) ? (
                       <div className={styles.choiceExplanation}>
-                        {isSelected ? (
-                          <div
-                            className={styles.verdict}
-                            data-state={option.correct ? "pass" : "fail"}
-                            role="status"
-                          >
-                            {option.correct ? "Correct!" : "Not quite"}
-                          </div>
-                        ) : null}
-                        {option.note}
-                        {isSelected && question && showsAnswerPresets(askVariant) ? (
-                          <InlinePresets question={question} place="answer" />
-                        ) : null}
-                        {/* Under the reader's own answer, where they finish
-                            reading, a way to answer again, and Ask AI. */}
-                        {isSelected ? (
-                          <div className={styles.answerActions}>
-                            <button
-                              type="button"
-                              className={styles.retryBtn}
-                              onClick={(event) => {
-                                event.stopPropagation();
-                                retry();
-                              }}
+                        {/* The verdict and the explanation carry the bar;
+                            the suggested questions below it do not. */}
+                        <div className={styles.choiceExplanationText}>
+                          {isSelected ? (
+                            <div
+                              className={styles.verdict}
+                              data-state={option.correct ? "pass" : "fail"}
+                              role="status"
                             >
-                              <RotateCcw aria-hidden />
-                              {option.correct ? "Reset question" : "Try again"}
-                            </button>
-                            {question && showsRetryButton(askVariant) ? (
-                              <AskAIInline question={question} />
-                            ) : null}
-                          </div>
+                              {option.correct ? "Correct!" : "Not quite"}
+                            </div>
+                          ) : null}
+                          {option.note}
+                        </div>
+                        {/* Under the reader's own answer, where they finish
+                            reading: the suggested questions for Ask AI. */}
+                        {isSelected && question ? (
+                          <InlinePresets question={question} />
                         ) : null}
                       </div>
                     ) : null}
@@ -327,15 +321,6 @@ export default function MultipleChoice({
                 so a reader scrolling back up knows which question it explains. */}
             <div className={styles.overallLabel}>Explanation for {badge}</div>
             <div className={styles.overallBody}>{explanation}</div>
-          </div>
-        ) : null}
-
-        {submitted && question && showsEndPresets(askVariant) ? (
-          <InlinePresets question={question} place="end" />
-        ) : null}
-        {submitted && question && showsEndButton(askVariant) ? (
-          <div className={styles.askEnd}>
-            <AskAIInline question={question} filled />
           </div>
         ) : null}
 
