@@ -78,8 +78,8 @@
   opacity: 1;
 }
 
-/* Header: the name on the left, New chat and the panel toggle (which
-   closes it) on the right. */
+/* Header: the name and its info button on the left, New chat and the
+   panel toggle (which closes it) on the right. */
 .header {
   display: flex;
   flex: none;
@@ -87,6 +87,13 @@
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.75rem 0.75rem 0.5rem 1.25rem;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  min-width: 0;
 }
 
 .title {
@@ -100,10 +107,67 @@
   letter-spacing: var(--ifm-letter-spacing-headings);
 }
 
-/* The logo bear's hat (static/img/ask-ai/hat.webp), in neutral grays. */
+/* The logo bear's hat (static/img/ask-ai/hat.webp), in neutral grays,
+   about as tall as the name's letters with their ascenders and
+   descenders. */
 .titleHat {
-  width: 1.5rem;
+  width: 1.125rem;
   height: auto;
+}
+
+/* The info button after the name: a smaller round button than the ones on
+   the right, with a smaller icon, so it reads as a note on the name. */
+.header .info {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.header .info svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+.header .info[data-popup-open] {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+/* Above the phone sheet (.backdrop and .viewport below). */
+.infoPositioner {
+  z-index: calc(var(--ifm-z-index-fixed) + 20);
+}
+
+/* The info popover: the account menu's surface, holding one short note. */
+.infoPopup {
+  max-width: 15rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  outline: none;
+  transform-origin: var(--transform-origin);
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+[data-theme="dark"] .infoPopup {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+}
+
+.infoPopup[data-starting-style],
+.infoPopup[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .infoPopup {
+    transition: none;
+  }
 }
 
 .headerActions {
@@ -947,20 +1011,13 @@
   fill: currentColor;
 }
 
+/* The day's count under the message box, for a reader with a daily
+   limit. */
 .footnote {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-top: 0.4rem;
+  margin: 0.4rem 0 0;
   font-size: 0.75rem;
   line-height: 1.4;
   color: var(--ifm-color-emphasis-700);
-}
-
-.footnote .textButton {
-  margin-right: -0.45rem;
-  font-size: 0.75rem;
 }
 
 /* Not signed in: in place of the message box, a line on why to sign in
