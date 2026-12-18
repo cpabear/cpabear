@@ -1,8 +1,26 @@
 /* The account and admin pages (/account, /account/history, /admin, and
    /admin/test-users), after Dataslope's dashboard but in the book's own
-   look: Inter on the page background, with no cards, panels, or fills.
-   Sections are divided by hairlines, tables and lists by rules between
-   rows, and states are said in colored text rather than tinted pills. */
+   look: Inter on the page background, with no cards, panels, or fills, and
+   as few borders as will do. Sections and label rows are set apart by
+   space alone; only rows of a list or table, form fields, and outlined
+   buttons have a line, and it is very faint. States are said in colored
+   text rather than tinted pills. */
+
+/* The faint lines: --dash-rule between rows, --dash-field around fields
+   and outlined buttons (a little stronger, so they read as controls), and
+   --dash-field-hover on hover. Global, since dialogs render outside the
+   page's own markup. */
+:global(:root) {
+  --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 6%, transparent);
+  --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
+  --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
+}
+
+:global([data-theme="dark"]) {
+  --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 8%, transparent);
+  --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 15%, transparent);
+  --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 32%, transparent);
+}
 
 .shell {
   display: grid;
@@ -90,7 +108,6 @@
     gap: 1.25rem;
     margin-bottom: 2rem;
     overflow-x: auto;
-    border-bottom: 1px solid var(--ifm-color-emphasis-200);
     scrollbar-width: none;
   }
 
@@ -105,11 +122,9 @@
 
   .navAdmin {
     padding-left: 1.25rem;
-    border-left: 1px solid var(--ifm-color-emphasis-200);
   }
 
   .navLink {
-    margin-bottom: -1px;
     padding: 0.5rem 0 0.6rem;
     border-bottom: 2px solid transparent;
   }
@@ -140,12 +155,10 @@
   line-height: 1.6;
 }
 
-/* Sections, divided by a hairline */
+/* Sections, set apart by space */
 
 .section {
-  margin-top: 2.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
+  margin-top: 3.5rem;
 }
 
 .sectionHead {
@@ -246,11 +259,10 @@
   font-size: 1.375rem;
 }
 
-/* Label and value rows, divided by rules */
+/* Label and value rows, with no rules: the labels' gray sets them apart */
 
 .rows {
   margin: 1.5rem 0 0;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
 }
 
 .row {
@@ -259,14 +271,8 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 0.25rem 1.5rem;
-  padding: 0.8rem 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  padding: 0.6rem 0;
   font-size: 0.9375rem;
-}
-
-/* The section below opens with its own rule. */
-.rows > .row:last-child {
-  border-bottom: 0;
 }
 
 .rowLabel {
@@ -299,7 +305,6 @@
 .list {
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--ifm-color-emphasis-200);
   list-style: none;
 }
 
@@ -310,7 +315,10 @@
   gap: 0.5rem 1rem;
   margin: 0;
   padding: 0.85rem 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.item + .item {
+  border-top: 1px solid var(--dash-rule);
 }
 
 .itemIcon {
@@ -368,7 +376,7 @@
   gap: 0.45rem;
   height: 2.125rem;
   padding: 0 0.875rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--dash-field);
   border-radius: 0.375rem;
   background: transparent;
   color: var(--ifm-font-color-base);
@@ -385,7 +393,7 @@
 }
 
 .button:hover:not(:disabled) {
-  border-color: var(--ifm-color-emphasis-600);
+  border-color: var(--dash-field-hover);
   color: var(--ifm-font-color-base);
   text-decoration: none;
 }
@@ -403,12 +411,12 @@
 }
 
 .buttonDanger {
-  border-color: color-mix(in srgb, var(--cpab-wrong-accent) 70%, transparent);
+  border-color: color-mix(in srgb, var(--cpab-wrong-accent) 25%, transparent);
   color: var(--cpab-wrong);
 }
 
 .buttonDanger:hover:not(:disabled) {
-  border-color: var(--cpab-wrong-accent);
+  border-color: color-mix(in srgb, var(--cpab-wrong-accent) 55%, transparent);
 }
 
 .buttonDangerSolid {
@@ -566,7 +574,7 @@
   width: 100%;
   height: 2.125rem;
   padding: 0 0.75rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--dash-field);
   border-radius: 0.375rem;
   background: transparent;
   color: var(--ifm-font-color-base);
@@ -661,16 +669,14 @@
   color: var(--cpab-note);
 }
 
-/* While an admin browses as a reader: a line over the page, with a rule in
-   the highlight color under it. */
+/* While an admin browses as a reader: a line of text over the page, with
+   Stop impersonating at its end. */
 .impersonating {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem 1rem;
   margin: 0 0 2rem;
-  padding: 0 0 0.75rem;
-  border-bottom: 2px solid var(--cpab-highlight);
   font-size: 0.875rem;
 }
 
@@ -678,17 +684,16 @@
   flex-shrink: 0;
 }
 
-/* Tabs over a list: the current one in the link color over a 2px rule */
+/* Tabs over a list: the current one in the link color over a 2px rule,
+   with no line under the others */
 
 .tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.25rem;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
 }
 
 .tab {
-  margin-bottom: -1px;
   padding: 0.5rem 0 0.6rem;
   border: 0;
   border-bottom: 2px solid transparent;
@@ -735,7 +740,7 @@
   font-size: 0.8125rem;
 }
 
-/* Tables: rules between rows, no fills or stripes. Infima styles every
+/* Tables: faint rules between rows, no fills, stripes, or outer lines. Infima styles every
    table, so these undo its borders, stripes, and block display. */
 
 .tableWrap {
@@ -764,15 +769,18 @@
 .table td {
   padding: 0.75rem 0.625rem;
   border: 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  border-bottom: 1px solid var(--dash-rule);
   text-align: left;
   vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
 }
 
 .table th {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
-  border-bottom-color: var(--ifm-color-emphasis-300);
   color: var(--ifm-color-emphasis-700);
   font-weight: 500;
   white-space: nowrap;
@@ -910,7 +918,6 @@
 .phoneList {
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--ifm-color-emphasis-300);
   list-style: none;
 }
 
@@ -920,8 +927,11 @@
   gap: 0.6rem;
   margin: 0;
   padding: 1rem 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
   font-size: 0.875rem;
+}
+
+.phoneRow + .phoneRow {
+  border-top: 1px solid var(--dash-rule);
 }
 
 .phoneMeta {
@@ -1086,7 +1096,10 @@
   gap: 0.25rem 1rem;
   margin: 0;
   padding: 0.7rem 0;
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--dash-rule);
 }
 
 .entryTime {
@@ -1188,12 +1201,10 @@
   }
 }
 
-/* Test accounts' credentials, once created: plain text with a bar on the
-   left, like a practice question's explanation. */
+/* Test accounts' credentials, once created: plain text, set apart by
+   space. */
 .credentials {
-  margin: 1.5rem 0 0;
-  padding: 0.25rem 0 0.25rem 1rem;
-  border-left: 2px solid var(--cpab-link-accent);
+  margin: 1.75rem 0 0;
 }
 
 .credentialsHead {
@@ -1242,7 +1253,7 @@
   max-height: calc(100vh - 2rem);
   padding: 1.5rem;
   overflow-y: auto;
-  border: 1px solid var(--ifm-color-emphasis-200);
+  border: 1px solid var(--dash-rule);
   border-radius: 0.75rem;
   background: var(--cpab-page-background);
   box-shadow:
