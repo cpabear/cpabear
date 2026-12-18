@@ -12,6 +12,7 @@ import React, {
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
+import { Popover } from "@base-ui/react/popover";
 import {
   ArrowUp,
   BookOpen,
@@ -31,6 +32,7 @@ import {
 } from "lucide-react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import Answer from "./Answer";
+import InfoIcon from "./InfoIcon";
 import { holdReadingPlace } from "./keepPlace";
 import { resetAskWidth, setAskWidth, widthLimits } from "./width";
 import { focusToggle } from "./Toggle";
@@ -59,7 +61,6 @@ import {
   restoreContext,
   setDraft,
   goToSignIn,
-  signOut,
   stop,
   updateTarget,
   useAskAI,
@@ -412,10 +413,13 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
   return (
     <div className={styles.chat}>
       <header className={styles.header}>
-        <Title className={styles.title}>
-          <img className={styles.titleHat} src={hat} alt="" width={64} height={60} />
-          {ASK_AI_NAME}
-        </Title>
+        <div className={styles.titleGroup}>
+          <Title className={styles.title}>
+            <img className={styles.titleHat} src={hat} alt="" width={64} height={60} />
+            {ASK_AI_NAME}
+          </Title>
+          <AboutAnswers />
+        </div>
         <div className={styles.headerActions}>
           {available ? (
             <IconButton
@@ -451,6 +455,39 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
       </header>
       <Body state={s} phone={phone} />
     </div>
+  );
+}
+
+/**
+ * The info button beside the panel's name, with the reminder that answers
+ * can be wrong in a popover: it opens on hover with a mouse, and on a click
+ * or tap.
+ */
+function AboutAnswers(): React.JSX.Element {
+  return (
+    <Popover.Root>
+      <Popover.Trigger
+        className={clsx(styles.iconButton, styles.info)}
+        aria-label={`About ${ASK_AI_NAME}'s answers`}
+        openOnHover
+        delay={150}
+      >
+        <InfoIcon />
+      </Popover.Trigger>
+      <Popover.Portal>
+        <Popover.Positioner
+          className={styles.infoPositioner}
+          side="bottom"
+          align="start"
+          sideOffset={6}
+          collisionPadding={12}
+        >
+          <Popover.Popup className={styles.infoPopup}>
+            Answers can be wrong. Check them against the chapter.
+          </Popover.Popup>
+        </Popover.Positioner>
+      </Popover.Portal>
+    </Popover.Root>
   );
 }
 
@@ -1203,18 +1240,15 @@ function Composer({
           </button>
         )}
       </div>
-      <div className={styles.footnote}>
-        <span>
-          {left === null
-            ? "Answers can be wrong. Check them against the chapter."
-            : left === 0
-              ? `No questions left today. More at ${resetTime(usage!.resetsAt)}.`
-              : `${left} of ${usage!.limit ?? 0} questions left today. Answers can be wrong.`}
-        </span>
-        <button type="button" className={styles.textButton} onClick={() => void signOut()}>
-          Sign out
-        </button>
-      </div>
+      {/* The day's count, for a reader with a daily limit. The reminder
+          that answers can be wrong is in the header's info popover. */}
+      {left === null ? null : (
+        <p className={styles.footnote}>
+          {left === 0
+            ? `No questions left today. More at ${resetTime(usage!.resetsAt)}.`
+            : `${left} of ${usage!.limit ?? 0} questions left today.`}
+        </p>
+      )}
     </div>
   );
 }
@@ -1249,13 +1283,11 @@ function GuestBar({ state }: { state: AskState }): React.JSX.Element {
           Create an account
         </button>
       </div>
-      <div className={styles.footnote}>
-        <span>
-          {state.guestPlayed > 0
-            ? `${left} of ${LIMITS.guestAnswers} answers left today without an account. Answers can be wrong.`
-            : "Answers can be wrong. Check them against the chapter."}
-        </span>
-      </div>
+      {state.guestPlayed > 0 ? (
+        <p className={styles.footnote}>
+          {left} of {LIMITS.guestAnswers} answers left today without an account.
+        </p>
+      ) : null}
     </div>
   );
 }
