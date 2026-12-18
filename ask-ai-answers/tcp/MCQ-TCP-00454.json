@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00454",
-  "hash": "7592ccde5e67",
+  "hash": "e05b8c298c7c",
   "answers": [
     {
-      "id": "MCQ-TCP-00454.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00454.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
       "text": "The answer is $18,000; $40,000. The §643(e)(3) election treats the land as sold to Sam at its fair market value, so the trust recognizes the gain and the land counts as a distribution at its value.\n\n**$0; $22,000.** This is the result without the election. Under the default rule of §643(e), the trust recognizes no gain, and the land counts at the lesser of its $12,000 basis or its $30,000 value, so distributions are $10,000 + $12,000 = $22,000. The trustee made the election, so the default does not apply.\n\n**$0; $40,000.** This takes the half of the election that helps, counting the land at $30,000, without the half that costs. The election works as a deemed sale to Sam, so the trust recognizes $30,000 - $12,000 = $18,000 of gain. That gain is the price of the larger deduction.\n\n**$18,000; $22,000.** This recognizes the gain but still counts the land at its old $12,000 basis. Once the trust is treated as selling the land to Sam for $30,000, the distribution counts at $30,000.\n\n**$18,000; $40,000.** This is the answer. The gain is $30,000 - $12,000 = $18,000. Distributions are the land's $30,000 plus Dana's $10,000 of cash, $40,000. A complex trust deducts the lesser of its distributions or DNI, and DNI is at least $80,000, so the deduction is $40,000.\n\nThe stem gives DNI without any gain on the land, but that does not change the answer: $40,000 is below DNI whether or not the gain adds to it. Sam's basis in the land is $30,000, and the election covers every in-kind distribution the trust makes in 2026.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if distributions had exceeded the $80,000 of DNI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00454.mcq-concept.v2",
+      "id": "MCQ-TCP-00454.mcq-concept.v3",
       "preset": "mcq-concept",
       "text": "This question tests how a trust measures a distribution of property instead of cash, and what the §643(e)(3) election changes.\n\nIn plain English, the default rule keeps an in-kind distribution neutral for the trust: it recognizes no gain or loss, and the beneficiary simply steps into the trust's basis. Because the distribution counts at the lesser of basis or value, a trust that hands out appreciated property deducts only its basis, and the beneficiary inherits the built-in gain. The election flips that: the trust is treated as selling the property to the beneficiary at fair market value.\n\n| | No election | §643(e)(3) election |\n|---|---|---|\n| Trust's gain | None | Fair market value less basis |\n| Amount distributed (for the deduction and the beneficiary) | Lesser of basis or value | Fair market value |\n| Beneficiary's basis | The trust's basis | Fair market value |\n\nThe election is made on the trust's return and covers every in-kind distribution the trust makes that year. The deduction itself still follows the complex trust rule: the lesser of the amounts distributed or DNI.\n\n| Kodiak Family Trust | No election | Election |\n|---|---:|---:|\n| Gain on the land | $0 | $18,000 |\n| Land counted at | $12,000 | $30,000 |\n| Plus Dana's cash | 10,000 | 10,000 |\n| Distribution deduction | $22,000 | $40,000 |\n\nWith the election, the trust recognizes $18,000, distributions total $40,000, and DNI of at least $80,000 does not limit them, so the answer is $18,000; $40,000. Sam takes a $30,000 basis in the land. See [Distributions of Property in Kind](/tcp/entity-tax-compliance/trusts#distributions-of-property-in-kind).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the election apply to a specific gift the instrument directs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00454.mcq-steps.v2",
+      "id": "MCQ-TCP-00454.mcq-steps.v3",
       "preset": "mcq-steps",
       "text": "1. **Check for the election.** The trustee made the §643(e)(3) election, so the land is treated as sold to Sam at its $30,000 fair market value.\n2. **Compute the trust's gain.** $30,000 - $12,000 = $18,000.\n3. **Value the land as a distribution.** With the election, it counts at fair market value: $30,000.\n4. **Add the cash.** Total distributions are $30,000 + $10,000 = $40,000.\n5. **Apply the DNI cap.** A complex trust deducts the lesser of its distributions or DNI. DNI is $80,000 before any gain on the land, so it is at least $80,000, and $40,000 is the smaller figure. There is no tax-exempt income to remove.\n6. **Answer in the order asked.** Gain first, then the deduction: $18,000; $40,000.\n\nIn an in-kind distribution question, find out first whether the election was made. It changes three numbers at once: the trust's gain, the amount distributed, and the beneficiary's basis.",
       "followups": [
@@ -36,12 +36,12 @@
         "How does a simple trust's deduction differ from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00454.mcq-explain-choices": 2,
-    "MCQ-TCP-00454.mcq-concept": 2,
-    "MCQ-TCP-00454.mcq-steps": 2
+    "MCQ-TCP-00454.mcq-explain-choices": 3,
+    "MCQ-TCP-00454.mcq-concept": 3,
+    "MCQ-TCP-00454.mcq-steps": 3
   }
 }

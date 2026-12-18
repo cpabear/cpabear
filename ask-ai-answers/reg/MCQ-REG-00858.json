@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00858",
-  "hash": "913ba833c732",
+  "hash": "adbf98a663fc",
   "answers": [
     {
-      "id": "MCQ-REG-00858.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00858.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a gift to a §501(c)(19) veterans' post. Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only §501(c)(3) organizations receive deductible charitable contributions.\n\n**A gift to a §501(c)(4) social welfare group.** The group is exempt, but contributions to it are generally not deductible as charitable contributions. Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit, and it is not on the list of organizations that can receive deductible gifts.\n\n**A gift to a §527 political action committee.** Contributions to political organizations are never deductible, as charitable contributions or otherwise.\n\n**A gift to a §501(c)(19) veterans' post.** This is the answer. The charitable deduction follows its own list, which includes veterans' organizations alongside §501(c)(3) organizations, governmental units, fraternal lodges (for charitable uses), and nonprofit cemetery companies.\n\n**Dues paid to a §501(c)(7) country club.** A social club is exempt on income from its members, but dues paid to it are personal expenses, not charitable contributions.\n\nEvery payment in the question goes to an organization that is exempt from federal income tax, so exemption cannot be the test. What decides it is whether the recipient is on the list of organizations that can receive deductible gifts.",
       "followups": [
@@ -12,10 +12,10 @@
         "Is a gift to a foreign charity deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00858.mcq-concept.v1",
+      "id": "MCQ-REG-00858.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the difference between an organization's exempt status and a donor's right to deduct a gift to it, the distinction the chapter calls the most tested.\n\nIn plain English, exemption means the organization does not pay tax on its own income. Deductibility means the donor gets a charitable deduction. They are separate questions with separate lists: §501(c) for exemption and §170(c) for the deduction.\n\n| Organization | Exempt from income tax? | Gifts deductible as charitable contributions? |\n|---|---|---|\n| §501(c)(3) charity | Yes, except on UBTI | Yes |\n| §501(c)(19) veterans' organization | Yes | Yes |\n| §501(c)(4) social welfare | Yes, except on UBTI | Generally no |\n| §501(c)(7) social club | Yes, on member income | No |\n| §527 political organization | Yes, on exempt function income | No |\n\nBesides §501(c)(3) organizations, the few others whose gifts are deductible include governmental units and veterans' organizations. Payments to other exempt organizations may sometimes be deductible as business expenses, but they are never charitable contributions.\n\nAll four of Sarah's payments go to exempt organizations. Only the veterans' post is also on the deductibility list, so the gift to it is the deductible one. See [Summary](/reg/taxation-of-entities/tax-exempt-organizations#summary).",
       "followups": [
@@ -24,12 +24,12 @@
         "Is a gift to a private foundation deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00858.mcq-explain-choices": 1,
-    "MCQ-REG-00858.mcq-concept": 1,
+    "MCQ-REG-00858.mcq-explain-choices": 2,
+    "MCQ-REG-00858.mcq-concept": 2,
     "MCQ-REG-00858.mcq-remember": 1
   }
 }

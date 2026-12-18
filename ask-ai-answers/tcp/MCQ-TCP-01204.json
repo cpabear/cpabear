@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01204",
-  "hash": "603a38bb9730",
+  "hash": "3e02e289cf5b",
   "answers": [
     {
-      "id": "MCQ-TCP-01204.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01204.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $75,000. Unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, but it can never exceed the net §1231 gain.\n\n**$55,000.** This subtracts the $45,000 equipment loss from the $100,000 of depreciation. The net §1231 gain caps the 25% layer; it does not reduce it dollar for dollar. Here the cap is $75,000, so the loss reduces the layer by only $25,000.\n\n**$75,000.** This is the answer. The building's gain is §1231 gain, because straight-line depreciation leaves no §1250 recapture, and the equipment loss is a §1231 loss. They net to $75,000. The lesser of the building's gain or its depreciation is $100,000, which is more than the net §1231 gain, so unrecaptured §1250 gain is $75,000.\n\n**$100,000.** This stops at the lesser of the building's gain or its depreciation. That is where the computation starts, but the result is limited to the net §1231 gain, which the equipment loss reduced.\n\n**$120,000.** This treats the building's whole gain as unrecaptured §1250 gain. Only the part that reflects depreciation is taxed at up to 25%, and the net §1231 gain limits even that.\n\nAll of Hayden's $75,000 net long-term capital gain is in the 25% layer, and none is left for the lower rates. The equipment loss came out of the lower-rate gain first: had the loss been $15,000, the net §1231 gain would have been $105,000, and the 25% layer would still have been $100,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "Where is unrecaptured §1250 gain reported on Schedule D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01204.mcq-concept.v1",
+      "id": "MCQ-TCP-01204.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how unrecaptured §1250 gain is measured when the year's §1231 items include a loss.\n\nThe idea: when an individual sells a building depreciated straight-line, there is no §1250 recapture, so the gain is §1231 gain. But the part of it that reflects depreciation is taxed at up to 25% rather than 0%, 15%, or 20%, because the depreciation offset ordinary income. That 25% layer exists only inside a net §1231 gain that becomes long-term capital gain, so it is limited by that gain.\n\nThe rule: unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, limited to the net §1231 gain and reduced first by any lookback recapture. It is entered on Schedule D, line 19.\n\nApplied to Hayden: the building's $120,000 gain and the equipment's $45,000 loss net to a $75,000 net §1231 gain, all long-term capital gain because there is no lookback. The building's starting figure is $100,000, the lesser of its gain or its depreciation, but the limit cuts it to $75,000. All of Hayden's long-term capital gain is in the 25% layer.\n\nThe chapter's [Summary](/tcp/property-transactions/reviewing-asset-disposition-schedules#summary) states the rule in one line, and Logan's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution) shows the lookback reducing it.",
       "followups": [
@@ -24,10 +24,10 @@
         "Does a corporation have an unrecaptured §1250 gain layer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01204.mcq-steps.v1",
+      "id": "MCQ-TCP-01204.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Characterize the building's gain.** Straight-line depreciation means no §1250 recapture, so the $120,000 gain is §1231 gain.\n2. **Characterize the equipment loss.** A sale at a loss has no recapture, so the $45,000 is a §1231 loss.\n3. **Net the §1231 items.** $120,000 - $45,000 = $75,000 net §1231 gain, all long-term capital gain, since there is no lookback.\n4. **Start the 25% layer.** The lesser of the building's $120,000 gain or its $100,000 of depreciation is $100,000.\n5. **Apply the limit.** The lesser of $100,000 or the $75,000 net §1231 gain is $75,000.\n\nUnrecaptured §1250 gain is $75,000. On the exam, net the §1231 items before you size the 25% layer.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a 2023 net §1231 loss change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01204.mcq-explain-choices": 1,
-    "MCQ-TCP-01204.mcq-concept": 1,
-    "MCQ-TCP-01204.mcq-steps": 1
+    "MCQ-TCP-01204.mcq-explain-choices": 2,
+    "MCQ-TCP-01204.mcq-concept": 2,
+    "MCQ-TCP-01204.mcq-steps": 2
   }
 }

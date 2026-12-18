@@ -45,7 +45,7 @@ Bear Co. has been an S corporation since it was formed. It has 40 shareholders, 
   > Shares that differ only in voting rights are one class of stock, so nonvoting common stock does not create a second class.
 - Earning passive income of 40% of gross receipts for 3 years
   > The passive income test can end the election only for a corporation with accumulated E&P from C corporation years. Bear has always been an S corporation, so it has none.
-- Admitting a §501(c)(3) public charity as a shareholder
+- Admitting a Section 501(c)(3) public charity as a shareholder
   > A §501(c)(3) organization is an eligible shareholder, and adding one brings Bear to only 41 shareholders.
 
 An S corporation must have only eligible shareholders (U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations, including §501(c)(3) charities), no more than 100 shareholders, and one class of stock. A sale to a nonresident alien breaks the first rule, so the election terminates on the date of the sale. Voting differences are allowed, and the excess passive income test applies only to former C corporations with accumulated E&P.
@@ -61,7 +61,7 @@ Kodiak Corp., an S corporation, has the following shareholders on December 31, 2
 | Unrelated individuals, all U.S. citizens | 90 |
 | One family: a grandmother, her 3 children, their 3 spouses, and her 5 grandchildren | 12 |
 | The estate of a deceased shareholder | 1 |
-| A §501(c)(3) public charity | 1 |
+| A Section 501(c)(3) public charity | 1 |
 
 How many shareholders does Kodiak have for purposes of the 100-shareholder limit?
 
@@ -307,7 +307,7 @@ Panda Industries, an S corporation, reports the following for the current year:
 | Salaries to employees who own no stock | 150,000 |
 | Salary to Lin, the sole shareholder, who works full time (reasonable compensation) | 90,000 |
 | MACRS depreciation | 40,000 |
-| §179 expense | 25,000 |
+| Section 179 expense | 25,000 |
 | Charitable contributions | 10,000 |
 | Distributions to Lin | 70,000 |
 
@@ -674,7 +674,7 @@ Jamie owns all of the stock of Honey Security, an S corporation, and materially 
 | Item | Amount |
 |---|---:|
 | Ordinary business loss | \$36,000 |
-| Net §1231 loss | 12,000 |
+| Net Section 1231 loss | 12,000 |
 | Cash charitable contributions | 12,000 |
 
 Before the at-risk and passive activity limits, what amount of the ordinary business loss may Jamie deduct for 2026?

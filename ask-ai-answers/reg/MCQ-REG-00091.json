@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00091",
-  "hash": "20166e605fe1",
+  "hash": "9066d123c8bd",
   "answers": [
     {
-      "id": "MCQ-REG-00091.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00091.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the auditor must produce them, because no accountant work-product privilege protects them. In *United States v. Arthur Young & Co.* (1984), the Supreme Court held that an independent auditor's tax accrual workpapers are not protected by any work-product privilege for accountants, so the IRS may summon them.\n\n**The auditor must produce them, because no accountant work-product privilege protects them.** This is the answer. The IRS may summon records and testimony from anyone holding information relevant to a taxpayer's liability, including the taxpayer's auditor. Tax accrual workpapers, the analysis supporting the reserve for income taxes in Polar's financial statements, are exactly what *Arthur Young* held the IRS may reach.\n\n**The auditor may refuse, because working papers belong to the auditor, not the client.** Ownership answers a different question: who keeps the papers when the engagement ends. Owning the working papers does not let a CPA keep them from the IRS, because a summons reaches records held by anyone with relevant information.\n\n**The auditor may refuse, because the AICPA Code bars disclosure without Polar's consent.** The Code's confidentiality rule has an exception for a valid subpoena or summons. Complying with the IRS summons is not a breach of confidentiality, so Polar's consent is not needed.\n\n**The auditor may refuse, because §7525 protects all of a CPA's work for a client in a civil examination.** Section 7525 protects tax advice given to a client, not everything a CPA prepares. An auditor's workpapers supporting the financial statements are not that kind of advice.\n\nPolar's objection, that the workpapers analyze its most uncertain tax positions, is there to distract; it is not a legal ground for refusing. Pointing the IRS to uncertain positions is part of what makes the workpapers relevant.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can a taxpayer's Fifth Amendment right block a summons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00091.mcq-concept.v1",
+      "id": "MCQ-REG-00091.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the IRS's power to summon a CPA's working papers, and the arguments that do not stop it.\n\nThe IRS may summon books, records, papers, and testimony from anyone who holds information relevant to a taxpayer's liability. A CPA or auditor is often that person. The question is whether anything lets the auditor say no. The chapter takes the likely arguments one at a time:\n\n| Argument | Why it fails here |\n|---|---|\n| An accountant work-product privilege | None exists: *United States v. Arthur Young & Co.* (1984) |\n| The auditor owns the working papers | Ownership does not shield documents from a summons |\n| The AICPA Code's confidentiality rule | Its exception lets a member comply with a valid summons |\n| The §7525 privilege | It covers tax advice to a client, not audit workpapers |\n\nIn *Arthur Young*, the Supreme Court held that an independent auditor's tax accrual workpapers, the analysis supporting the reserve for income taxes in the financial statements, are not protected by any work-product privilege for accountants. Polar's facts are the same: the IRS is examining Polar's return and has summoned the auditor's tax accrual workpapers. None of the arguments applies, so the auditor must produce them. Privileges that do exist, §7525 for tax advice in a noncriminal matter and a Kovel arrangement, can still justify withholding a document, but neither covers audit workpapers. See [IRS Summonses for Working Papers](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers).",
       "followups": [
@@ -24,12 +24,12 @@
         "Does producing the workpapers breach the CPA's confidentiality duty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00091.mcq-explain-choices": 1,
-    "MCQ-REG-00091.mcq-concept": 1,
+    "MCQ-REG-00091.mcq-explain-choices": 2,
+    "MCQ-REG-00091.mcq-concept": 2,
     "MCQ-REG-00091.mcq-remember": 1
   }
 }

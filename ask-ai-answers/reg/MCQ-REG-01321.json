@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-01321",
-  "hash": "4c9b5bc5041e",
+  "hash": "506a17621808",
   "answers": [
     {
-      "id": "MCQ-REG-01321.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01321.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is No; no. A contribution to a §527 political organization is not a charitable contribution, and it is not subject to gift tax.\n\n**Yes; yes.** This treats the committee as a charity and the contribution as a gift. Neither is right: a political organization is not on the list of recipients of deductible gifts, and contributions to it are outside the gift tax.\n\n**Yes; no.** This gets the gift tax right but treats the contribution as deductible. Political contributions are never deductible, as charitable contributions or as business expenses. Only §501(c)(3) organizations and a few others, such as governmental units and veterans' organizations, receive deductible gifts.\n\n**No; yes.** This gets the deduction right but treats the $25,000 as a gift subject to tax, perhaps because it is more than the annual exclusion. The annual exclusion does not matter here: contributions to a political organization are not subject to gift tax at all.\n\n**No; no.** This is the answer. Derek cannot deduct the $25,000, and he owes no gift tax on it. The committee, for its part, pays no tax on the contribution, because contributions are exempt function income.\n\nDerek's AGI and his decision to itemize are facts the rule does not use: a political contribution is not deductible however he files.",
       "followups": [
@@ -12,10 +12,10 @@
         "What income of a §527 organization is exempt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01321.mcq-concept.v1",
+      "id": "MCQ-REG-01321.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how contributions to a §527 political organization are treated on both sides. The idea: the Code does not tax the money people give to political campaigns, but it does not subsidize it either.\n\nA §527 political organization is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office. The rules:\n\n- Its **exempt function income** (contributions, membership dues, and political fundraising proceeds) is not taxed.\n- Its **other income**, such as investment income, is taxed at the highest corporate rate.\n- **Contributions to it** are not deductible as charitable contributions, and they are not subject to gift tax.\n\nApplied to Derek: the Ursa Political Action Committee is a §527 organization, so his $25,000 contribution is not deductible, whatever his AGI and whether or not he itemizes. It is also outside the gift tax, so its size does not matter. The committee pays no tax on the $25,000, because contributions are exempt function income.\n\nThe contrast to keep in mind: a gift to a §501(c)(3) charity is deductible, while a contribution to a political organization never is.\n\nSee [Section 527 Political Organizations](/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations).",
       "followups": [
@@ -24,11 +24,11 @@
         "Can a §501(c)(3) charity support this committee's candidates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-01321.mcq-explain-choices": 1,
-    "MCQ-REG-01321.mcq-concept": 1
+    "MCQ-REG-01321.mcq-explain-choices": 2,
+    "MCQ-REG-01321.mcq-concept": 2
   }
 }

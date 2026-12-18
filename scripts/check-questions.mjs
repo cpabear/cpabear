@@ -12,7 +12,7 @@
 // 3. Lints each question: four choices, amounts in ascending order, the
 //    answer not the longest text choice, no calendar years outside REG and
 //    TCP, no unescaped dollar signs, untagged journal lines, or references to
-//    "choice A". Also flags the characters the AI Agent Policy bans, and a
+//    "choice A", or a stem or choice that cites a source by number. Also flags the characters the AI Agent Policy bans, and a
 //    question that does not close its section or makes a run of three. The
 //    chapter's review set (a closing "## Review Questions" section with the
 //    ID review-questions) is the one place a longer run is allowed in a
@@ -69,6 +69,16 @@ function amount(text) {
   const value = Number(m[3].replace(/,/g, ""));
   return m[1] || m[2] ? -value : value;
 }
+
+// A source cited by number in a stem or choice. The exam names a source by
+// its title ("Under the Internal Revenue Code", "Under PCAOB standards") and
+// gives a number only where it is the item's everyday name, so those names
+// are allowed (see "Practice Questions" in AGENTS.md), as are the
+// Sarbanes-Oxley sections.
+const CITATION =
+  /§|\bSections? \d|\bIRC\b|\bCode [Ss]ection|\bAS[CU] \d|Accounting Standards Codification|\bthe Codification\b|\b(?:AU-C|AR-C|AT-C) ?\d|\bAS \d{4}\b|\bGASB (?:Statement )?(?:No\. )?\d|Treas\. Reg|Rev\. (?:Rul|Proc)\b|\bPCAOB Rule \d|\bArticle \d/;
+const CITATION_NAMES =
+  /\bSections? (?:179|1231|1245|1250|1244|754|501\(c\)(?:\(\d+\))?|527|197|83\(b\)|1202|338(?:\(h\)\(10\))?)(?![\d(])|\bSection (?:30[0-9]|40[0-9]|10A)\b|\b(?:and|or) (?:1245|1250)\b/g;
 
 const MCQ_OPEN = /^<MultipleChoice\b[^>]*>$/;
 const seenIds = new Map();
@@ -198,6 +208,17 @@ for (const file of files(args.length ? args : defaults)) {
         report(file, n, "journal line without a type code");
       if (/\bchoice [A-D]\b/.test(line)) report(file, n, 'refers to "choice A-D"; the card shows no letters');
     });
+    // Citations: the stem (before the first choice) and the choices, not the
+    // explanations, which may cite by number.
+    const firstChoice = choices.length ? choices[0].line : end + 1;
+    for (let n = start + 2; n <= end; n++) {
+      const line = lines[n - 1];
+      const isStem = n < firstChoice;
+      if (!isStem && !/^- /.test(line)) continue;
+      const cite = line.replace(CITATION_NAMES, "").match(CITATION);
+      // ISC cites the GDPR by article, as its blueprint does.
+      if (cite && !(exam === "isc" && cite[0].startsWith("Article"))) report(file, n, `cites "${cite[0]}" by number: name the rule or the source by its title`);
+    }
     // Placement: a question closes its section, so the next line is a
     // heading, a section break, or the end of the chapter. A long section may
     // end with two questions in a row, never three.

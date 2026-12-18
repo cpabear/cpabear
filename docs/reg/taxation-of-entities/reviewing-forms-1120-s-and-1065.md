@@ -163,7 +163,7 @@ Buildings placed in service after 1986 are depreciated straight-line, so their s
 
 <MultipleChoice id="MCQ-REG-00811">
 
-Grizzly Inc. has always been an S corporation. In 2026 it sells three assets it had used in its business for more than a year. It depreciated each under MACRS and claimed no §179 deduction on any of them.
+Grizzly Inc. has always been an S corporation. In 2026 it sells three assets it had used in its business for more than a year. It depreciated each under MACRS and claimed no Section 179 deduction on any of them.
 
 | Asset | Cost | Depreciation taken | Sale price |
 |---|---:|---:|---:|
@@ -188,7 +188,7 @@ The machine's adjusted basis is \$30,000, so its gain is \$60,000: \$50,000 of �
 
 <MultipleChoice id="MCQ-REG-00812">
 
-Polar Partners sells an office building it has used in its business for eight years for \$650,000. The building cost \$600,000, and Polar has deducted \$120,000 of straight-line depreciation on it. All of Polar's partners are individuals. What amount should Polar report as unrecaptured §1250 gain on Schedule K, line 9c?
+Polar Partners sells an office building it has used in its business for eight years for \$650,000. The building cost \$600,000, and Polar has deducted \$120,000 of straight-line depreciation on it. All of Polar's partners are individuals. What amount should Polar report as unrecaptured Section 1250 gain on Schedule K, line 9c?
 
 - \$0
   > This treats straight-line depreciation as leaving nothing to report. There is no §1250 recapture, but the gain up to the depreciation taken is unrecaptured §1250 gain, which the partners need for the 25% rate.
@@ -479,7 +479,7 @@ Schedule K, line 14a, then follows the self-employment rules. A general partner'
 
 <MultipleChoice id="MCQ-REG-00824">
 
-Grizzly Partners' draft 2026 Form 1065 includes in salaries and wages on line 9 \$50,000 that it paid through its payroll to Jordan, a general partner with a 20% share of every item, and its payroll software issued Jordan a Form W-2. The draft reports ordinary business income of \$300,000, after deducting the \$50,000, along with \$4,000 of interest income and a \$10,000 net §1231 gain. No other partner was paid for services. After the reviewer corrects the return, what amount should Jordan's Schedule K-1 report as net earnings from self-employment?
+Grizzly Partners' draft 2026 Form 1065 includes in salaries and wages on line 9 \$50,000 that it paid through its payroll to Jordan, a general partner with a 20% share of every item, and its payroll software issued Jordan a Form W-2. The draft reports ordinary business income of \$300,000, after deducting the \$50,000, along with \$4,000 of interest income and a \$10,000 net Section 1231 gain. No other partner was paid for services. After the reviewer corrects the return, what amount should Jordan's Schedule K-1 report as net earnings from self-employment?
 
 - \$60,000
   > This is Jordan's share of ordinary business income alone, treating the \$50,000 as wages. A partner cannot be an employee, so the payment is a guaranteed payment and is self-employment income.
@@ -496,7 +496,7 @@ The \$50,000 moves from line 9 to line 10 as a guaranteed payment and goes on Sc
 
 <MultipleChoice id="MCQ-REG-00825">
 
-After review, Polar Partners' 2026 Form 1065 reports ordinary business income of \$240,000. That amount includes \$40,000 of §1245 depreciation recapture carried from Form 4797, Part II, and is after deducting a \$30,000 guaranteed payment to Sarah for services. Polar also reports \$6,000 of interest income and a \$20,000 net §1231 gain on Schedule K. Sarah is a general partner with a 50% share of every item other than the guaranteed payment. What amount should Sarah's Schedule K-1 report as net earnings from self-employment?
+After review, Polar Partners' 2026 Form 1065 reports ordinary business income of \$240,000. That amount includes \$40,000 of Section 1245 depreciation recapture carried from Form 4797, Part II, and is after deducting a \$30,000 guaranteed payment to Sarah for services. Polar also reports \$6,000 of interest income and a \$20,000 net Section 1231 gain on Schedule K. Sarah is a general partner with a 50% share of every item other than the guaranteed payment. What amount should Sarah's Schedule K-1 report as net earnings from self-employment?
 
 - \$100,000
   > This leaves out the guaranteed payment. A guaranteed payment for services is self-employment income to the partner who receives it.
@@ -533,7 +533,7 @@ Bear Co., an S corporation whose two shareholders both work in its business, rep
 | Net long-term capital gain on investment stock | 10,000 |
 | Tax-exempt interest | 2,000 |
 
-Assuming each shareholder can deduct his or her full share of the §179 deduction, what is the total qualified business income from Bear's business?
+Assuming each shareholder can deduct his or her full share of the Section 179 deduction, what is the total qualified business income from Bear's business?
 
 - [o] \$220,000
   > Ordinary business income less the §179 deduction, \$250,000 - \$30,000. The interest, the capital gain, and the tax-exempt interest are not QBI.
@@ -579,7 +579,7 @@ Polar Partners is preparing its 2026 Form 1065. Which of the following elections
 
 - Electing out of bonus depreciation for a class of property
   > The partnership makes this election on its own return, and it binds every partner.
-- Electing to expense equipment under §179
+- Electing to expense equipment under Section 179
   > The partnership makes the §179 election and separately states the deduction. The partners then apply the §179 limits again, but they do not make the election.
 - Choosing the method of accounting for inventories
   > Accounting methods are chosen by the partnership and apply to the income every partner reports.
@@ -906,7 +906,7 @@ Self-employment earnings for a general partner are his or her share of ordinary 
 
 <MultipleChoice id="MCQ-REG-00832">
 
-After review, Kodiak Partners, a general partnership, reports 2026 ordinary business income of \$200,000, after deducting a \$40,000 guaranteed payment to Jordan for services. It also reports \$8,000 of interest income, a \$12,000 net §1231 gain, and \$10,000 of tax-exempt interest. Jordan, a general partner, has a 25% share of every item other than the guaranteed payment. What amount should Jordan's Schedule K-1 report as net earnings from self-employment?
+After review, Kodiak Partners, a general partnership, reports 2026 ordinary business income of \$200,000, after deducting a \$40,000 guaranteed payment to Jordan for services. It also reports \$8,000 of interest income, a \$12,000 net Section 1231 gain, and \$10,000 of tax-exempt interest. Jordan, a general partner, has a 25% share of every item other than the guaranteed payment. What amount should Jordan's Schedule K-1 report as net earnings from self-employment?
 
 - \$50,000
   > This is Jordan's 25% share of ordinary business income alone. A guaranteed payment for services is also self-employment income.
@@ -1079,7 +1079,7 @@ Kodiak Partners, a general partnership that runs fitness centers, reports ordina
 | Depreciation and property taxes on the leased part of the building, among the page 1 deductions | 15,000 |
 | Loss on the sale of a delivery truck used in the business for three years, in other deductions | 8,000 |
 | Interest on a loan whose proceeds bought corporate bonds held for investment, in interest expense | 6,000 |
-| §1245 recapture on equipment sold during the year, carried from Form 4797, Part II | 20,000 |
+| Section 1245 recapture on equipment sold during the year, carried from Form 4797, Part II | 20,000 |
 
 Every other item is correct. What is Kodiak's corrected ordinary business income?
 
@@ -1098,7 +1098,7 @@ The rental's net income, \$45,000 - \$15,000 = \$30,000, moves to Form 8825 and 
 
 <MultipleChoice id="MCQ-REG-00839">
 
-Bear Co., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Nora owned 250 shares until she sold all of them to Derek on May 26, 2026, so for 2026 Nora is treated as holding them for 146 days and Derek for 219 days of the 365-day year. On November 2, 2026, Bear sold a warehouse it had used in its business for ten years, at a net §1231 gain of \$73,000. Bear's 2026 ordinary business income is \$400,000, and it did not elect to close its books. What amount of net §1231 gain should Nora's 2026 Schedule K-1 report?
+Bear Co., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Nora owned 250 shares until she sold all of them to Derek on May 26, 2026, so for 2026 Nora is treated as holding them for 146 days and Derek for 219 days of the 365-day year. On November 2, 2026, Bear sold a warehouse it had used in its business for ten years, at a net Section 1231 gain of \$73,000. Bear's 2026 ordinary business income is \$400,000, and it did not elect to close its books. What amount of net Section 1231 gain should Nora's 2026 Schedule K-1 report?
 
 - \$0
   > This allocates the gain only to the shareholders on the day of the sale, which is the result of closing the books. Without that election, every item is spread evenly over the year, whenever it occurred.
@@ -1132,7 +1132,7 @@ Correcting the return moves the \$20,000 of contributions to Schedule K, line 12
 
 <MultipleChoice id="MCQ-REG-00841">
 
-Ben, a 25% partner in Polar Partners, had a tax capital account of \$60,000 on January 1, 2026. His 2026 Schedule K-1 shows a \$20,000 share of ordinary business income and a \$4,000 share of the §179 deduction. During 2026, Polar distributed to Ben \$10,000 of cash and land with an adjusted basis to Polar of \$15,000 and a fair market value of \$25,000. What ending capital account should Ben's K-1 report in item L?
+Ben, a 25% partner in Polar Partners, had a tax capital account of \$60,000 on January 1, 2026. His 2026 Schedule K-1 shows a \$20,000 share of ordinary business income and a \$4,000 share of the Section 179 deduction. During 2026, Polar distributed to Ben \$10,000 of cash and land with an adjusted basis to Polar of \$15,000 and a fair market value of \$25,000. What ending capital account should Ben's K-1 report in item L?
 
 - \$41,000
   > This reduces the capital account by the land's \$25,000 fair market value. The tax basis method uses the partnership's \$15,000 adjusted basis in the land.

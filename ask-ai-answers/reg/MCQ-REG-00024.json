@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00024",
-  "hash": "24e25c4882bf",
+  "hash": "f3fdc0884fcb",
   "answers": [
     {
-      "id": "MCQ-REG-00024.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00024.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $1,000. For a tax shelter, a position is unreasonable under §6694(a) unless the preparer reasonably believes it is more likely than not to be sustained, and disclosure does not change that. The CPA concluded the position fell short of that standard, she cannot show reasonable cause, and the penalty is the greater of $1,000 or 50% × $1,600 = $800, which is $1,000.\n\n**$0.** This applies the protections for an ordinary position: substantial authority if undisclosed, or a reasonable basis if disclosed. The CPA had both, which would be plenty for an ordinary position. But a tax shelter position needs a reasonable belief that it is more likely than not to be sustained, and neither substantial authority nor the Form 8275 disclosure meets that standard.\n\n**$800.** This is 50% × $1,600 = $800, with no minimum. The §6694(a) penalty is the greater of $1,000 or 50% of the income the preparer derived from the return, so the $1,000 minimum controls.\n\n**$1,000.** This is the answer. The position was unreasonable for a tax shelter, the reasonable cause defense is unavailable, and $1,000 is greater than $800.\n\n**$5,000.** This is the minimum §6694(b) penalty for a willful attempt or reckless or intentional disregard. The CPA believed the position had substantial authority and disclosed it, which shows neither willfulness nor recklessness, so §6694(a) is the penalty that applies.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does disclosure ever help with a reportable transaction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00024.mcq-concept.v1",
+      "id": "MCQ-REG-00024.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the special standard §6694(a) applies to tax shelters and reportable transactions, along with the penalty's $1,000 minimum.\n\nIn plain English, tax shelters and reportable transactions get a stricter test. For ordinary positions, disclosure lets the preparer get by with a lower standard. For tax shelters, it does not.\n\n| Position | Standard the preparer needs |\n|---|---|\n| Not disclosed | Substantial authority |\n| Disclosed (Form 8275 or 8275-R, or on the return) | Reasonable basis |\n| Tax shelter or reportable transaction | A reasonable belief that it is more likely than not to be sustained; disclosure does not help |\n\nA position that misses its standard is unreasonable. If the understatement results from it and the preparer cannot show reasonable cause and good faith, the penalty is the greater of $1,000 or 50% of the income the preparer derived (or will derive) from the return.\n\nGrizzly's position is on a tax shelter, so only the more-likely-than-not standard counts. The CPA concluded the position had substantial authority but was not more likely than not to be sustained, so it fell short, and the Form 8275 disclosure does not help. She has no reasonable cause defense. Half of her $1,600 fee is $800, below the minimum, so the penalty is $1,000. See [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
       "followups": [
@@ -24,10 +24,10 @@
         "Could the CPA's conduct also draw Circular 230 discipline?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00024.mcq-steps.v1",
+      "id": "MCQ-REG-00024.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Choose the subsection.** The CPA believed the position had substantial authority and disclosed it, so nothing suggests willfulness or recklessness. This is §6694(a).\n2. **Identify the kind of position.** It is a tax shelter, so the standard is a reasonable belief that the position is more likely than not to be sustained, and disclosure does not help.\n3. **Test the position.** The CPA concluded it was not more likely than not to be sustained, so it falls short and is unreasonable.\n4. **Check the defense.** She cannot show reasonable cause and good faith, so the penalty applies.\n5. **Compute 50% of the fee.** 50% × $1,600 = $800.\n6. **Apply the minimum.** The penalty is the greater of $1,000 or $800, so it is $1,000.\n\nOn the exam, check the minimum whenever the fee is small: under §6694(a), 50% of any fee below $2,000 is less than $1,000, so the minimum controls.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would §6694(b) change the amount here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00024.mcq-explain-choices": 1,
-    "MCQ-REG-00024.mcq-concept": 1,
-    "MCQ-REG-00024.mcq-steps": 1
+    "MCQ-REG-00024.mcq-explain-choices": 2,
+    "MCQ-REG-00024.mcq-concept": 2,
+    "MCQ-REG-00024.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00088",
-  "hash": "9aa88a9e1967",
+  "hash": "40207050de7f",
   "answers": [
     {
-      "id": "MCQ-REG-00088.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00088.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is the CPA's letter, requested by the IRS in a civil examination. Section 7525 protects tax advice from a federally authorized tax practitioner, such as a CPA, to the same extent as advice from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings.\n\n**The CPA's letter, requested by the IRS in a civil examination.** This is the answer. The letter is tax advice: it answers whether the sale of the division can be structured to defer the gain. The CPA is a federally authorized tax practitioner, and a civil IRS examination is a noncriminal tax matter before the IRS. Every condition of the privilege is met.\n\n**The CPA's letter, requested by prosecutors in a criminal tax case.** Same letter, wrong setting. The §7525 privilege applies only in noncriminal matters, so it gives no protection once the matter is a criminal prosecution.\n\n**The CPA's letter, requested by a state revenue department in a state audit.** Same letter, wrong government. Section 7525 covers federal tax matters before the IRS and noncriminal federal tax proceedings in federal court. Any protection in a state audit would have to come from state law, such as a state accountant-client privilege.\n\n**The CPA's return preparation workpapers, requested by the IRS in a civil examination.** Right setting, wrong kind of document. The privilege covers tax advice, not return preparation. Information gathered to prepare a return is meant to be reported to the IRS, not kept from it.\n\nNotice how the choices are built: three use the same letter in different settings, and one uses a different document in the right setting. Only one pairs tax advice with a civil federal matter.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can the IRS summon the CPA's return workpapers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00088.mcq-concept.v1",
+      "id": "MCQ-REG-00088.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the federally authorized tax practitioner privilege under §7525, the narrow federal protection for a CPA's tax advice.\n\nA privilege lets a client refuse to disclose a communication, even in litigation. Federal law recognizes no general accountant-client privilege. What §7525 does is put a CPA's tax advice on the same footing as an attorney's, within strict limits:\n\n| Test | Protected | Not protected |\n|---|---|---|\n| What the communication is | Tax advice | Return preparation, and written communications promoting a tax shelter |\n| What kind of matter | Noncriminal | Criminal |\n| Which forum | Before the IRS, or a federal tax proceeding in federal court | A state tax audit, where only state law could help |\n\nApply the three tests to Grizzly. The letter answering whether the division sale can defer the gain is tax advice, so it passes the first test, and the workpapers for the return reporting the sale fail it. A criminal case fails the second test, and a state audit fails the third. Only the advice letter, requested by the IRS in a civil examination, passes all three. The chapter's Cub Entertainment example draws the same lines: the advice memo is protected in the IRS examination, the return worksheets are not, and nothing is protected under §7525 once the investigation turns criminal. See [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
       "followups": [
@@ -24,12 +24,12 @@
         "How does a Kovel arrangement differ from §7525?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00088.mcq-explain-choices": 1,
-    "MCQ-REG-00088.mcq-concept": 1,
+    "MCQ-REG-00088.mcq-explain-choices": 2,
+    "MCQ-REG-00088.mcq-concept": 2,
     "MCQ-REG-00088.mcq-remember": 1
   }
 }

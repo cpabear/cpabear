@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00620",
-  "hash": "b080047356a2",
+  "hash": "87d4b4badef1",
   "answers": [
     {
-      "id": "MCQ-TCP-00620.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00620.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $15,000; $45,000. Section 751 applies to a sale at a loss too: the recapture is ordinary income, and the capital loss is whatever is left of the overall loss, which makes it larger.\n\n**$0; $30,000.** This treats the whole $60,000 - $90,000 = $30,000 loss as capital because the sale produced a loss. Section 751 does not turn off when the overall result is a loss. Jordan's share of the §1245 recapture would be ordinary income if Grizzly sold the equipment, so it is ordinary income on the sale of his interest.\n\n**$15,000; $15,000.** This reduces the capital loss by the ordinary income: $30,000 - $15,000 = $15,000. That gets the netting backward. Taking $15,000 of income out of a $30,000 net loss leaves a $45,000 loss behind. On this answer Jordan's results would net to $0, not a $30,000 loss.\n\n**$15,000; $30,000.** This reports the ordinary income but leaves the capital loss at the overall loss. Jordan's results would then net to a $15,000 loss, half of his actual $30,000 loss. The two pieces must add back to the overall result.\n\n**$15,000; $45,000.** This is the answer. The overall loss is $30,000. The hot asset, the equipment's recapture, would give Jordan $15,000 of ordinary income. The capital piece is the overall result minus the ordinary piece: -$30,000 - $15,000 = -$45,000, a $45,000 capital loss. It matches his $45,000 share of the loss on the land.\n\nAs an individual, Jordan pays full rates on the $15,000 of ordinary income but can use the capital loss only against capital gains plus $3,000 of ordinary income a year.",
       "followups": [
@@ -12,10 +12,10 @@
         "Would receivables work the same way as recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00620.mcq-concept.v1",
+      "id": "MCQ-TCP-00620.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how §751 works when a partner sells an interest at a **loss**.\n\nThe idea is that §751 carves the ordinary piece out first, whatever the overall result. The capital piece is not computed on its own; it is the leftover. So a sale at an overall loss can produce ordinary income and a capital loss larger than the overall loss, as Reg. §1.751-1(a)(2) provides.\n\nThe rule, in two steps:\n\n1. Measure the ordinary income or loss the hot assets would produce if the partnership sold them at FMV.\n2. Capital gain or loss = total gain or loss on the interest minus that ordinary amount.\n\n| Jordan's sale | Amount |\n|---|---:|\n| Amount realized (cash; no liabilities) | $60,000 |\n| Outside basis | 90,000 |\n| Overall loss | ($30,000) |\n| Ordinary income from §1245 recapture | 15,000 |\n| Capital loss (-$30,000 - $15,000) | ($45,000) |\n\nThe two pieces add back to the overall loss: $15,000 - $45,000 = -$30,000.\n\nFor an individual this is an unwelcome mix. The ordinary income is taxed at full rates, and the capital loss offsets only capital gains plus $3,000 of ordinary income a year. A partner planning to sell at a loss should look at the hot assets first and plan how to use the capital loss. See [Ordinary Income on a Sale at a Loss](/tcp/entity-tax-planning/tax-planning-for-partnerships#ordinary-income-on-a-sale-at-a-loss).",
       "followups": [
@@ -24,10 +24,10 @@
         "Is recapture an unrealized receivable or inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00620.mcq-steps.v1",
+      "id": "MCQ-TCP-00620.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the overall result.** Grizzly has no liabilities, so the amount realized is $60,000: $60,000 - $90,000 = a $30,000 loss.\n2. **Find the hot assets.** The equipment's gain is all §1245 recapture, an unrealized receivable for §751. The land and the cash are not hot.\n3. **Measure the ordinary piece.** Jordan's share of the recapture: $15,000 of ordinary income.\n4. **Compute the capital piece by subtraction.** -$30,000 - $15,000 = -$45,000, a $45,000 capital loss.\n5. **Check the total.** $15,000 of income and a $45,000 loss net to the $30,000 overall loss.\n6. **Answer in the order asked.** Ordinary income, then capital loss: $15,000; $45,000.\n\nAnswer: $15,000; $45,000.\n\nAlways compute the capital piece as the overall result minus the ordinary piece, keeping the signs. When the ordinary piece is income and the overall result is a loss, the capital loss gets bigger.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the equipment gain were only half recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00620.mcq-explain-choices": 1,
-    "MCQ-TCP-00620.mcq-concept": 1,
-    "MCQ-TCP-00620.mcq-steps": 1
+    "MCQ-TCP-00620.mcq-explain-choices": 2,
+    "MCQ-TCP-00620.mcq-concept": 2,
+    "MCQ-TCP-00620.mcq-steps": 2
   }
 }

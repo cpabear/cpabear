@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00854",
-  "hash": "b0c48b6f122f",
+  "hash": "a8b73c764660",
   "answers": [
     {
-      "id": "MCQ-REG-00854.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00854.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $15,000. Grizzly deducts its business league dues as an ordinary and necessary business expense, except for the 25% the league spends on lobbying, and it cannot deduct the political contribution at all: 75% × $20,000 = $15,000.\n\n**$0.** This treats both payments as nondeductible because neither recipient is a §501(c)(3) charity. That settles only whether they are charitable contributions. Dues to a §501(c)(6) business league can still be deducted as a business expense.\n\n**$15,000.** This is the answer. The lobbying share of the dues is 25% × $20,000 = $5,000, so the deductible dues are $20,000 - $5,000 = $15,000. The $5,000 contribution to the political action committee adds nothing.\n\n**$20,000.** This deducts all of the dues. The part of business league dues that pays for lobbying is not deductible (§162(e)), so the $5,000 the association reports as lobbying comes off.\n\n**$25,000.** This deducts the dues in full and the $5,000 political contribution too: $20,000 + $5,000. Contributions to a §527 political organization are never deductible, as a charitable contribution or as a business expense.\n\nGrizzly's two nondeductible amounts happen to be the same, $5,000 of lobbying dues and the $5,000 contribution, so a choice that subtracts only one of them still looks plausible. Work each payment separately.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can an individual deduct a gift to a PAC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00854.mcq-concept.v1",
+      "id": "MCQ-REG-00854.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the difference between a charitable contribution and a business expense, two separate routes to a deduction.\n\nIn plain English, a payment to an exempt organization that is not a §501(c)(3) charity (or one of the few other listed recipients) is not a charitable contribution. But a business may still deduct it if it is an ordinary and necessary business expense, like dues to a trade association that serves the business. Lobbying and political campaigns are carved out of that business deduction.\n\n| Payment | Charitable contribution? | Business expense? |\n|---|---|---|\n| Dues to a §501(c)(6) business league | No | Yes, except the share the league spends on lobbying |\n| Contribution to a §527 political organization | No | No, never |\n\nApply it to Grizzly. The manufacturers' association tells members that 25% of their dues pays for lobbying, so 25% × $20,000 = $5,000 of the dues is not deductible and the other $20,000 - $5,000 = $15,000 is. The $5,000 to the political action committee is not deductible under either route. Grizzly deducts $15,000. See [Other Section 501(c) Organizations](/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations).",
       "followups": [
@@ -24,10 +24,10 @@
         "Do contributions to a PAC count as taxable gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00854.mcq-steps.v1",
+      "id": "MCQ-REG-00854.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Sort the payments.** $20,000 of dues to a §501(c)(6) business league; $5,000 to a §527 political action committee.\n2. **Ask the charitable question.** Neither recipient is a §501(c)(3) organization or another listed recipient, so neither payment is a charitable contribution.\n3. **Ask the business expense question for the dues.** Dues to a business league are an ordinary and necessary business expense, except for the share spent on lobbying.\n4. **Compute the lobbying share.** 25% × $20,000 = $5,000.\n5. **Compute the deductible dues.** $20,000 - $5,000 = $15,000.\n6. **Ask the business expense question for the PAC.** Political contributions are never deductible: $0.\n7. **Add them up.** $15,000 + $0 = $15,000.\n\nThe answer is $15,000.\n\nOn the exam, test each payment twice: is it a charitable contribution, and is it a business expense? A \"no\" to the first question does not settle the second.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the association reported no lobbying at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00854.mcq-explain-choices": 1,
-    "MCQ-REG-00854.mcq-concept": 1,
-    "MCQ-REG-00854.mcq-steps": 1
+    "MCQ-REG-00854.mcq-explain-choices": 2,
+    "MCQ-REG-00854.mcq-concept": 2,
+    "MCQ-REG-00854.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00528",
-  "hash": "b0aae160098c",
+  "hash": "f735a19f835c",
   "answers": [
     {
-      "id": "MCQ-TCP-00528.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00528.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $5,250,000. Only the gain that arose after the incorporation can be excluded, and Kim held the stock at least 4 years but less than 5, so she excludes 75% of $7,000,000.\n\n**$5,250,000.** This is the answer. For §1202, stock received for property is treated as acquired on the date of the exchange, with a basis no lower than the property's $2,000,000 FMV. The excludable gain is $9,000,000 - $2,000,000 = $7,000,000. Kim held the stock from January 2, 2027, to July 1, 2031, past her fourth anniversary but short of her fifth, so she excludes 75% × $7,000,000 = $5,250,000.\n\n**$6,375,000.** This applies the 75% exclusion to Kim's whole gain: 75% × ($9,000,000 - $500,000) = 75% × $8,500,000 = $6,375,000. The $2,000,000 - $500,000 = $1,500,000 of gain that built up in the assets while the business was an LLC cannot be excluded.\n\n**$6,750,000.** This applies the 75% exclusion to the $9,000,000 sale price: 75% × $9,000,000 = $6,750,000. The exclusion applies to gain, and only to the gain that arose after the incorporation.\n\n**$7,000,000.** This counts the years Kim ran the business as an LLC since 2019, which would give the 100% exclusion: 100% × $7,000,000 = $7,000,000. For §1202, her holding period starts when she receives the stock, January 2, 2027.\n\nOf Kim's $8,500,000 total gain, $3,250,000 is taxable: the $1,500,000 of pre-incorporation gain and the other 25% of the post-incorporation gain, $1,750,000.",
       "followups": [
@@ -12,10 +12,10 @@
         "Was the 2027 incorporation itself taxable to Kim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00528.mcq-concept.v1",
+      "id": "MCQ-TCP-00528.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the §1202 exclusion works for an LLC that incorporates later, a planning move the chapter flags.\n\nThe idea: only stock issued by a C corporation can qualify for the §1202 exclusion, so owners of an LLC or partnership who want it must incorporate. The law lets them, but it does not let the exclusion reach gain that built up before the stock existed. Two rules do that:\n\n1. Stock received for property is treated as acquired on the date of the exchange, so the holding period for the exclusion starts then, not when the business began.\n2. The stock's basis, for the exclusion only, is no lower than the FMV of the property contributed, so the gain up to that value stays taxable.\n\nFor stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5.\n\n| Kim's sale | Amount |\n|---|---:|\n| Sale price | $9,000,000 |\n| §1202 basis: FMV of the assets contributed | (2,000,000) |\n| Gain eligible for the exclusion | $7,000,000 |\n| Holding period: January 2, 2027, to July 1, 2031 | 4 years, not 5 |\n| Exclusion: 75% × $7,000,000 | $5,250,000 |\n\nKim's actual stock basis is still the $500,000 substituted basis from the §351 exchange, so her total gain is $8,500,000, and the other $3,250,000 is taxable. See [How OBBBA Changed the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Kim had incorporated in 2019 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00528.mcq-steps.v1",
+      "id": "MCQ-TCP-00528.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find Kim's total gain.** Her §351 stock basis is the $500,000 basis of the assets: $9,000,000 - $500,000 = $8,500,000.\n2. **Find the gain eligible for the exclusion.** For §1202, basis is no lower than the $2,000,000 FMV at incorporation: $9,000,000 - $2,000,000 = $7,000,000.\n3. **Start the holding period at the exchange.** January 2, 2027. Fourth anniversary: January 2, 2031. Fifth: January 2, 2032. A July 1, 2031, sale falls between them.\n4. **Pick the tier.** At least 4 years but less than 5: 75%.\n5. **Compute the exclusion.** 75% × $7,000,000 = $5,250,000.\n6. **Check the cap.** The gain is well under the per-company limit, so nothing more is cut.\n\nAnswer: $5,250,000.\n\nOn the exam, when stock comes from incorporating a going business, work with two bases: the substituted basis for the total gain, and the FMV at incorporation for the excludable gain.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Kim sold after only 3 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00528.mcq-explain-choices": 1,
-    "MCQ-TCP-00528.mcq-concept": 1,
-    "MCQ-TCP-00528.mcq-steps": 1
+    "MCQ-TCP-00528.mcq-explain-choices": 2,
+    "MCQ-TCP-00528.mcq-concept": 2,
+    "MCQ-TCP-00528.mcq-steps": 2
   }
 }

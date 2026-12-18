@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00301",
-  "hash": "f38826c931db",
+  "hash": "2ef03c1ac4ce",
   "answers": [
     {
-      "id": "MCQ-TCP-00301.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00301.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $6,000 of ordinary income. Panda Industries takes its gain into account as fast as Panda Retail's depreciation exceeds what a single corporation would have deducted, and the gain that offsets an ordinary deduction is ordinary.\n\n**$6,000 of ordinary income.** This is the answer. Panda Industries' gain is $70,000 - $40,000 = $30,000. Panda Retail deducts $10,000 continuing Panda Industries' depreciation plus $30,000 ÷ 5 = $6,000 on the extra basis, $16,000 in all. A single corporation would have deducted $10,000, so the extra $6,000 is matched by $6,000 of Panda Industries' gain.\n\n**$6,000 of §1231 gain.** The amount is right, but the character is not. The equipment is business property, which makes §1231 sound plausible, but this gain is taken in to offset Panda Retail's extra depreciation, an ordinary deduction, so it is ordinary income. Character is set as if the members were divisions of one corporation, and one corporation would have had neither the extra deduction nor the gain.\n\n**$16,000 of ordinary income.** This matches all of Panda Retail's $16,000 of depreciation. The $10,000 continuing Panda Industries' old depreciation is what a single corporation would have deducted anyway, so only the $6,000 of extra depreciation is matched.\n\n**$30,000 of ordinary income.** This takes the whole gain into account in the year of the sale. The equipment is still in the group, so the gain is deferred and comes in as Panda Retail depreciates the extra basis. The other $24,000 waits for later years, a sale outside the group, or an event that accelerates it.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why does a single corporation deduct only $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00301.mcq-concept.v1",
+      "id": "MCQ-TCP-00301.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests two things about depreciable property sold within the group: how fast the seller's gain comes in, and its character.\n\nIn plain English, when Panda Retail buys the equipment for more than Panda Industries' basis, it gets bigger depreciation deductions than the group would have had as one company. Without a fix, the group would deduct depreciation on a step-up it created by dealing with itself. The matching rule cancels that extra deduction by bringing in the same amount of the seller's gain each year.\n\nThe rule from the chapter: S takes its gain into account each year in an amount equal to B's extra depreciation. That gain is ordinary income, because it offsets ordinary depreciation, so the group's net deduction stays at what a single corporation would have deducted.\n\n| 2026 | Amount |\n|---|---:|\n| Panda Retail's depreciation: $10,000 + $30,000 ÷ 5 | $16,000 |\n| Single corporation's depreciation | 10,000 |\n| Extra depreciation | $6,000 |\n| Panda Industries' gain taken in, ordinary | $6,000 |\n| Group's net deduction: $16,000 - $6,000 | $10,000 |\n\nPanda Industries reports $6,000 of ordinary income in 2026 and defers the other $24,000 of its $30,000 gain.",
       "followups": [
@@ -24,10 +24,10 @@
         "Why isn't the matched gain treated as §1231 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00301.mcq-steps.v1",
+      "id": "MCQ-TCP-00301.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the intercompany gain.** $70,000 - $40,000 = $30,000.\n2. **Compute Panda Retail's 2026 depreciation.** $10,000 continuing on $40,000 of basis, plus $30,000 ÷ 5 = $6,000 on the excess: $16,000.\n3. **Compute what a single corporation would have deducted.** Panda Industries' own $10,000 a year ($60,000 ÷ 6).\n4. **Find the extra depreciation.** $16,000 - $10,000 = $6,000.\n5. **Take in the matching gain.** Panda Industries takes $6,000 of its gain into account in 2026.\n6. **Set the character.** It offsets an ordinary depreciation deduction, so it is ordinary income.\n\nAnswer: $6,000 of ordinary income.\n\nThe extra depreciation is always the depreciation on the stepped-up part of the basis, here $30,000 ÷ 5. You can go straight to that figure without computing the total.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the group's net deduction ever change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00301.mcq-explain-choices": 1,
-    "MCQ-TCP-00301.mcq-concept": 1,
-    "MCQ-TCP-00301.mcq-steps": 1
+    "MCQ-TCP-00301.mcq-explain-choices": 2,
+    "MCQ-TCP-00301.mcq-concept": 2,
+    "MCQ-TCP-00301.mcq-steps": 2
   }
 }

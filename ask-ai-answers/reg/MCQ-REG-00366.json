@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00366",
-  "hash": "feea3352a580",
+  "hash": "d62a3860c448",
   "answers": [
     {
-      "id": "MCQ-REG-00366.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00366.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $20,000. Using the wrong recovery period on two consecutive returns adopted an impermissible method of accounting, so Polar changes it with Form 3115. The $80,000 of excess depreciation is a positive §481(a) adjustment, because it increases income, and a positive adjustment is generally spread over four years: $80,000 ÷ 4 = $20,000 in each of 2026 through 2029.\n\n**$0.** This leaves the excess depreciation in place when the method changes. The §481(a) adjustment exists to bring the cumulative difference between the depreciation allowable and the depreciation claimed into income.\n\n**$20,000.** This is the answer. The adjustment increases income, so it is taken ratably over four years, beginning with the year of change, 2026.\n\n**$40,000.** This spreads the adjustment over the two years the error ran: $80,000 ÷ 2. The spread does not depend on how long the error lasted; an adjustment that increases income is generally spread over four years.\n\n**$80,000.** This takes the whole adjustment in the year of change, which is the rule for an adjustment that reduces income, such as depreciation never claimed. One that increases income is generally spread over four years.",
       "followups": [
@@ -12,10 +12,10 @@
         "How is a negative §481(a) adjustment taken?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00366.mcq-concept.v1",
+      "id": "MCQ-REG-00366.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §481(a) adjustment that comes with a change in accounting method, and which way it is spread.\n\nWhen an impermissible depreciation method has been used on two or more consecutive returns, the taxpayer has adopted it as a method of accounting and may not amend those returns. Instead it changes to a permissible method by filing Form 3115 with the current year's return, under the IRS's automatic consent procedures. The cumulative difference between the depreciation allowable and the depreciation claimed is taken into account as the §481(a) adjustment.\n\n| Direction | Example | Timing |\n|---|---|---|\n| Reduces income (negative) | Depreciation never claimed | Deducted in full in the year of change |\n| Increases income (positive) | Too much depreciation claimed | Generally spread over four years |\n\nPolar depreciated a warehouse over 15 years instead of 39 on its 2024 and 2025 returns, claiming $80,000 more than was allowable. That is a positive adjustment, so Polar includes $80,000 ÷ 4 = $20,000 in income in each of 2026, 2027, 2028, and 2029. See [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does Polar need the IRS's advance approval to change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00366.mcq-steps.v1",
+      "id": "MCQ-REG-00366.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Count the returns.** The 15-year period ran on two consecutive returns, 2024 and 2025, so it is an adopted method of accounting. Polar cannot amend; it files Form 3115 with its 2026 return.\n2. **Find the adjustment.** Depreciation claimed exceeded the allowable amount by $80,000, the cumulative difference.\n3. **Find its direction.** Polar deducted too much, so the adjustment increases income: it is positive.\n4. **Apply the spread.** A positive adjustment is generally taken over four years: $80,000 ÷ 4 = $20,000.\n5. **Answer for 2026.** The year of change is the first year of the spread: $20,000.\n\nThe answer is $20,000. On the exam, decide the direction first: a negative adjustment is taken all at once, a positive one over four years.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the four-year spread depend on the error's length?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00366.mcq-explain-choices": 1,
-    "MCQ-REG-00366.mcq-concept": 1,
-    "MCQ-REG-00366.mcq-steps": 1
+    "MCQ-REG-00366.mcq-explain-choices": 2,
+    "MCQ-REG-00366.mcq-concept": 2,
+    "MCQ-REG-00366.mcq-steps": 2
   }
 }

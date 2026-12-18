@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00063",
-  "hash": "bf7be48c8249",
+  "hash": "66dadff43c27",
   "answers": [
     {
-      "id": "MCQ-REG-00063.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00063.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $1,200. Taylor's understatement is $60,000 - $54,000 = $6,000. Because she claims the QBI deduction, it is substantial if it exceeds the greater of 5% of the correct tax or $5,000. That threshold is $5,000, her $6,000 understatement exceeds it, and the penalty is 20% × $6,000 = $1,200.\n\n**$0.** This applies the usual 10% test: 10% × $60,000 = $6,000, and a $6,000 understatement does not exceed $6,000. That would be right for a taxpayer who does not claim the QBI deduction. Taylor does, so 5% replaces 10%, and the threshold falls to $5,000.\n\n**$200.** This takes 20% of only the part above the threshold: 20% × ($6,000 - $5,000) = $200. Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just the excess.\n\n**$1,200.** This is the answer. The threshold is the greater of 5% × $60,000 = $3,000 or $5,000, so $5,000. The $6,000 understatement exceeds it, and the penalty is 20% × $6,000 = $1,200.\n\n**$4,500.** This applies the 75% civil fraud rate: 75% × $6,000. Nothing in the facts suggests fraud, and the accuracy-related penalty is 20%.\n\nTaylor's $310,000 of adjusted gross income is there to distract. AGI plays no part in the substantial understatement test.",
       "followups": [
@@ -12,10 +12,10 @@
         "When does the penalty rate double to 40%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00063.mcq-concept.v1",
+      "id": "MCQ-REG-00063.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the substantial understatement ground of the accuracy-related penalty.\n\nIn plain English, this ground does not reach every shortfall on a return. An understatement draws the 20% penalty under it only if it is large, measured against both a percentage of the correct tax and a dollar floor. Once it crosses that line, the penalty applies to all of it.\n\nThe rule for individuals: an understatement is substantial if it exceeds the greater of **10% of the correct tax** or **$5,000**. A taxpayer who claims the QBI deduction uses **5%** instead of 10%. Items with substantial authority, or adequately disclosed items with a reasonable basis, come out of the understatement first.\n\n| Step | Without the QBI deduction | With the QBI deduction (her case) |\n|---|---|---|\n| Percentage test | 10% × $60,000 = $6,000 | 5% × $60,000 = $3,000 |\n| Threshold (greater of the test or $5,000) | $6,000 | $5,000 |\n| Does $6,000 exceed it? | No | Yes |\n| Penalty | $0 | 20% × $6,000 = $1,200 |\n\nNothing in Taylor's understatement was disclosed or had substantial authority, so the whole $6,000 counts. The QBI deduction is what tips the result: it lowers the percentage test enough that the $5,000 floor becomes the threshold, and $6,000 clears it. See [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does a valuation misstatement penalty work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00063.mcq-steps.v1",
+      "id": "MCQ-REG-00063.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the understatement.** Correct tax less tax shown: $60,000 - $54,000 = $6,000.\n2. **Remove protected items.** None of it was disclosed, had substantial authority, or came from a tax shelter, so the whole $6,000 counts.\n3. **Pick the percentage.** Taylor claims the QBI deduction, so use 5%, not 10%: 5% × $60,000 = $3,000.\n4. **Find the threshold.** The greater of $3,000 or $5,000 is $5,000.\n5. **Test it.** $6,000 exceeds $5,000, so the understatement is substantial.\n6. **Compute the penalty on the whole understatement.** 20% × $6,000 = $1,200.\n\nThe answer is $1,200.\n\nOn the exam, check for the QBI deduction before you pick 10% or 5%, and use the correct tax, not the tax reported, as the base for the percentage. Ignore AGI; it is not part of the test.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the penalty apply if Taylor was not negligent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00063.mcq-explain-choices": 1,
-    "MCQ-REG-00063.mcq-concept": 1,
-    "MCQ-REG-00063.mcq-steps": 1
+    "MCQ-REG-00063.mcq-explain-choices": 2,
+    "MCQ-REG-00063.mcq-concept": 2,
+    "MCQ-REG-00063.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00470",
-  "hash": "0383903b06b2",
+  "hash": "a39c9f3f0b6b",
   "answers": [
     {
-      "id": "MCQ-TCP-00470.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00470.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"A private foundation whose gross receipts are normally $4,000.\" Only two kinds of §501(c)(3) organizations need not apply for recognition: churches, and organizations other than private foundations whose gross receipts are normally $5,000 or less. The private foundation fits neither.\n\n**A church with 3,000 members and annual receipts of $2,000,000.** Churches need not apply, whatever their size. The large membership and the $2,000,000 of receipts do not matter, because the exception turns on what the organization is, not how big it is.\n\n**A new church that meets in a rented school gymnasium.** The same exception covers it. A church need not own a building or have a long history to be excused from applying.\n\n**A private foundation whose gross receipts are normally $4,000.** This is the answer. Its receipts are under $5,000, but the small-organization exception is written for organizations other than private foundations. It must apply, like any other §501(c)(3) organization outside the two exceptions.\n\n**A public charity whose gross receipts are normally $4,000.** This one fits the second exception: it is not a private foundation, and its gross receipts are normally $5,000 or less.",
       "followups": [
@@ -12,10 +12,10 @@
         "What is Form 1023-EZ used for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00470.mcq-concept.v1",
+      "id": "MCQ-TCP-00470.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests who must apply to the IRS to be recognized under §501(c)(3). Meeting the organizational and operational tests makes an organization eligible, but most organizations must also apply and receive an IRS determination letter.\n\nThe application is Form 1023, or the shorter online Form 1023-EZ for small organizations that meet the IRS eligibility worksheet. If it is filed within 27 months from the end of the month in which the organization was formed, recognition is retroactive to the date of formation. Two kinds of organizations need not apply:\n\n| Exception | Limit |\n|---|---|\n| Churches | None: any size, any age |\n| Organizations whose gross receipts are normally $5,000 or less | Not available to private foundations |\n\nPrivate foundations get no small-size pass because the Code treats them more strictly. Every §501(c)(3) organization is presumed to be a private foundation unless it shows that it is a public charity, and private foundations are subject to additional excise taxes and stricter rules.\n\nApplied here, both churches fall in the first exception, and the public charity with $4,000 of receipts falls in the second. The private foundation with $4,000 of receipts is small enough for the second exception but is the wrong kind of organization, so it is the one that must apply. See [Applying for Recognition](/tcp/entity-tax-compliance/tax-exempt-organizations#applying-for-recognition).",
       "followups": [
@@ -24,12 +24,12 @@
         "What does the IRS issue once it recognizes the exemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00470.mcq-explain-choices": 1,
-    "MCQ-TCP-00470.mcq-concept": 1,
+    "MCQ-TCP-00470.mcq-explain-choices": 2,
+    "MCQ-TCP-00470.mcq-concept": 2,
     "MCQ-TCP-00470.mcq-remember": 1
   }
 }

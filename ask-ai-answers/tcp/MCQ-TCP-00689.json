@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00689",
-  "hash": "c6c98299f710",
+  "hash": "ec1b34f3b090",
   "answers": [
     {
-      "id": "MCQ-TCP-00689.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00689.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $6,000. A gift does not trigger recapture, but it does not erase it either: Drew's recapture covers Pat's depreciation and his own.\n\n**$6,000.** This is the answer. Drew takes Pat's basis, $50,000 - $30,000 = $20,000, and his own $5,000 of depreciation brings it to $15,000. His gain is $56,000 - $15,000 = $41,000. Total depreciation is $30,000 + $5,000 = $35,000, so $35,000 is §1245 ordinary income and $41,000 - $35,000 = $6,000 is §1231 gain, the amount by which the price exceeds Pat's $50,000 cost.\n\n**$11,000.** This recaptures only Pat's $30,000 of depreciation: $41,000 - $30,000 = $11,000. Drew's own $5,000 of depreciation is recaptured too.\n\n**$36,000.** This recaptures only Drew's $5,000, as if the gift had cleared Pat's depreciation: $41,000 - $5,000 = $36,000. That is the rule for inherited property. A donee takes over the donor's basis and the depreciation that comes with it.\n\n**$41,000.** This treats the whole gain as §1231 gain. Gain on §1245 property is ordinary income to the extent of the depreciation taken.\n\nThe machine's $35,000 value at the gift is there to distract. Because it was more than Pat's $20,000 basis, Drew simply takes Pat's basis, and the value plays no part in the computation. Drew's holding period includes Pat's, so the machine is §1231 property in his hands.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does Pat recognize anything when she makes the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00689.mcq-concept.v1",
+      "id": "MCQ-TCP-00689.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what happens to depreciation recapture when property is given away.\n\nIn plain English, a gift moves the property, and its tax history moves with it. The donor's depreciation built up a potential for ordinary income, and the gift passes that potential to the donee rather than triggering it or wiping it out.\n\nThe rules:\n\n1. A **gift** does not trigger recapture for the donor.\n2. The donee takes the **donor's basis**, and the donor's depreciation carries over with it.\n3. When the donee sells, the gain is ordinary income up to **all** the depreciation, the donor's and the donee's together.\n4. A **transfer at death** is the opposite: the heir's basis becomes fair market value, and the decedent's depreciation is never recaptured.\n\n| | Gift (Drew's case) | Inheritance |\n|---|---|---|\n| Starting basis | Pat's $20,000 | Value at death |\n| Depreciation recaptured | Pat's $30,000 + Drew's $5,000 | Heir's own only |\n\nFor Drew: adjusted basis $20,000 - $5,000 = $15,000, gain $56,000 - $15,000 = $41,000, recapture the lesser of $41,000 or $35,000, so $35,000 ordinary income. The rest, $6,000, is §1231 gain. That is why the answer is $6,000. See [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why does a transfer at death erase recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00689.mcq-steps.v1",
+      "id": "MCQ-TCP-00689.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find Pat's basis at the gift.** $50,000 - $30,000 = $20,000. The machine's $35,000 value exceeds it, so Drew takes the $20,000 carryover basis.\n2. **Reduce for Drew's depreciation.** $20,000 - $5,000 = $15,000.\n3. **Compute Drew's gain.** $56,000 - $15,000 = $41,000.\n4. **Total the depreciation that carries recapture.** Pat's $30,000 + Drew's $5,000 = $35,000.\n5. **Apply §1245.** The lesser of the $41,000 gain or the $35,000 of depreciation: $35,000 of ordinary income.\n6. **Find the §1231 gain.** $41,000 - $35,000 = $6,000. Check: $56,000 - Pat's $50,000 cost = $6,000.\n\nAnswer: $6,000.\n\nWhen property changes hands before the sale, decide first whether it was a gift or an inheritance. That single fact decides whose depreciation is recaptured.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Drew sold the machine for $45,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00689.mcq-explain-choices": 1,
-    "MCQ-TCP-00689.mcq-concept": 1,
-    "MCQ-TCP-00689.mcq-steps": 1
+    "MCQ-TCP-00689.mcq-explain-choices": 2,
+    "MCQ-TCP-00689.mcq-concept": 2,
+    "MCQ-TCP-00689.mcq-steps": 2
   }
 }

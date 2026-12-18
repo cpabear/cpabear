@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00226",
-  "hash": "7a50378d63ae",
+  "hash": "1701e31f6de4",
   "answers": [
     {
-      "id": "MCQ-TCP-00226.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00226.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"Land worth $50,000, for 5 new shares, at the same time.\" Riley becomes a transferor of property in the same exchange, with property that is not of relatively small value, so she and Morgan are tested together and own all 125 shares.\n\n**Land worth $50,000, at the same time.** This is the answer. Riley's 40 shares are worth 40 × $10,000 = $400,000, and her land is worth $50,000 / $400,000 = 12.5% of that, above the IRS's 10% ruling guideline. She counts as a transferor, her old and new shares count, and the two transferors own 125 of 125 shares. Morgan defers her $200,000 - $80,000 = $120,000 gain.\n\n**Cash of $20,000, at the same time.** Cash is property, but $20,000 is only 5% of Riley's $400,000 of existing stock. Stock issued for property of relatively small value, to qualify another person's exchange, does not count, so Riley is not treated as a transferor.\n\n**Services worth $50,000, at the same time.** Services are not property, so Riley is not a transferor, and none of her shares count. Morgan's 60 + 20 = 80 shares are 80 / 125 = 64% of the stock.\n\n**Land worth $50,000, a year later.** The value would be enough, but the timing is not. A transfer a year later, under no prior agreement, is a separate transaction. Immediately after Morgan's exchange, she is the only transferor and owns 80 of 120 shares, 66.7%.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does Riley recognize gain on the land she transfers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00226.mcq-concept.v1",
+      "id": "MCQ-TCP-00226.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests §351's control test for a transfer to a corporation that already exists, and the limit on bringing in another shareholder to meet it.\n\nThe idea: the control test looks only at the people who transfer property in the exchange. Their shares, old and new, must add up to at least 80% immediately afterward. A shareholder who transfers nothing is not part of the group, so her shares do not help.\n\nMorgan alone fails. She would own 60 + 20 = 80 of 120 shares, 66.7%, and recognize her $120,000 gain. Riley can rescue the exchange by joining it, but three conditions limit how:\n\n| Condition | Rule | Riley's transfer that fails it |\n|---|---|---|\n| Property | Services are not property | $50,000 of services |\n| Not of relatively small value | IRS ruling guideline: at least 10% of the transferor's existing stock, here $40,000 | $20,000 of cash (5%) |\n| Same transaction | A later transfer under no prior agreement is separate | Land a year later |\n\nThe $50,000 of land at the same time meets all three: it is property, it is 12.5% of Riley's $400,000 of stock, and it is part of Morgan's exchange. The transferors then own all 125 shares, and Morgan defers her gain. See [Transfers to an Existing Corporation](/tcp/entity-tax-compliance/c-corporations#transfers-to-an-existing-corporation).",
       "followups": [
@@ -24,12 +24,12 @@
         "Why doesn't a token transfer count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00226.mcq-explain-choices": 1,
-    "MCQ-TCP-00226.mcq-concept": 1,
+    "MCQ-TCP-00226.mcq-explain-choices": 2,
+    "MCQ-TCP-00226.mcq-concept": 2,
     "MCQ-TCP-00226.mcq-remember": 1
   }
 }

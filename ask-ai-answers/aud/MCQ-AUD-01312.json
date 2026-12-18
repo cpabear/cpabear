@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01312",
-  "hash": "2be72b9bcdb2",
+  "hash": "902f71c3e4cf",
   "answers": [
     {
-      "id": "MCQ-AUD-01312.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01312.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"One who understands auditing, Ursa's business, and its industry.\" AU-C 230 measures the file against an experienced auditor with no previous connection to the engagement: someone who knows how audits work but knows nothing about this audit beyond what the file shows.\n\n**Expertise in specialized areas.** This describes a specialist, such as a valuation expert or a tax professional. The experienced auditor is a generalist with practical audit experience. The standard does not assume specialized knowledge, so a file that needs a valuation expert to fill in its reasoning falls short.\n\n**Understands auditing, Ursa's business, and its industry.** This is the answer. The experienced auditor understands audit processes, the auditing standards, the entity's business environment, and the accounting and auditing issues relevant to its industry. The file must let that person understand the nature, timing, and extent of the procedures, their results and the evidence obtained, and the significant findings, conclusions, and professional judgments.\n\n**Knows Ursa from the prior-year audit.** This breaks the \"no previous connection\" part of the test. An auditor who already knows Ursa could fill gaps in the file from memory. The standard is demanding on purpose: the file must work for someone who cannot.\n\n**Can ask the engagement team.** Oral explanations by the team cannot, on their own, support work that is not documented. They can only clarify what the file already shows, so the file has to stand on its own.\n\nThe peer review in the question shows why the standard matters: the reviewer is exactly the kind of outsider the file has to serve.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can oral explanations ever help support the documentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01312.mcq-concept.v1",
+      "id": "MCQ-AUD-01312.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the yardstick AU-C 230 uses to decide whether documentation is sufficient.\n\n**The idea.** Audit documentation is the record of what was done, what was found, and what was concluded. It is the main support for the auditor's report, and it is what reviewers, inspectors, and courts examine later. So the test is whether an outsider could understand the audit from the file alone.\n\n**The rule.** Documentation must enable an experienced auditor, having no previous connection with the engagement, to understand:\n\n1. the nature, timing, and extent of the procedures performed;\n2. the results of those procedures and the evidence obtained; and\n3. the significant findings or issues, the conclusions reached, and the significant professional judgments made.\n\nAn experienced auditor understands audit processes, the standards, the entity's business environment, and the accounting and auditing issues relevant to its industry. That person is not a specialist, has not worked on the engagement, and cannot lean on the team's oral explanations, which can only clarify what the file already shows.\n\n**Applied here.** Ursa's file is going to peer review, where a reviewer with audit experience but no history on Ursa will read it. If the reviewer can follow the procedures, the evidence, and the significant judgments without asking anyone, the file meets the standard.\n\nSee [The Experienced Auditor Standard](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard).",
       "followups": [
@@ -24,11 +24,11 @@
         "What must a workpaper record about the items tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01312.mcq-explain-choices": 1,
-    "MCQ-AUD-01312.mcq-concept": 1
+    "MCQ-AUD-01312.mcq-explain-choices": 2,
+    "MCQ-AUD-01312.mcq-concept": 2
   }
 }

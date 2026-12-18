@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00486",
-  "hash": "3a1672047bb5",
+  "hash": "ece1d8061584",
   "answers": [
     {
-      "id": "MCQ-TCP-00486.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00486.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $13,440. UBTI is $120,000 - $40,000 - $15,000 - $1,000 = $64,000, and Grizzly, a corporation, pays 21% × $64,000 = $13,440.\n\n**$10,920.** This also deducts the $12,000 of fundraising costs: 21% × ($64,000 - $12,000) = 21% × $52,000 = $10,920. The fundraising serves the exempt programs, not the garage, so it is not directly connected with the unrelated business.\n\n**$13,440.** This is the answer. The attendants' wages and the depreciation are directly connected with the garage, so both are deductible, and the $1,000 specific deduction comes off once.\n\n**$13,650.** This leaves out the specific deduction: 21% × $65,000 = $13,650. The $1,000 specific deduction is subtracted in computing UBTI.\n\n**$24,990.** This deducts only the specific deduction: 21% × ($120,000 - $1,000) = 21% × $119,000 = $24,990. The wages and depreciation are directly connected with the garage, so they are deductible.\n\nThe $25,000 of bank interest is there to distract. It is passive investment income, excluded from UBTI, so it adds nothing to the tax.",
       "followups": [
@@ -12,10 +12,10 @@
         "When is a fundraising event itself unrelated business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00486.mcq-concept.v1",
+      "id": "MCQ-TCP-00486.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how to compute UBTI and the tax on it.\n\nThe idea is to tax the unrelated business the way a taxable company would be taxed on the same business: its revenue, less the costs of running that business. Costs of the organization's exempt work stay out, because they did nothing to earn the unrelated income.\n\n| Line | Grizzly's garage |\n|---|---:|\n| Gross unrelated business income | $120,000 |\n| Less: attendants' wages | (40,000) |\n| Less: depreciation | (15,000) |\n| Less: specific deduction | (1,000) |\n| UBTI | $64,000 |\n| Tax at 21% | $13,440 |\n\nTwo items stay out of the computation. The $12,000 general fundraising campaign supports Grizzly's exempt programs, so it is not directly connected with the garage. The $25,000 of bank interest is passive investment income, which is excluded from UBTI. Grizzly is a nonprofit corporation, so the regular corporate rate of 21% applies; an organization formed as a trust would use trust rates instead. See [Computing UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#computing-ubti).",
       "followups": [
@@ -24,10 +24,10 @@
         "Is the $1,000 specific deduction taken for each business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00486.mcq-steps.v1",
+      "id": "MCQ-TCP-00486.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with gross unrelated business income.** Garage revenue: $120,000.\n2. **Subtract the directly connected expenses.** Wages $40,000 + depreciation $15,000 = $55,000, and $120,000 - $55,000 = $65,000.\n3. **Leave out the unconnected items.** The $12,000 of fundraising serves the exempt programs, and the $25,000 of bank interest is excluded passive income.\n4. **Subtract the specific deduction.** $65,000 - $1,000 = $64,000 of UBTI.\n5. **Apply the corporate rate.** Grizzly is a nonprofit corporation: 21% × $64,000 = $13,440.\n\nAnswer: $13,440.\n\nOn the exam, ask of each expense what it helped earn. Only costs that earned the unrelated income come off.",
       "followups": [
@@ -36,12 +36,12 @@
         "Would the bank interest be taxed at a social club?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00486.mcq-explain-choices": 1,
-    "MCQ-TCP-00486.mcq-concept": 1,
-    "MCQ-TCP-00486.mcq-steps": 1
+    "MCQ-TCP-00486.mcq-explain-choices": 2,
+    "MCQ-TCP-00486.mcq-concept": 2,
+    "MCQ-TCP-00486.mcq-steps": 2
   }
 }

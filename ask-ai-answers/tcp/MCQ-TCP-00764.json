@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00764",
-  "hash": "d3684c4ae2ad",
+  "hash": "b71d46a31975",
   "answers": [
     {
-      "id": "MCQ-TCP-00764.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00764.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $70,000; $50,000. Goodwill a seller bought and amortized under §197 is §1231 property, and its amortization is recaptured under §1245 like depreciation.\n\n**$0; $50,000.** This measures the gain from the goodwill's $150,000 cost, $200,000 - $150,000 = $50,000, leaving out the amortization. Amortization reduces basis, so the gain is $120,000, and the amortization in it is recaptured.\n\n**$0; $120,000.** This computes the gain correctly but treats all of it as §1231 gain. Goodwill amortized under §197 is §1245 property, so its gain is ordinary up to the $70,000 of amortization.\n\n**$70,000; $50,000.** This is the answer. The goodwill's adjusted basis is $150,000 - $70,000 = $80,000, and its gain is $200,000 - $80,000 = $120,000. The lesser of the gain or the amortization, $70,000, is §1245 ordinary income, computed in Form 4797, Part III. The other $120,000 - $70,000 = $50,000 is §1231 gain, since Honey Bear held the goodwill for seven years.\n\n**$120,000; $0.** This treats the whole gain as ordinary, as for a covenant not to compete. Recapture is limited to the amortization, and the rest of the gain on goodwill held more than one year is §1231 gain.\n\nThe $900,000 total price sets the scene; only the $200,000 allocated to goodwill enters this computation.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the goodwill had sold for $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00764.mcq-concept.v1",
+      "id": "MCQ-TCP-00764.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how goodwill is characterized in the sale of a business, and why it matters who created it.\n\nA business is sold asset by asset, and each asset's gain takes its own character. Goodwill comes in two kinds:\n\n| Goodwill | Basis | Character of the gain |\n|---|---|---|\n| Built by the seller | None | Capital asset: long-term capital gain if the business is more than a year old |\n| Bought and amortized under §197 | Cost less amortization | §1231 property, with the amortization recaptured under §1245 |\n\nAmortization under §197 works like depreciation: it reduced Honey Bear's ordinary income over seven years, so §1245 recaptures it as ordinary income when the goodwill is sold at a gain, up to the gain. Only the gain above the amortization is §1231 gain.\n\n| Honey Bear's goodwill | Amount |\n|---|---:|\n| Cost in 2019 | $150,000 |\n| Amortization through the sale | (70,000) |\n| Adjusted basis | $80,000 |\n| Price allocated to goodwill | $200,000 |\n| Gain | $120,000 |\n| §1245 recapture: lesser of gain or amortization | $70,000 |\n| §1231 gain | $50,000 |\n\nThe recapture is computed in Form 4797, Part III, and the $50,000 is netted with Honey Bear's other §1231 items. The answer is $70,000; $50,000. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
       "followups": [
@@ -24,10 +24,10 @@
         "Is the $50,000 §1231 gain subject to the lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00764.mcq-steps.v1",
+      "id": "MCQ-TCP-00764.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the goodwill's adjusted basis.** $150,000 cost - $70,000 of §197 amortization = $80,000.\n2. **Compute the gain.** $200,000 allocated price - $80,000 = $120,000.\n3. **Classify the goodwill.** Bought and amortized, so it is §1231 property with §1245 recapture, not a capital asset.\n4. **Find the recapture.** Lesser of the $120,000 gain or the $70,000 of amortization: $70,000 of ordinary income.\n5. **Find the §1231 gain.** $120,000 - $70,000 = $50,000.\n6. **Answer in the order asked.** $70,000; $50,000.\n\nOn the exam, ask whether goodwill was bought or built before anything else. Bought goodwill is handled like equipment; built goodwill is a capital asset.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would Honey Bear's inventory gain be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00764.mcq-explain-choices": 1,
-    "MCQ-TCP-00764.mcq-concept": 1,
-    "MCQ-TCP-00764.mcq-steps": 1
+    "MCQ-TCP-00764.mcq-explain-choices": 2,
+    "MCQ-TCP-00764.mcq-concept": 2,
+    "MCQ-TCP-00764.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01023",
-  "hash": "0374d8592be5",
+  "hash": "717d8c8149c4",
   "answers": [
     {
-      "id": "MCQ-TCP-01023.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01023.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0; $4,000. Refinancing nonrecourse debt with recourse debt that only the general partner bears moves the whole loan to him, and the drop in the limited partner's share of liabilities is a deemed distribution of money.\n\n**$0; $4,000.** This is the answer. Pat's basis after the year's income is $8,000 + $3,000 = $11,000. Her share of liabilities falls by $15,000, and the deemed distribution exceeds basis by $4,000, which is gain under §731(a). Basis ends at zero.\n\n**$0; $7,000.** This tests the deemed distribution against Pat's $8,000 basis at the start of the year: $15,000 - $8,000 = $7,000. Her $3,000 share of the year's income increases basis first, so the gain is $3,000 smaller.\n\n**$0; $15,000.** This taxes the whole $15,000 decrease. A deemed distribution of money is treated like cash, and cash is gain only to the extent it exceeds outside basis. Pat's $11,000 of basis absorbs most of it.\n\n**$11,000; $0.** This assumes nothing changes because Kodiak still owes $30,000. Shares move when the kind of debt changes: the new recourse loan goes entirely to Sam, who alone bears its economic risk of loss, so Pat's share drops to zero.\n\n| Kodiak's debt | Pat's share |\n|---|---:|\n| Start of 2026: $30,000 nonrecourse mortgage, shared by profits | $15,000 |\n| End of 2026: $30,000 recourse loan, Sam bears the risk | $0 |",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Pat had guaranteed the new loan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01023.mcq-concept.v1",
+      "id": "MCQ-TCP-01023.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how partnership liabilities move between partners and what that does to basis. A partner's outside basis includes her share of partnership debt, so when her share falls, she is treated as receiving cash, even though no money changes hands.\n\nThe rule: recourse debt goes to the partner who bears the economic risk of loss, which in a limited partnership is usually the general partner. Nonrecourse debt is shared under a three-tier rule whose last tier is usually profit shares. An increase in a partner's share is a deemed contribution of money, and a decrease is a deemed distribution of money under §752(b). Cash, including deemed cash, in excess of outside basis is gain under §731(a). Refinancing can shift shares even though the total debt stays the same.\n\nApplied here, before the refinancing, Pat's half of the nonrecourse mortgage, $15,000, was in her basis. The recourse loan is allocated entirely to Sam, so her share falls to zero, a $15,000 deemed distribution. After her $3,000 share of income, her basis is $11,000, so $4,000 is gain and her basis ends at zero. Sam's share rises by $15,000, a deemed contribution. A reviewer who sees a refinancing traces item K1 for every partner, not just the total debt.\n\nSee [Partnership Liabilities (§752)](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Kodiak were an LLC with a member guarantee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01023.mcq-steps.v1",
+      "id": "MCQ-TCP-01023.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find Pat's share of debt before.** Half of the $30,000 nonrecourse mortgage: $15,000.\n2. **Find her share after.** The $30,000 recourse loan is all Sam's, so Pat's share is $0.\n3. **Measure the deemed distribution.** $15,000 - $0 = $15,000.\n4. **Bring basis forward with the year's income.** $8,000 + $3,000 = $11,000.\n5. **Test the deemed distribution.** $15,000 - $11,000 = $4,000 of gain, and basis ends at $0.\n\nThe answer is $0; $4,000. On the exam, recompute every partner's share after any refinancing and treat each change as cash in or cash out.",
       "followups": [
@@ -36,12 +36,12 @@
         "Is Pat's §731 gain capital or ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01023.mcq-explain-choices": 1,
-    "MCQ-TCP-01023.mcq-concept": 1,
-    "MCQ-TCP-01023.mcq-steps": 1
+    "MCQ-TCP-01023.mcq-explain-choices": 2,
+    "MCQ-TCP-01023.mcq-concept": 2,
+    "MCQ-TCP-01023.mcq-steps": 2
   }
 }

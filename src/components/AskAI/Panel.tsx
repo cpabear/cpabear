@@ -900,6 +900,7 @@ function AnswerBlock({
         <Answer
           text={message.text}
           streaming={message.state === "streaming"}
+          marks={message.marks}
           onNavigate={phone ? () => closeAskAI() : undefined}
         />
       ) : null}

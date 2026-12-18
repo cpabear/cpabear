@@ -52,7 +52,7 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 
 <MultipleChoice id="MCQ-TCP-00537">
 
-On December 31, 2025, Kodiak Corp. had an ownership change under §382. At that time its stock was worth \$4,000,000, the long-term tax-exempt rate was 3.5%, and it had \$900,000 of NOL carryforwards from 2021 through 2024. Kodiak has no net unrealized built-in gain or loss. Its 2026 taxable income before any NOL deduction is \$300,000. How much federal income tax does Kodiak's NOL deduction save for 2026?
+On December 31, 2025, Kodiak Corp. had an ownership change. At that time its stock was worth \$4,000,000, the long-term tax-exempt rate was 3.5%, and it had \$900,000 of NOL carryforwards from 2021 through 2024. Kodiak has no net unrealized built-in gain or loss. Its 2026 taxable income before any NOL deduction is \$300,000. How much federal income tax does Kodiak's NOL deduction save for 2026?
 
 - [o] \$29,400
   > The §382 limitation of \$140,000 (\$4,000,000 × 3.5%) is less than 80% of taxable income, so it caps the deduction, which saves 21% × \$140,000.
@@ -104,7 +104,7 @@ A corporation's net capital loss is carried back to the third preceding year fir
 
 <MultipleChoice id="MCQ-TCP-00539">
 
-Panda Industries, a calendar-year C corporation, has a \$100,000 capital loss carryforward from 2021, which it can use through 2026. It had no capital gains from 2018 through 2025. In 2026, its only property transaction is the sale of land it has used in its business for 10 years, at a \$60,000 gain. In 2023, Panda had a \$25,000 net §1231 loss, its only §1231 loss in the last 5 years, which it deducted against ordinary income. Panda has ample ordinary taxable income every year. What amount of the capital loss carryforward can Panda use in 2026?
+Panda Industries, a calendar-year C corporation, has a \$100,000 capital loss carryforward from 2021, which it can use through 2026. It had no capital gains from 2018 through 2025. In 2026, its only property transaction is the sale of land it has used in its business for 10 years, at a \$60,000 gain. In 2023, Panda had a \$25,000 net Section 1231 loss, its only Section 1231 loss in the last 5 years, which it deducted against ordinary income. Panda has ample ordinary taxable income every year. What amount of the capital loss carryforward can Panda use in 2026?
 
 - \$25,000
   > This reverses the lookback. The first \$25,000 of the net §1231 gain is recaptured as ordinary income, so it is the other \$35,000 that is capital gain.
@@ -592,7 +592,7 @@ Section 362(e)(2) applies when the property a shareholder contributes has a tota
 
 <MultipleChoice id="MCQ-TCP-00556">
 
-Dana owns all 100 shares of Polar Inc. In 2026, she contributes equipment with an adjusted basis of \$90,000 and an FMV of \$60,000 to Polar for 20 more shares. It is the only property she contributes, and she and Polar make no election under §362(e)(2)(C). Later in 2026, before claiming any depreciation, Polar sells the equipment to an unrelated buyer for \$55,000. What are Dana's basis in her 20 new shares and Polar's loss on the sale, respectively?
+Dana owns all 100 shares of Polar Inc. In 2026, she contributes equipment with an adjusted basis of \$90,000 and an FMV of \$60,000 to Polar for 20 more shares. It is the only property she contributes, and she and Polar make no election about the treatment of the built-in loss. Later in 2026, before claiming any depreciation, Polar sells the equipment to an unrelated buyer for \$55,000. What are Dana's basis in her 20 new shares and Polar's loss on the sale, respectively?
 
 - \$60,000; \$5,000
   > This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced; Dana's stock takes her \$90,000 basis in the equipment.
@@ -617,7 +617,7 @@ A contribution to capital without new shares raises the basis of the shareholder
 
 <MultipleChoice id="MCQ-TCP-00557">
 
-Casey, who files as single, bought 1,000 shares directly from Kodiak Corp. in 2021 for \$30,000 of cash. Kodiak has always met the §1244 requirements and has received far less than \$1,000,000 for its stock. In 2024, Casey contributed another \$20,000 to Kodiak's capital without receiving any shares. In 2026, she sells all 1,000 shares to an unrelated buyer for \$10,000. Casey's salary from her job elsewhere is \$140,000. What amount of ordinary loss can Casey deduct for 2026?
+Casey, who files as single, bought 1,000 shares directly from Kodiak Corp. in 2021 for \$30,000 of cash. Kodiak has always met the Section 1244 requirements and has received far less than \$1,000,000 for its stock. In 2024, Casey contributed another \$20,000 to Kodiak's capital without receiving any shares. In 2026, she sells all 1,000 shares to an unrelated buyer for \$10,000. Casey's salary from her job elsewhere is \$140,000. What amount of ordinary loss can Casey deduct for 2026?
 
 - \$0
   > This treats the later contribution as disqualifying all of the stock. Only the basis increase from the contribution is treated as stock that is not §1244 stock.
@@ -800,7 +800,7 @@ The NOL deduction is limited to 80% × \$500,000 = \$400,000, so Polar's 2026 ta
 
 <MultipleChoice id="MCQ-TCP-00564">
 
-Polar Inc. has \$3,000,000 of NOL carryforwards and a net unrealized built-in gain large enough to count for §382. At the end of 2026, Bear Co. buys 70% of Polar's stock, an ownership change. Immediately before the purchase, Polar's stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. Polar expects about \$1,000,000 of taxable income in 2027. Which of the following would let Polar use more of its pre-change NOLs in 2027?
+Polar Inc. has \$3,000,000 of NOL carryforwards and a net unrealized built-in gain large enough to count under the limit on using NOLs after an ownership change. At the end of 2026, Bear Co. buys 70% of Polar's stock, an ownership change. Immediately before the purchase, Polar's stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. Polar expects about \$1,000,000 of taxable income in 2027. Which of the following would let Polar use more of its pre-change NOLs in 2027?
 
 - [o] Recognizing a built-in gain on land in 2027
   > Polar has a net unrealized built-in gain, so built-in gain it recognizes within 5 years after the change increases that year's §382 limitation.
@@ -919,7 +919,7 @@ Under §318, Morgan owns her son's 60 shares, so she still owns 100% of Bear aft
 
 <MultipleChoice id="MCQ-TCP-00571">
 
-Bear Co., an accrual-method C corporation, agrees to pay its chief financial officer, who owns no Bear stock, a \$90,000 bonus for services performed in 2026. The amount is fixed on December 31, 2026, and under a nonqualified deferred compensation plan that complies with §409A, it will be paid in January 2029. When can Bear deduct the bonus?
+Bear Co., an accrual-method C corporation, agrees to pay its chief financial officer, who owns no Bear stock, a \$90,000 bonus for services performed in 2026. The amount is fixed on December 31, 2026, and under a nonqualified deferred compensation plan that meets the Internal Revenue Code's requirements for such plans, it will be paid in January 2029. When can Bear deduct the bonus?
 
 - [o] In 2029, when the officer reports it as income
   > A deduction for nonqualified deferred compensation waits until the year the employee includes the pay in income, which is 2029, the year it is paid.

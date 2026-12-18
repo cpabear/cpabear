@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01020",
-  "hash": "f0b61c1b9189",
+  "hash": "293f4bc2fe83",
   "answers": [
     {
-      "id": "MCQ-TCP-01020.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01020.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0; $6,000. A partner's outside basis takes the year's increases first, including an increase in her share of liabilities, then distributions, then losses.\n\n**$0; $2,000.** This leaves out the $4,000 increase in Dana's share of liabilities. Under §752, an increase in a partner's share of liabilities is treated as a contribution of money, so it raises basis. Without it, basis after the distribution is $20,000 + $3,000 - $21,000 = $2,000.\n\n**$0; $6,000.** This is the answer. $20,000 + $2,000 + $1,000 + $4,000 = $27,000; the distribution reduces it to $6,000; and the loss is allowed to that extent.\n\n**$0; $10,000.** This adds the whole $16,000 ending share of liabilities to the $20,000 beginning basis, which already includes the $12,000 beginning share. Counting it twice gives $20,000 + $3,000 + $16,000 - $21,000 = $18,000, enough for the whole loss.\n\n**$4,000; $10,000.** This takes the loss before the distribution: $27,000 - $10,000 = $17,000, and the $21,000 distribution then exceeds basis by $4,000. Distributions reduce basis before losses (Reg. §1.704-1(d)(2); Rev. Rul. 66-94), so there is no gain, and $4,000 of the loss waits.\n\nThe tax-exempt interest counts as an increase, just like taxable income. The $4,000 of loss that is not allowed is suspended under §704(d) and treated as a loss of 2027.",
       "followups": [
@@ -12,10 +12,10 @@
         "When does the suspended $4,000 come back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01020.mcq-concept.v1",
+      "id": "MCQ-TCP-01020.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the order of a partner's basis adjustments. Basis never goes below zero, so the order decides whether a distribution produces gain and how much loss is deductible. The partner's share of partnership liabilities is part of basis, so its changes are adjustments too.\n\nThe rule: increases come first, then distributions, then nondeductible expenses and losses (Reg. §1.704-1(d)(2); Rev. Rul. 66-94). Increases include taxable and tax-exempt income and any increase in the partner's share of liabilities, which counts as a contribution of money. Cash in excess of basis is gain under §731(a), and a loss in excess of the basis left is suspended under §704(d).\n\nApplied here, Dana's $20,000 beginning basis already includes her $12,000 share of liabilities, so only the $4,000 increase is added, along with $2,000 of interest and $1,000 of tax-exempt interest, for $27,000. The $21,000 distribution leaves $6,000, so there is no gain. The $10,000 loss is allowed to the extent of $6,000, and $4,000 is suspended. A reviewer rebuilds this order, ties the liability line to item K1, and then checks that the ending basis equals item L plus item K1.\n\nSee [Partner Outside Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partner-outside-basis).",
       "followups": [
@@ -24,10 +24,10 @@
         "What is a disguised sale of contributed property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01020.mcq-steps.v1",
+      "id": "MCQ-TCP-01020.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with beginning basis.** $20,000, which already includes the $12,000 share of liabilities.\n2. **Add the increases.** Interest $2,000 + tax-exempt interest $1,000 + liability increase ($16,000 - $12,000 = $4,000) = $7,000, so $20,000 + $7,000 = $27,000.\n3. **Subtract the distribution.** $27,000 - $21,000 = $6,000. It does not exceed basis, so the §731 gain is $0.\n4. **Apply the loss.** The $10,000 loss is allowed up to $6,000, and $10,000 - $6,000 = $4,000 is suspended under §704(d).\n\nThe answer is $0; $6,000. On the exam, write increases, distributions, and losses on separate lines in that order, and add only the change in liabilities.",
       "followups": [
@@ -36,12 +36,12 @@
         "Do the at-risk rules apply to the $6,000 next?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01020.mcq-explain-choices": 1,
-    "MCQ-TCP-01020.mcq-concept": 1,
-    "MCQ-TCP-01020.mcq-steps": 1
+    "MCQ-TCP-01020.mcq-explain-choices": 2,
+    "MCQ-TCP-01020.mcq-concept": 2,
+    "MCQ-TCP-01020.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00404",
-  "hash": "2f06150512e1",
+  "hash": "260024be24dc",
   "answers": [
     {
-      "id": "MCQ-TCP-00404.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00404.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $110,000. An inherited partnership interest takes its FMV at death, plus the heir's share of partnership liabilities, minus the value that is income in respect of a decedent.\n\n**$45,000.** This carries over his mother's outside basis, the rule for a gift. An interest acquired from a decedent gets a new basis drawn from its value at death, and the decedent's own basis drops out.\n\n**$90,000.** This subtracts the $10,000 of income in respect of a decedent but leaves out the liabilities: $100,000 - $10,000. The $100,000 value is the value of the equity, after Kodiak's debts, and outside basis always includes the partner's share of liabilities. Alex's $20,000 share has to be added.\n\n**$110,000.** This is the answer: $100,000 + $20,000 - $10,000 = $110,000. The value at death is the starting point, the share of liabilities that passes to Alex is added, and the uncollected receivables are subtracted because they are income in respect of a decedent.\n\n**$120,000.** This steps up the whole value and adds the liabilities: $100,000 + $20,000. Income in respect of a decedent never gets a step-up. Alex will report the $10,000 as Kodiak collects the receivables, so it comes out of his basis.\n\nThe lack of a §754 election does not change Alex's outside basis. It means the step-up stops at the interest: Kodiak's basis in its own assets does not change.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if his mother had given him the interest instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00404.mcq-concept.v1",
+      "id": "MCQ-TCP-00404.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the basis of a partnership interest acquired from a decedent, and the two adjustments a schedule built from the estate's valuation often misses.\n\nLike other inherited property, the interest gets a new basis at its FMV at death. But two features of a partnership interest change the starting figure:\n\n- **Liabilities.** The value reported for the estate is the value of the decedent's equity, after the partnership's debts. Outside basis includes a share of those debts, so the heir adds the share of liabilities that comes with the interest.\n- **Income in respect of a decedent.** Part of the value may be income the decedent earned but had not yet been taxed on, such as her share of a cash-method partnership's uncollected receivables. That income never gets a step-up, so its value is subtracted.\n\n| Alex's starting outside basis | Amount |\n|---|---:|\n| FMV of the interest at death | $100,000 |\n| Plus share of Kodiak's liabilities | 20,000 |\n| Less value from income in respect of a decedent | (10,000) |\n| Outside basis | $110,000 |\n\nHis mother's $45,000 basis plays no part. And without a §754 election, the step-up reaches only the interest, not Kodiak's own assets.\n\nSo Alex's outside basis is $110,000. See [An Inherited Partnership Interest](/tcp/entity-tax-compliance/how-to-review-basis-schedules#an-inherited-partnership-interest).",
       "followups": [
@@ -24,10 +24,10 @@
         "What document gives the value at death?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00404.mcq-steps.v1",
+      "id": "MCQ-TCP-00404.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with the value at death.** $100,000. His mother's $45,000 basis drops out.\n2. **Add the share of liabilities.** The value is net of Kodiak's debts, and outside basis includes Alex's $20,000 share: $100,000 + $20,000 = $120,000.\n3. **Subtract income in respect of a decedent.** The $10,000 of value from uncollected receivables of a cash-method partnership gets no step-up: $120,000 - $10,000 = $110,000.\n4. **Leave Kodiak's assets alone.** No §754 election is in effect, so Kodiak's basis in its assets does not change.\n\nAnswer: $110,000.\n\nWhen a stem gives the value of an inherited interest, the decedent's basis, and a share of liabilities, expect the decedent's basis to be the distractor and the liabilities to be the item most often left out.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a reviewer cross-check Alex's basis with item L?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00404.mcq-explain-choices": 1,
-    "MCQ-TCP-00404.mcq-concept": 1,
-    "MCQ-TCP-00404.mcq-steps": 1
+    "MCQ-TCP-00404.mcq-explain-choices": 2,
+    "MCQ-TCP-00404.mcq-concept": 2,
+    "MCQ-TCP-00404.mcq-steps": 2
   }
 }

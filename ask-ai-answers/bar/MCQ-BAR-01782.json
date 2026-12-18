@@ -1,9 +1,9 @@
 {
   "question": "MCQ-BAR-01782",
-  "hash": "9ce04d79d02c",
+  "hash": "7c830f61b3bf",
   "answers": [
     {
-      "id": "MCQ-BAR-01782.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01782.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is who imposed any limit on their use, and how binding it is. GASB 54 classifies nonspendable fund balance by its form, and the four spendable classifications by the source and strength of the constraint on the resources.\n\n**The type of governmental fund.** Fund type matters only at the edges: it limits which classifications a fund can use. Only the general fund reports a positive unassigned balance, for example. But within any fund, an amount is restricted, committed, or assigned because of who constrains it, not because of the fund that holds it.\n\n**How soon the township expects to spend the resources.** Timing is not part of the test. An ordinance can commit money for a fire station that will not be built for years, and unassigned money can be spent next week. The classification describes the constraint, not the spending schedule.\n\n**Who imposed any limit, and how binding it is.** This is the basis. Constraints from outside parties (creditors, grantors, contributors, other governments' laws) or from a constitution or enabling legislation make an amount restricted. Formal action of the highest level of decision-making authority makes it committed. Intent expressed by the governing body or an official it has authorized makes it assigned. With no constraint, the general fund's residual is unassigned.\n\n**Whether the resources came from outside parties or local taxes.** This confuses the source of the money with the source of the constraint. A local hotel tax can be restricted by enabling legislation, while state aid that comes with no conditions is unassigned.\n\n| Classification | Who imposes the constraint |\n|---|---|\n| Restricted | Outside parties, a constitution, or enabling legislation |\n| Committed | Highest level of decision-making authority, by formal action |\n| Assigned | Governing body, or a body or official it has authorized |\n| Unassigned | No one (the general fund's residual) |",
       "followups": [
@@ -12,10 +12,10 @@
         "How is permanent fund principal classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-BAR-01782.mcq-concept.v1",
+      "id": "MCQ-BAR-01782.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how GASB 54 sorts fund balance. A single fund balance number tells a reader little; the five classifications show how free the government is to spend the money.\n\nThe idea is that some of the balance cannot be spent at all right now, and the rest can be spent but with strings of different strength attached. So classification happens in two steps.\n\n1. **Form first.** Amounts not in spendable form (inventory, prepaid items, long-term receivables) or required to be kept intact (permanent fund principal) are nonspendable.\n2. **Then the constraint.** Spendable fund balance is classified by who imposed the constraint and how hard it is to remove. Restricted constraints come from outside parties or from a constitution or enabling legislation, and the government cannot remove them on its own. Committed constraints come from formal action of the highest level of decision-making authority, which only that body can undo the same way. Assigned amounts reflect the intent of the governing body or an official it has authorized. Unassigned is the general fund's residual.\n\nApplied to Panda Township: once the finance director has pulled out the nonspendable amounts, she looks at each remaining amount and asks who limited its use and how firmly. The fund type, the timing of spending, and the origin of the money do not decide the classification.\n\nThe chapter lays out the classifications, from most to least constrained, in [The Five Classifications](/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications).",
       "followups": [
@@ -24,11 +24,11 @@
         "Can an assignment push unassigned fund balance below zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-BAR-01782.mcq-explain-choices": 1,
-    "MCQ-BAR-01782.mcq-concept": 1
+    "MCQ-BAR-01782.mcq-explain-choices": 2,
+    "MCQ-BAR-01782.mcq-concept": 2
   }
 }

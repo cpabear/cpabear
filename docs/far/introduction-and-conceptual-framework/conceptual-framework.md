@@ -24,13 +24,13 @@ Concepts Statements are **not** authoritative GAAP (generally accepted accountin
 
 <MultipleChoice id="MCQ-FAR-00013">
 
-Grizzly Inc. enters into a transaction that no topic in the FASB Accounting Standards Codification addresses, and the Codification has no guidance on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
+Grizzly Inc. enters into a transaction that U.S. GAAP does not address, and the FASB's authoritative guidance includes nothing on similar transactions. Grizzly's controller turns to the FASB's Concepts Statements for help. Which of the following statements about the Concepts Statements is correct?
 
 - [o] They guide the FASB in setting standards but are not authoritative GAAP.
   > The Concepts Statements set out the objectives and concepts the FASB uses to develop standards. Grizzly may consider them as nonauthoritative guidance, but they do not become GAAP.
-- They are authoritative GAAP and override any conflicting Codification topic.
+- They are authoritative GAAP and override any conflicting FASB standards.
   > Apart from SEC rules for registrants, the Codification is the source of authoritative nongovernmental GAAP. A Concepts Statement never overrides it.
-- They become authoritative GAAP for transactions that no topic addresses.
+- They become authoritative GAAP for transactions that no standard addresses.
   > When the Codification is silent, an entity looks first to authoritative guidance on similar transactions and then to nonauthoritative sources, which include the Concepts Statements. They stay nonauthoritative.
 - They apply only to public business entities that file with the SEC.
   > The framework underlies all of the FASB's standards, for public and private entities alike. Nothing in it limits it to SEC filers.

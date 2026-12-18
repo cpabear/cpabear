@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00092",
-  "hash": "351711f0cf3b",
+  "hash": "bd3fdb0ef0b1",
   "answers": [
     {
-      "id": "MCQ-REG-00092.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00092.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the CPA must produce them, because the Fifth Amendment privilege is personal. In *Couch v. United States* (1973), the Supreme Court held that a taxpayer cannot use the privilege against self-incrimination to stop the IRS from summoning records the taxpayer gave an accountant.\n\n**The CPA may refuse, because the Fifth Amendment protects Derek's records wherever they are.** This treats the privilege as attached to the documents. It is not. It protects a person from being compelled to testify against himself. The summons is served on the CPA, so it compels nothing from Derek, and the privilege does not travel with records Derek handed to someone else.\n\n**The CPA must produce them, because the Fifth Amendment privilege is personal.** This is the answer. The IRS may summon records from anyone holding information relevant to a taxpayer's liability, including the taxpayer's CPA. Derek gave his bank statements and sales records to the CPA, and under *Couch* he cannot invoke his own privilege to block a summons served on her.\n\n**The CPA must produce them, but only after the government charges Derek with a crime.** A summons does not wait for a criminal charge. The IRS may summon records relevant to a tax liability while it is still investigating, as it is here.\n\n**The CPA may refuse, because records given to a CPA are covered by the §7525 privilege.** Section 7525 protects tax advice in noncriminal matters. Bank statements and sales records gathered to prepare returns are not advice; they are the raw material of return preparation, which §7525 does not cover.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the IRS sought the CPA's tax advice memos?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00092.mcq-concept.v1",
+      "id": "MCQ-REG-00092.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests whether a taxpayer's Fifth Amendment privilege can stop an IRS summons served on the taxpayer's accountant.\n\nThe idea in plain English: the privilege against self-incrimination protects people, not papers. It keeps the government from forcing a person to testify against himself. When records sit with someone else and the government compels that someone else to hand them over, the taxpayer is not being forced to do anything.\n\nThe rule comes from *Couch v. United States* (1973). The Supreme Court held that a taxpayer cannot use the Fifth Amendment to stop the IRS from summoning records the taxpayer had given an accountant. The privilege does not travel with the documents, and a summons to the accountant compels nothing from the taxpayer.\n\n| Question | Answer for Derek |\n|---|---|\n| Who is the summons served on? | The CPA |\n| Is Derek compelled to do anything? | No |\n| Does any other privilege cover the records? | No: bank statements and sales records gathered for a return are not §7525 tax advice |\n\nThe IRS's summons power reaches anyone holding information relevant to a taxpayer's liability, and it does not depend on a criminal charge. So the CPA must produce Derek's records. See [IRS Summonses for Working Papers](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers).",
       "followups": [
@@ -24,12 +24,12 @@
         "Does it matter who owns the documents the CPA holds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00092.mcq-explain-choices": 1,
-    "MCQ-REG-00092.mcq-concept": 1,
+    "MCQ-REG-00092.mcq-explain-choices": 2,
+    "MCQ-REG-00092.mcq-concept": 2,
     "MCQ-REG-00092.mcq-remember": 1
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00738",
-  "hash": "1902fe53fb3d",
+  "hash": "8b669b1b8820",
   "answers": [
     {
-      "id": "MCQ-TCP-00738.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00738.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $60,000. Only stock the corporation issued to the holder for money or property qualifies under §1244, and only Casey's 6,000 cash shares meet that test.\n\n**$50,000.** This applies the $50,000 limit for a single filer. Casey and Robin file a joint return, so the limit is $100,000, which covers all $60,000 of qualifying loss.\n\n**$60,000.** This is the answer. Sun Bear Bakery raised $800,000 for its stock, within the $1,000,000 limit, and issued Casey 6,000 shares for $60,000 of cash. Casey is the original holder, so that $60,000 loss is ordinary, reported in Form 4797, Part II.\n\n**$70,000.** This adds Robin's $10,000 loss on the 1,000 shares she bought from another founder. Section 1244 applies only to the person to whom the corporation issued the stock; a buyer from another shareholder does not qualify.\n\n**$80,000.** This adds the $20,000 loss on the 2,000 shares issued to Casey for organizing the business. Section 1244 stock must be issued for money or property, and services are neither.\n\nThe $20,000 and $10,000 losses that do not qualify, $30,000 in all, are long-term capital losses on Form 8949. Because the stock became worthless in 2026, it is treated as sold on the last day of 2026.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Casey and Robin filed separate returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00738.mcq-concept.v1",
+      "id": "MCQ-TCP-00738.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests who can take an ordinary loss on small business stock under §1244.\n\nA loss on stock is normally a capital loss, which offsets capital gains and only $3,000 a year of other income. Section 1244 makes the loss ordinary, up to $50,000 a year ($100,000 on a joint return), but only when every test is met:\n\n1. The corporation was a small business corporation, one that raised $1,000,000 or less for its stock.\n2. The stock was issued for money or property, not services.\n3. The taxpayer is the original holder, the person to whom the corporation issued it.\n\n| Shares | Loss | Qualifies? | Treatment |\n|---|---:|---|---|\n| Casey's 6,000, issued for cash | $60,000 | Yes | Ordinary, Form 4797, Part II |\n| Casey's 2,000, issued for services | 20,000 | No: services | Long-term capital loss |\n| Robin's 1,000, bought from a founder | 10,000 | No: not the original holder | Long-term capital loss |\n\nWorthless stock is treated as sold on the last day of the year, and §1244 applies to that loss as it would to a sale. The $60,000 of qualifying loss is within the $100,000 joint limit, so all of it is ordinary. The answer is $60,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the $1,000,000 test use the stock's value today?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00738.mcq-steps.v1",
+      "id": "MCQ-TCP-00738.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Check the corporation.** It raised $800,000 for its stock, within the $1,000,000 limit, so it is a small business corporation.\n2. **Test Casey's cash shares.** Issued by the corporation to Casey for $60,000 of money: they qualify. Loss: $60,000.\n3. **Test Casey's shares for services.** Services are not money or property, so they do not qualify. The $20,000 loss is capital.\n4. **Test Robin's shares.** Bought from another founder, so Robin is not the original holder. The $10,000 loss is capital.\n5. **Apply the annual limit.** Joint return: $100,000. The $60,000 of qualifying loss is within it.\n6. **Total the ordinary loss.** $60,000, in Form 4797, Part II. The other $30,000 is long-term capital loss on Form 8949.\n\nAnswer: $60,000.\n\nTest each block of shares on its own. Section 1244 questions often mix a qualifying block with shares bought from another holder or issued for services.",
       "followups": [
@@ -36,12 +36,12 @@
         "Is Robin's capital loss long-term or short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00738.mcq-explain-choices": 1,
-    "MCQ-TCP-00738.mcq-concept": 1,
-    "MCQ-TCP-00738.mcq-steps": 1
+    "MCQ-TCP-00738.mcq-explain-choices": 2,
+    "MCQ-TCP-00738.mcq-concept": 2,
+    "MCQ-TCP-00738.mcq-steps": 2
   }
 }

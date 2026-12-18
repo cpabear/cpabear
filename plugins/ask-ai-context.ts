@@ -18,6 +18,8 @@ import {
   type SavedAnswer,
   type SavedAnswers,
   type SavedAnswersSource,
+  choiceMarks,
+  EXPLAIN_CHOICES_PRESET,
 } from "../src/components/AskAI/saved";
 
 // The book's text for Ask AI. The chat API (worker/) never trusts page text
@@ -409,13 +411,21 @@ export function writeSavedAnswers(
       }
       const served: SavedAnswers = {
         question: id,
-        answers: file.answers.map(({ id: answerId, preset, text, followups, model }) => ({
-          id: answerId,
-          preset,
-          text,
-          followups,
-          model,
-        })),
+        answers: file.answers.map(({ id: answerId, preset, text, followups, model }) => {
+          // An answer that explains each choice says which are right and
+          // wrong, which the panel draws as a green check or a red x beside
+          // each choice, with the choice in the same color.
+          const marks =
+            preset === EXPLAIN_CHOICES_PRESET ? choiceMarks(text, question.choices) : null;
+          return {
+            id: answerId,
+            preset,
+            text,
+            followups,
+            model,
+            ...(marks ? { marks } : {}),
+          };
+        }),
       };
       writeFileSync(path.join(dir, `${id.toLowerCase()}.json`), JSON.stringify(served));
       report.questions++;

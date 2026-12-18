@@ -411,7 +411,7 @@ The penalty is the **greater of \$1,000 or 50%** of the income the preparer deri
 
 <MultipleChoice id="MCQ-REG-00015">
 
-Taylor, a CPA, signs Panda Industries' current-year income tax return as its paid preparer and charges a \$6,000 fee. The return claims a deduction for which Taylor reasonably concludes there is a reasonable basis but not substantial authority. Taylor discloses the position on Form 8275, and it is not a tax shelter or a reportable transaction. The IRS later disallows the deduction, producing an understatement of tax. What amount, if any, is Taylor's penalty under §6694(a)?
+Taylor, a CPA, signs Panda Industries' current-year income tax return as its paid preparer and charges a \$6,000 fee. The return claims a deduction for which Taylor reasonably concludes there is a reasonable basis but not substantial authority. Taylor discloses the position on Form 8275, and it is not a tax shelter or a reportable transaction. The IRS later disallows the deduction, producing an understatement of tax. What amount, if any, is Taylor's return preparer penalty?
 
 - [o] \$0
   > A disclosed position needs only a reasonable basis, and this one has it. The position is therefore not unreasonable, and no §6694(a) penalty applies, even though the IRS disallowed the deduction.
@@ -434,7 +434,7 @@ A more severe penalty applies when the understatement results from a **willful**
 
 <MultipleChoice id="MCQ-REG-00016">
 
-Alex, a paid preparer, fabricated deductions on a client's current-year return, understating the client's tax by \$24,000, and charged a \$12,000 fee for the return. The IRS first assessed a \$6,000 penalty under §6694(a) for the understatement, which Alex paid. It then determined that the understatement resulted from Alex's willful attempt to understate the tax and assessed the §6694(b) penalty for the same return. After any reduction the Code provides, what amount does Alex owe under §6694(b)?
+Alex, a paid preparer, fabricated deductions on a client's current-year return, understating the client's tax by \$24,000, and charged a \$12,000 fee for the return. The IRS first assessed a \$6,000 preparer penalty for an unreasonable position, which Alex paid. It then determined that the understatement resulted from Alex's willful attempt to understate the tax and assessed the preparer penalty for willful or reckless conduct for the same return. After any reduction the Code provides, what amount does Alex owe for the willful or reckless conduct penalty?
 
 - \$0
   > Paying the §6694(a) penalty does not bar the §6694(b) penalty. It only reduces it, so Alex still owes the difference.
@@ -471,7 +471,7 @@ A preparer must never endorse or cash a client's refund check, even to deposit i
 
 <MultipleChoice id="MCQ-REG-00017">
 
-Jamie, a paid preparer, filed 300 returns during the 2027 filing season. She did not sign 4 of the client returns she prepared for a fee, and she endorsed 2 clients' refund checks and deposited them into her firm's bank account. She also prepared her brother's return without charge and did not sign it. For returns filed in 2027, the §6695 penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total §6695 penalty?
+Jamie, a paid preparer, filed 300 returns during the 2027 filing season. She did not sign 4 of the client returns she prepared for a fee, and she endorsed 2 clients' refund checks and deposited them into her firm's bank account. She also prepared her brother's return without charge and did not sign it. For returns filed in 2027, the preparer penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total preparer penalty?
 
 - \$390
   > This charges the \$65 rate on all six failures: 6 × \$65. Endorsing a client's refund check carries the higher \$665 penalty per check.
@@ -501,7 +501,7 @@ The penalty applies **separately to each credit and to head of household status*
 
 <MultipleChoice id="MCQ-REG-00018">
 
-Jamie, a paid preparer, prepares Ava's current-year return for a \$450 fee. The return uses head of household filing status and claims the earned income credit, the child tax credit, and the child and dependent care credit. Jamie does not complete Form 8867 or keep any record of how she computed the credits. Assume the §6695(g) penalty is \$665 per failure. What is Jamie's total §6695(g) penalty for Ava's return?
+Jamie, a paid preparer, prepares Ava's current-year return for a \$450 fee. The return uses head of household filing status and claims the earned income credit, the child tax credit, and the child and dependent care credit. Jamie does not complete Form 8867 or keep any record of how she computed the credits. Assume the penalty for failing to meet the due diligence requirements is \$665 per failure. What is Jamie's total due diligence penalty for Ava's return?
 
 - \$665
   > This charges one penalty for the whole return. The penalty applies separately to each covered credit and to head of household status.
@@ -518,7 +518,7 @@ The §6695(g) due diligence rules cover the earned income credit, the child tax 
 
 <MultipleChoice id="MCQ-REG-00019">
 
-Morgan, a paid preparer, is preparing the current-year return of Lee, a 22-year-old client. Lee wants to claim the earned income credit for two boys, ages 10 and 11, whom Lee describes as Lee's sons. Under the §6695(g) due diligence rules, what must Morgan do?
+Morgan, a paid preparer, is preparing the current-year return of Lee, a 22-year-old client. Lee wants to claim the earned income credit for two boys, ages 10 and 11, whom Lee describes as Lee's sons. Under the paid preparer due diligence requirements, what must Morgan do?
 
 - Accept Lee's description, because a preparer may rely in good faith on what a client says
   > Good-faith reliance has a limit. A preparer may not ignore information that appears incorrect, inconsistent, or incomplete, and a 22-year-old with sons aged 10 and 11 raises an obvious question.
@@ -542,7 +542,7 @@ The knowledge requirement of the §6695(g) due diligence rules lets a preparer r
 
 <MultipleChoice id="MCQ-REG-00020">
 
-Lee is the salaried bookkeeper of Polar Co., a corporation, and prepares Polar's income tax return as part of her job. At the owner's direction, she adds a schedule of fictitious expenses to the return, knowing that it will understate Polar's income tax for the year. What is the maximum penalty Lee faces under §6701 for aiding and abetting the understatement?
+Lee is the salaried bookkeeper of Polar Co., a corporation, and prepares Polar's income tax return as part of her job. At the owner's direction, she adds a schedule of fictitious expenses to the return, knowing that it will understate Polar's income tax for the year. What is the maximum civil penalty Lee faces for aiding and abetting the understatement?
 
 - \$0
   > Lee is not a tax return preparer, because she prepared the return for her regular employer. But the §6701 penalty applies to anyone who helps prepare a document knowing it will understate tax, not only to preparers.
@@ -569,9 +569,9 @@ The penalties above cost a preparer money but do not stop the preparer from work
 
 <MultipleChoice id="MCQ-REG-00021">
 
-Kai, an unenrolled preparer who is not a CPA, has for four filing seasons prepared returns claiming credits his clients do not qualify for, and the IRS has assessed §6694 penalties against him for several of them. He keeps preparing returns for pay. Which of the following can bar Kai from preparing returns for others?
+Kai, an unenrolled preparer who is not a CPA, has for four filing seasons prepared returns claiming credits his clients do not qualify for, and the IRS has assessed preparer penalties against him for several of them. He keeps preparing returns for pay. Which of the following can bar Kai from preparing returns for others?
 
-- A §6695 penalty for each return he prepared without due diligence
+- A penalty for each return he prepared without due diligence
   > A civil penalty is paid in money. However many are assessed, none of them bars a preparer from continuing to prepare returns.
 - An order of the U.S. Tax Court in one of his clients' deficiency cases
   > The Tax Court decides the client's tax liability. It does not issue injunctions against preparers.
@@ -586,7 +586,7 @@ Section 7407 lets the United States, at the IRS's request, sue a tax return prep
 
 <MultipleChoice id="MCQ-REG-00022">
 
-Casey, a paid preparer, willfully adds fictitious charitable deductions to the returns of several clients, who do not know about them, so that the clients' refunds look larger. Under §7206(2), which of the following describes Casey's criminal exposure for each false return?
+Casey, a paid preparer, willfully adds fictitious charitable deductions to the returns of several clients, who do not know about them, so that the clients' refunds look larger. Under the Internal Revenue Code, which of the following describes Casey's criminal exposure for each false return?
 
 - [o] A felony, punishable by up to 3 years in prison
   > Willfully aiding or assisting in the preparation of a return that is false as to a material matter is a felony under §7206(2), punishable by a fine and up to 3 years in prison.
@@ -594,7 +594,7 @@ Casey, a paid preparer, willfully adds fictitious charitable deductions to the r
   > This is the penalty for knowingly or recklessly disclosing return information under §7216. Preparing a false return is a more serious crime.
 - None, because the clients did not know the returns were false
   > Section 7206(2) applies whether or not the taxpayer knew of the falsity. The preparer's own willfulness is what matters.
-- A felony, but only after the IRS assesses a §6694(b) penalty
+- A felony, but only after the IRS assesses a civil preparer penalty
   > Criminal prosecution does not depend on a civil penalty. The government may prosecute whether or not the IRS has assessed one.
 
 Section 7206(2) makes it a felony to willfully aid or assist in, or advise on, the preparation of a return that is false or fraudulent as to any material matter, whether or not the taxpayer knows of the falsity. The punishment is a fine and up to 3 years in prison. Casey added the fictitious deductions willfully, so each false return exposes her to prosecution, separately from any civil penalty under §6694(b).
@@ -641,7 +641,7 @@ Circular 230 requires a practitioner, on a proper and lawful request by the IRS,
 
 <MultipleChoice id="MCQ-REG-00024">
 
-Grizzly Inc. participates in a transaction that is a tax shelter. Its CPA, the signing preparer of Grizzly's current-year return, concludes that the position Grizzly takes on the transaction has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. Her fee for the return is \$1,600. The IRS disallows the position, producing an understatement of tax, and the CPA cannot show reasonable cause and good faith. What is the CPA's penalty under §6694(a)?
+Grizzly Inc. participates in a transaction that is a tax shelter. Its CPA, the signing preparer of Grizzly's current-year return, concludes that the position Grizzly takes on the transaction has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. Her fee for the return is \$1,600. The IRS disallows the position, producing an understatement of tax, and the CPA cannot show reasonable cause and good faith. What is the CPA's return preparer penalty?
 
 - \$0
   > Substantial authority, or disclosure with a reasonable basis, protects an ordinary position. A tax shelter position needs a reasonable belief that it is more likely than not to be sustained, and disclosure does not help.
@@ -658,7 +658,7 @@ For a tax shelter or reportable transaction, a position is unreasonable unless t
 
 <MultipleChoice id="MCQ-REG-00025">
 
-Kodiak Inc. ends its engagement with its CPA after she files Kodiak's current-year return, and it asks her to return everything it gave her. She promptly returns Kodiak's bank statements, invoices, and prior-year returns. Which of the following must the CPA still keep to avoid a penalty under §6695?
+Kodiak Inc. ends its engagement with its CPA after she files Kodiak's current-year return, and it asks her to return everything it gave her. She promptly returns Kodiak's bank statements, invoices, and prior-year returns. Which of the following must the CPA still keep to avoid a preparer penalty?
 
 - [o] A copy of the return, or a list of the returns she prepared, for 3 years
   > Section 6695(d) penalizes a preparer who does not keep a copy of each return, or a list of the returns prepared, for 3 years. Returning the client's records does not end that duty.
@@ -675,13 +675,13 @@ Two different rules apply. Under Circular 230, a practitioner must promptly retu
 
 <MultipleChoice id="MCQ-REG-00026">
 
-Priya, an enrolled agent, willfully understated a client's tax on a current-year return she prepared for an \$8,000 fee, and the IRS assessed a \$6,000 penalty against her under §6694(b). After notice and a hearing, the Office of Professional Responsibility finds that the same conduct was disreputable. Under Circular 230, which of the following may OPR impose?
+Priya, an enrolled agent, willfully understated a client's tax on a current-year return she prepared for an \$8,000 fee, and the IRS assessed a \$6,000 preparer penalty against her for willful conduct. After notice and a hearing, the Office of Professional Responsibility finds that the same conduct was disreputable. Under Circular 230, which of the following may OPR impose?
 
-- Nothing, because the §6694(b) penalty covers the same conduct
+- Nothing, because the preparer penalty covers the same conduct
   > Code penalties and Circular 230 sanctions are separate. A preparer penalty does not stop OPR from acting on the same conduct.
 - A suspension or a monetary penalty, but not both
   > A Circular 230 monetary penalty may be imposed alone or in addition to censure, suspension, or disbarment.
-- A monetary penalty of up to \$6,000, the limit under §6694(b)
+- A monetary penalty of up to \$6,000, the amount of the preparer penalty
   > The Circular 230 limit is the gross income derived from the conduct, here the \$8,000 fee. The §6694(b) formula does not apply.
 - [o] A suspension, plus a monetary penalty of up to \$8,000
   > OPR may suspend Priya and add a monetary penalty of up to the gross income derived from the conduct, the \$8,000 fee, on top of the Code penalty.
@@ -692,7 +692,7 @@ For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, an
 
 <MultipleChoice id="MCQ-REG-00027">
 
-Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income and \$63,000 of tax. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's penalty under §6694(a)?
+Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 deduction on its current-year return, which shows \$600,000 of gross income and \$63,000 of tax. The consultant neither prepares nor signs the return. The deduction lacks substantial authority and is not disclosed, and the consultant knew or should have known that. The IRS disallows the deduction, which had reduced Polar's tax by \$31,500. What is the consultant's preparer penalty?
 
 - \$0
   > This treats the consultant as outside the preparer rules, because she did not sign or because the deduction is under \$400,000. But a paid adviser on a substantial portion is a nonsigning preparer, and \$150,000 is 25% of gross income, outside the safe harbor, while the \$31,500 of tax it saved is half the tax the return shows. The portion is substantial.
@@ -709,7 +709,7 @@ A paid adviser who neither prepares nor signs a return is a nonsigning preparer 
 
 <MultipleChoice id="MCQ-REG-00028">
 
-Derek, a paid preparer, recklessly disregarded the regulations in claiming a deduction on a client's current-year return, causing an understatement of tax. His fee for the return was \$4,000, and the IRS has not assessed a §6694(a) penalty for the return. What is Derek's penalty under §6694(b)?
+Derek, a paid preparer, recklessly disregarded the regulations in claiming a deduction on a client's current-year return, causing an understatement of tax. His fee for the return was \$4,000, and the IRS has not assessed any other preparer penalty for the return. What is Derek's return preparer penalty?
 
 - \$1,000
   > This is the minimum §6694(a) penalty for an unreasonable position. Reckless disregard of the rules falls under §6694(b), whose minimum is \$5,000.
@@ -726,7 +726,7 @@ Section 6694(b) applies when an understatement results from a willful attempt to
 
 <MultipleChoice id="MCQ-REG-00029">
 
-Without her clients' written consent, Taylor, a paid preparer, sold the names, incomes, and refund amounts from 60 of her clients' current-year returns to a marketing firm during the year, making one disclosure for each client. What is the maximum civil penalty Taylor faces under §6713 for the year?
+Without her clients' written consent, Taylor, a paid preparer, sold the names, incomes, and refund amounts from 60 of her clients' current-year returns to a marketing firm during the year, making one disclosure for each client. What is the maximum civil penalty Taylor faces for these disclosures for the year?
 
 - \$1,000
   > This is the maximum fine for the separate misdemeanor under §7216. The question asks about the civil penalty under §6713.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00975",
-  "hash": "349ffaa3d315",
+  "hash": "139492738b92",
   "answers": [
     {
-      "id": "MCQ-TCP-00975.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00975.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $480,000. The group nets all members' §1231 items together; a net §1231 loss is ordinary, and a net capital loss cannot reduce ordinary income.\n\n**$440,000.** This deducts Bear Co.'s $40,000 capital loss against ordinary income. Corporations, and so consolidated groups, deduct capital losses only against capital gains. With no capital gains this year, the loss is carried to other years.\n\n**$450,000.** This nets the §1231 items member by member. Kodiak Realty's $30,000 gain would become capital gain on its own, absorbing $30,000 of Bear Co.'s capital loss, and Cub Supply's $50,000 loss would be ordinary. On a consolidated return, §1231 netting is done once, on the group's totals.\n\n**$477,000.** This deducts $3,000 of the net capital loss, the annual limit for individuals. That limit does not exist for corporations: a corporation's net capital loss is not deductible against ordinary income at all.\n\n**$480,000.** This is the answer. The group's §1231 items net to $30,000 - $50,000 = a $20,000 loss, which is ordinary: $500,000 - $20,000 = $480,000. The $40,000 capital loss has nothing to offset.\n\n| Item | Amount |\n|---|---:|\n| Ordinary income after intercompany adjustments | $500,000 |\n| Consolidated net §1231 loss (ordinary) | ($20,000) |\n| Consolidated capital gain net income | $0 |\n| CTI | $480,000 |\n\nThe five-year lookback for net §1231 losses matters only in a year with a net §1231 gain, so it plays no part here.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why are §1231 items netted on group totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00975.mcq-concept.v1",
+      "id": "MCQ-TCP-00975.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the consolidated §1231 and capital loss steps of the worksheet.\n\n**The idea.** A consolidated group computes certain items once, on the combined totals of all its members, rather than member by member. §1231 gains and losses and capital gains and losses are two of them, so one member's §1231 gain can be wiped out by another member's §1231 loss.\n\n**The rule.** Add up every member's §1231 gains and losses. A net gain is treated as long-term capital gain (after any recapture of prior net §1231 losses) and joins the capital netting. A net loss is ordinary. The capital gains and losses are then netted for the group; a net capital loss cannot reduce ordinary income and is carried to other years.\n\n**Applied here.** Kodiak Realty's $30,000 §1231 gain and Cub Supply's $50,000 §1231 loss net to a $20,000 loss, which is ordinary. Because there is no net §1231 gain, the group has no capital gain at all, so Bear Co.'s $40,000 capital loss cannot be used this year. CTI is $500,000 - $20,000 = $480,000.\n\nCompare the chapter's worked case, where the group's §1231 items net to a $30,000 gain that becomes long-term capital gain and absorbs Bear Co.'s $20,000 capital loss. See [2026: The Consolidation Worksheet](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
       "followups": [
@@ -24,10 +24,10 @@
         "Where does the DRD fit in the worksheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00975.mcq-steps.v1",
+      "id": "MCQ-TCP-00975.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Net the group's §1231 items.** $30,000 - $50,000 = ($20,000), a net §1231 loss.\n2. **Classify the net.** A net §1231 loss is ordinary, so it reduces ordinary income.\n3. **Net the capital items.** No capital gains; Bear Co.'s ($40,000) capital loss leaves a net capital loss, which is not deductible this year.\n4. **Compute CTI.** $500,000 - $20,000 = $480,000.\n\nCTI is $480,000. On the exam, net §1231 items across all members first, then decide whether the result is capital or ordinary.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if there were a prior net §1231 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00975.mcq-explain-choices": 1,
-    "MCQ-TCP-00975.mcq-concept": 1,
-    "MCQ-TCP-00975.mcq-steps": 1
+    "MCQ-TCP-00975.mcq-explain-choices": 2,
+    "MCQ-TCP-00975.mcq-concept": 2,
+    "MCQ-TCP-00975.mcq-steps": 2
   }
 }

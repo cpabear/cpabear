@@ -140,7 +140,7 @@ Jordan owns all of the stock of Bear Co., an S corporation. After the year's inc
 | Item | Amount |
 |---|---:|
 | Ordinary business loss | \$24,000 |
-| Net §1231 loss | 6,000 |
+| Net Section 1231 loss | 6,000 |
 | Cash charitable contributions | 10,000 |
 
 What amount of the ordinary business loss is allowed under the basis limitation?
@@ -298,7 +298,7 @@ Dana is a general partner in Kodiak Partners. Her outside basis at the start of 
 | Cash distributions | 50,000 |
 | Share of liabilities at year-end (item K1) | 12,000 |
 
-What amount of gain must Dana recognize under §731 for 2026?
+What amount of gain must Dana recognize from her interest in Kodiak for 2026?
 
 - \$0
   > This adds the guaranteed payments to basis. A guaranteed payment is income to Dana, but Kodiak deducts it in computing the income the partners share, so it is not a basis item.
@@ -338,7 +338,7 @@ In Exercise 2, if Grizzly has a §754 election, its adjustment is Jamie's \$10,0
 
 <MultipleChoice id="MCQ-TCP-00431">
 
-Kim's outside basis in Kodiak Partners is \$24,000 immediately before a nonliquidating distribution of \$30,000 of cash and a parcel of land Kodiak holds as an investment (Kodiak's basis \$15,000, FMV \$25,000). Kodiak has a §754 election in effect, and the distribution is not part of a disguised sale. By what amount does Kodiak increase the basis of its remaining property under §734(b)?
+Kim's outside basis in Kodiak Partners is \$24,000 immediately before a nonliquidating distribution of \$30,000 of cash and a parcel of land Kodiak holds as an investment (Kodiak's basis \$15,000, FMV \$25,000). Kodiak has a Section 754 election in effect, and the distribution is not part of a disguised sale. By what amount does Kodiak increase the basis of its remaining property?
 
 - \$0
   > This assumes an adjustment needs a gain or loss to Kodiak. With a §754 election, Kodiak adjusts for Kim's gain and for the basis the land lost, even though Kodiak itself recognizes nothing.
@@ -452,7 +452,7 @@ The loss passes through the limits in order. Basis lets \$45,000 through and sus
 
 <MultipleChoice id="MCQ-TCP-00433">
 
-Riley, who is single, had an excess business loss of \$44,000 for 2026 under §461(l), and he has no other net operating loss. For 2027, his taxable income computed without any net operating loss deduction and without the QBI deduction is \$50,000. What amount of net operating loss can Riley deduct in 2027?
+Riley, who is single, had an excess business loss of \$44,000 for 2026, and he has no other net operating loss. For 2027, his taxable income computed without any net operating loss deduction and without the QBI deduction is \$50,000. What amount of net operating loss can Riley deduct in 2027?
 
 - \$0
   > This treats the excess business loss as permanently disallowed. Section 461(l) only defers it: the excess becomes part of the net operating loss carried to the next year.
@@ -606,7 +606,7 @@ Contributions to either kind of entity come in at the property's adjusted basis,
 
 <MultipleChoice id="MCQ-TCP-00440">
 
-Riley, who is single, is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. He enters 2027 with an outside basis of zero and three carryforwards from Panda: \$10,000 suspended under §704(d), \$20,000 suspended under the at-risk rules, and \$35,000 suspended under the passive activity rules. Early in 2027, Panda replaces a nonrecourse note it gave the seller of one warehouse with a bank mortgage that is qualified nonrecourse financing; Riley's \$20,000 share of the debt does not change. Panda has no income or loss for 2027. Riley's rental house produces \$25,000 of net rental income, and he also has \$180,000 of wages and \$15,000 of interest and dividends. What amount of Panda's losses remains suspended under the passive activity rules at the end of 2027?
+Riley, who is single, is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. He enters 2027 with an outside basis of zero and three carryforwards from Panda: \$10,000 suspended under the basis limit, \$20,000 suspended under the at-risk rules, and \$35,000 suspended under the passive activity rules. Early in 2027, Panda replaces a nonrecourse note it gave the seller of one warehouse with a bank mortgage that is qualified nonrecourse financing; Riley's \$20,000 share of the debt does not change. Panda has no income or loss for 2027. Riley's rental house produces \$25,000 of net rental income, and he also has \$180,000 of wages and \$15,000 of interest and dividends. What amount of Panda's losses remains suspended under the passive activity rules at the end of 2027?
 
 - \$5,000
   > This applies the \$25,000 allowance for active participation on top of the house income. A limited partner cannot use the allowance, and Riley's income would phase it out anyway.

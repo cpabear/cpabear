@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-01045",
-  "hash": "562ae90c446c",
+  "hash": "1feb6d0b3557",
   "answers": [
     {
-      "id": "MCQ-REG-01045.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01045.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $40,000. Section 1244 turns a loss on small business stock into an ordinary loss, up to $50,000 on a single return, but only for stock the individual bought directly from the corporation.\n\n**$0.** This treats all of the shares as worthless securities that produce only a capital loss. That is the general rule, but §1244 makes an exception for stock bought directly from a qualifying small business corporation. Nora's 1,000 original shares qualify, so their loss is ordinary.\n\n**$40,000.** This is the answer. Nora bought 1,000 shares directly from Cub for money, and Cub qualifies under §1244, having received no more than $1 million for its stock. The $40,000 loss on those shares is within the $50,000 limit for a single filer, so all of it is ordinary.\n\n**$43,000.** This adds the $3,000 of capital loss that Nora may deduct against ordinary income this year. That deduction comes from the capital loss on the other shares, and it stays a capital loss even though it reduces ordinary income. Only the §1244 loss is an ordinary loss.\n\n**$50,000.** This counts the 500 shares Nora bought from a founder as §1244 stock and caps the combined $65,000 loss at $50,000. Only the original owner gets §1244 treatment, so stock bought from another shareholder produces a capital loss.\n\n| Shares | Cost | Qualifies for §1244? | Character of loss |\n|---|---:|---|---|\n| 1,000 bought from Cub in 2023 | $40,000 | Yes | Ordinary |\n| 500 bought from a founder in 2024 | $25,000 | No | Long-term capital |\n\nThe $25,000 capital loss is treated as arising on December 31, 2026, under the worthless security rule. With no capital gains, Nora deducts $3,000 of it and carries $22,000 forward.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why is the loss on the founder's shares long-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01045.mcq-concept.v1",
+      "id": "MCQ-REG-01045.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests §1244, the exception for losses on small business stock. The idea is to encourage investment in new small businesses: if the business fails, the original investor can deduct the loss against ordinary income instead of being held to the $3,000 limit on capital losses.\n\nThe rule: an individual who bought stock directly from a small business corporation, for money or property, may treat a loss on selling the stock, or on its becoming worthless, as an ordinary loss of up to $50,000 a year, or $100,000 on a joint return. Any loss above that is a capital loss. The corporation must have received no more than $1 million for its stock and get most of its receipts from an active business. Only the original owner qualifies, so stock bought from another shareholder or on an exchange does not.\n\nNora bought 1,000 shares directly from Cub, so their $40,000 loss is ordinary, within her $50,000 limit. The 500 shares she bought from a founder do not qualify. Their $25,000 loss is a capital loss under the worthless security rule, treated as arising from a sale on December 31, 2026, and long-term. Her ordinary loss is $40,000; separately, she deducts $3,000 of the capital loss and carries $22,000 forward.\n\nSee [Worthless Securities and Section 1244 Stock](/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock).",
       "followups": [
@@ -24,10 +24,10 @@
         "Does the $1 million limit apply per shareholder?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01045.mcq-steps.v1",
+      "id": "MCQ-REG-01045.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Sort the shares by how Nora got them.** 1,000 shares bought directly from Cub for $40,000, and 500 shares bought from a founder for $25,000.\n2. **Apply §1244 to the original shares.** They were bought from a qualifying corporation for money, so the loss is ordinary up to $50,000 for a single filer. The $40,000 loss is under the limit, so all $40,000 is ordinary.\n3. **Treat the other shares as capital.** Shares bought from another shareholder get no §1244 treatment. Their $25,000 loss is a long-term capital loss, deemed to arise on December 31, 2026.\n4. **Keep the capital loss deduction separate.** Nora deducts $3,000 of the capital loss against ordinary income and carries $22,000 forward, but that $3,000 is not an ordinary loss.\n\nThe answer is $40,000. On the exam, ask two §1244 questions first: did the shareholder buy from the corporation, and what is the limit for the filing status?",
       "followups": [
@@ -36,12 +36,12 @@
         "Would a joint return change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-01045.mcq-explain-choices": 1,
-    "MCQ-REG-01045.mcq-concept": 1,
-    "MCQ-REG-01045.mcq-steps": 1
+    "MCQ-REG-01045.mcq-explain-choices": 2,
+    "MCQ-REG-01045.mcq-concept": 2,
+    "MCQ-REG-01045.mcq-steps": 2
   }
 }

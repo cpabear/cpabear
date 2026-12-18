@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00556",
-  "hash": "697b7a921c1a",
+  "hash": "8e87c1764a75",
   "answers": [
     {
-      "id": "MCQ-TCP-00556.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00556.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $90,000; $5,000. Dana owns 100% of Polar after the transfer, so §351 applies and she recognizes no loss. Her new shares take her $90,000 basis in the equipment. Because the equipment's $90,000 basis exceeds its $60,000 FMV, §362(e)(2) cuts Polar's basis by the $30,000 net built-in loss, to $60,000, so the sale for $55,000 produces a $5,000 loss.\n\n**$60,000; $5,000.** This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced. Dana's stock keeps the property's full $90,000 basis, so the built-in loss survives once, in her stock.\n\n**$60,000; $35,000.** This is the result of the §362(e)(2)(C) election, which reduces Dana's stock basis to FMV and leaves Polar the full $90,000 carryover basis, so Polar's loss would be $90,000 - $55,000 = $35,000. Dana and Polar did not make it.\n\n**$90,000; $5,000.** This is the answer. The $30,000 built-in loss is preserved in Dana's stock; Polar's loss is only the $5,000 decline after the contribution.\n\n**$90,000; $35,000.** This gives both Dana and Polar the $90,000 basis, so the same $30,000 loss could be deducted twice, once by Polar on the sale and again by Dana on her stock. Section 362(e)(2) prevents that.\n\nHad Dana sold the equipment to an unrelated buyer and contributed the cash, she could have deducted the $30,000 loss herself in 2026.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if the equipment were worth more than its basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00556.mcq-concept.v1",
+      "id": "MCQ-TCP-00556.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how §351 and §362(e)(2) treat a contribution of property worth less than its basis.\n\nIn plain English, contributing property to a controlled corporation is tax-free, so a built-in loss is not recognized. The basis rules would normally copy that loss into two places: the shareholder's new stock and the corporation's basis in the property. Section 362(e)(2) keeps the loss in only one place.\n\nThe rules:\n\n- A contribution is tax-free under §351 if the contributors have 80% control immediately afterward. Dana owns 100%, so she meets the test alone.\n- The shareholder's new stock takes her basis in the property.\n- If the property's total basis exceeds its total FMV, §362(e)(2) reduces the corporation's basis by the net built-in loss.\n- By an election under §362(e)(2)(C), the shareholder's stock basis is reduced to the property's FMV instead.\n\n| | No election (this question) | With the election |\n|---|---:|---:|\n| Dana's basis in 20 new shares | $90,000 | $60,000 |\n| Polar's basis in the equipment | 60,000 | 90,000 |\n| Polar's loss on the sale for $55,000 | 5,000 | 35,000 |\n\nWithout the election, the answer is $90,000; $5,000. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#contributing-property).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Dana later sells the 20 new shares for $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00556.mcq-steps.v1",
+      "id": "MCQ-TCP-00556.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Confirm §351.** Dana owns 100% after the transfer, so she has control and recognizes no loss.\n2. **Dana's stock basis.** Her new shares take the equipment's basis: $90,000.\n3. **Test for a net built-in loss.** Basis $90,000 - FMV $60,000 = $30,000.\n4. **Polar's basis.** No election, so §362(e)(2) reduces Polar's basis by $30,000: $90,000 - $30,000 = $60,000.\n5. **Polar's loss on the sale.** $60,000 - $55,000 = $5,000.\n6. **Answer in the order asked.** Dana's basis first, then Polar's loss: $90,000; $5,000.\n\nWhen a contribution of loss property mentions §362(e)(2)(C), check whether the election was made. Without it, the corporation's basis drops to FMV and the shareholder keeps full basis; with it, the reverse.",
       "followups": [
@@ -36,12 +36,12 @@
         "What basis does Polar depreciate if it keeps the equipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00556.mcq-explain-choices": 1,
-    "MCQ-TCP-00556.mcq-concept": 1,
-    "MCQ-TCP-00556.mcq-steps": 1
+    "MCQ-TCP-00556.mcq-explain-choices": 2,
+    "MCQ-TCP-00556.mcq-concept": 2,
+    "MCQ-TCP-00556.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00678",
-  "hash": "745554cde093",
+  "hash": "bed7262ae6ce",
   "answers": [
     {
-      "id": "MCQ-TCP-00678.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00678.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $22,000; $0. Avery held the machine exactly one year, which is not more than one year, so the machine is neither §1231 property nor a capital asset, and its whole gain is ordinary income.\n\n**$4,000; $0.** This measures the gain from the $50,000 cost: $54,000 - $50,000 = $4,000. Depreciation reduces basis, so the adjusted basis is $50,000 - $18,000 = $32,000, and the gain is $54,000 - $32,000 = $22,000.\n\n**$18,000; $0.** This recaptures the $18,000 of depreciation as ordinary income and then treats the other $4,000 as a short-term capital gain, which is why no §1231 gain shows. Depreciable business property is not a capital asset, so it cannot produce capital gain. Held one year or less, it is an ordinary asset, and all of its gain is ordinary.\n\n**$18,000; $4,000.** This is the split for a machine held more than one year: $18,000 of §1245 recapture and $4,000 of §1231 gain. The holding period starts the day after purchase, March 11, 2026, and includes the sale date, March 10, 2027. That is exactly one year, one day short of qualifying.\n\n**$22,000; $0.** This is the answer. The entire $22,000 gain is ordinary income, including the $4,000 above the machine's original cost.\n\nThe election out of bonus depreciation only explains why depreciation is $18,000 rather than the full cost; it does not change the holding period analysis.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does a gifted asset carry over the donor's holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00678.mcq-concept.v1",
+      "id": "MCQ-TCP-00678.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the holding period is counted and what happens to business property that misses the more-than-one-year line.\n\nIn plain English, both long-term capital gain and §1231 treatment require holding property **more than one year**, and \"exactly one year\" is not enough. Missing the line by a day changes more than the tax rate for business property, because depreciable property used in a business is not a capital asset at all. Without §1231, nothing is left to make any of its gain capital.\n\nThe rules:\n\n1. The holding period starts the day **after** the property is acquired and includes the day it is sold.\n2. Depreciable business property held more than one year is §1231 property: gain up to depreciation is §1245 recapture, and the rest is §1231 gain.\n3. Depreciable business property held one year or less is an ordinary asset: all gain is ordinary income.\n\n| Sale date | Holding period | Ordinary income | §1231 gain |\n|---|---|---:|---:|\n| March 10, 2027 | Exactly one year | $22,000 | $0 |\n| March 11, 2027 | More than one year | $18,000 | $4,000 |\n\nAvery's adjusted basis is $50,000 - $18,000 = $32,000, and her gain is $54,000 - $32,000 = $22,000. She sold on March 10, 2027, so all $22,000 is ordinary income and none is §1231 gain. See [Holding Period](/tcp/property-transactions/gains-and-losses-on-asset-disposition#holding-period).",
       "followups": [
@@ -24,10 +24,10 @@
         "How does a like-kind exchange affect the holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00678.mcq-steps.v1",
+      "id": "MCQ-TCP-00678.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the adjusted basis.** Cost $50,000 - depreciation $18,000 = $32,000.\n2. **Compute the gain.** Sale price $54,000 - adjusted basis $32,000 = $22,000.\n3. **Count the holding period.** It starts the day after purchase, March 11, 2026, and includes the sale date, March 10, 2027. That is exactly one year, not more than one year.\n4. **Classify the machine.** Depreciable property used in a business is not a capital asset. Held one year or less, it is not §1231 property either, so it is an ordinary asset.\n5. **Characterize the gain.** All $22,000 is ordinary income, including the $4,000 above original cost. Nothing is §1231 gain.\n6. **Answer in the order asked.** Ordinary income first, then §1231 gain: $22,000; $0.\n\nAnswer: $22,000; $0.\n\nWhen a question gives both dates, count the holding period before anything else. A sale on the anniversary of the purchase is short by one day.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does the holding period include the purchase date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00678.mcq-explain-choices": 1,
-    "MCQ-TCP-00678.mcq-concept": 1,
-    "MCQ-TCP-00678.mcq-steps": 1
+    "MCQ-TCP-00678.mcq-explain-choices": 2,
+    "MCQ-TCP-00678.mcq-concept": 2,
+    "MCQ-TCP-00678.mcq-steps": 2
   }
 }

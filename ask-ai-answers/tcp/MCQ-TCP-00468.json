@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00468",
-  "hash": "0485926a6208",
+  "hash": "17951992db81",
   "answers": [
     {
-      "id": "MCQ-TCP-00468.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00468.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"On dissolution, its remaining assets go to its members.\" The organizational test reads only the articles, and they must dedicate the organization's assets to exempt purposes if it dissolves.\n\n**On dissolution, its remaining assets go to its members.** This is the answer. A clause that hands the leftover assets to members lets private parties take what was built up with deductible gifts and tax-exempt income. The articles must instead send the assets to exempt purposes, for example to another §501(c)(3) organization or to a government for a public purpose. The clause fails the test however well Bruin actually operates.\n\n**Its purposes are limited to educational and charitable purposes.** This is exactly what the test requires. Both are purposes §501(c)(3) lists, so the clause helps Bruin pass.\n\n**It may invest surplus funds in marketable stocks and bonds.** Investing money until it is spent is incidental to the exempt purposes. It does not empower Bruin to carry on a nonexempt activity, so it is consistent with the test.\n\n**It may lobby for literacy laws as an insubstantial activity.** The test bars articles that empower the organization to engage in activities outside its exempt purposes other than insubstantially. A power to lobby only to an insubstantial extent stays within that allowance, matching the rule that a §501(c)(3) organization may lobby as long as lobbying is not a substantial part of its activities.",
       "followups": [
@@ -12,10 +12,10 @@
         "How much lobbying can a §501(c)(3) organization do?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00468.mcq-concept.v1",
+      "id": "MCQ-TCP-00468.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the organizational test, the first of the two tests an organization must pass to qualify under §501(c)(3). It is a paper test: it reads the governing documents (the articles of incorporation, trust instrument, or articles of association), not what the organization does. The operational test covers what it does.\n\nThe articles must do three things:\n\n1. **Limit the purposes** to exempt purposes.\n2. **Not empower** the organization to engage, other than insubstantially, in activities that do not further those purposes.\n3. **Dedicate the assets** to exempt purposes if the organization dissolves.\n\nThe third requirement keeps the benefits of the exemption with the public. What is left when the organization winds up must go to another §501(c)(3) organization or to a government for a public purpose, not back into private hands.\n\n| Bruin's provision | Effect on the test |\n|---|---|\n| Purposes limited to educational and charitable | Required; passes |\n| May invest surplus funds | Incidental to the exempt purposes; passes |\n| May lobby as an insubstantial activity | Within the insubstantial allowance; passes |\n| Assets go to members on dissolution | Fails the dedication requirement |\n\nSo the dissolution clause is the provision that fails. Because the test reads the documents, Bruin would fail even if it never dissolved and ran its programs perfectly. See [Organizational and Operational Tests](/tcp/entity-tax-compliance/tax-exempt-organizations#organizational-and-operational-tests).",
       "followups": [
@@ -24,12 +24,12 @@
         "What happens if Bruin's lobbying becomes substantial?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00468.mcq-explain-choices": 1,
-    "MCQ-TCP-00468.mcq-concept": 1,
+    "MCQ-TCP-00468.mcq-explain-choices": 2,
+    "MCQ-TCP-00468.mcq-concept": 2,
     "MCQ-TCP-00468.mcq-remember": 1
   }
 }

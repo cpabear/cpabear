@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01208",
-  "hash": "6409c312bf05",
+  "hash": "6571cc3e4a79",
   "answers": [
     {
-      "id": "MCQ-TCP-01208.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01208.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is that stock attributed to a partner from a partnership can be attributed again to the partner's spouse. Under §267(c), stock that reaches someone from an entity is treated as actually owned, while stock that reaches someone through the family or partner rule stops there.\n\n**Attributed from a partnership, then to the spouse.** This is the correct statement. Stock owned by a partnership is attributed to its partners in proportion to their interests. Because stock attributed from an entity is treated as actually owned, it can be attributed again, so the partner's spouse is treated as owning it under the family rule.\n\n**Attributed from a parent, then to the spouse.** This ignores the limit on double attribution. Stock attributed under the family rule cannot be attributed again under the family or partner rule, so a parent's shares reach the child and stop. The child's spouse is not treated as owning them, which is also why a brother-in-law's shares never reach you through your spouse.\n\n**A corporation's stock only to 50% shareholders.** This borrows a threshold from the §318 attribution rules used for stock redemptions. Section 267(c) has no minimum stake: a corporation's stock is attributed to every shareholder in proportion to the stock each owns, so a 40% shareholder is treated as owning 40% of the corporation's holdings.\n\n**A partner's stock to a partner who owns none.** The partner rule reaches only an individual who owns stock in the corporation, other than through family attribution. A partner with no stake of his own is not treated as owning his partners' shares.\n\n| Stock that reached the person | Can it be attributed again? |\n|---|---|\n| From an entity | Yes, it is treated as actually owned |\n| From a family member | No, not under the family or partner rule |\n| From a partner | No, not under the family or partner rule |",
       "followups": [
@@ -12,10 +12,10 @@
         "How does §318 differ from §267(c) for family members?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01208.mcq-concept.v1",
+      "id": "MCQ-TCP-01208.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the constructive ownership rules of §267(c), which decide whether a taxpayer owns more than 50% of a corporation. In plain English: you are treated as owning what your family and your entities own, but the rules stop the chain before it runs through the whole extended family.\n\nThe rules:\n\n- **Entity to owner.** Stock owned by a corporation, partnership, estate, or trust is treated as owned proportionately by its shareholders, partners, or beneficiaries, with no minimum stake.\n- **Family.** An individual is treated as owning stock owned by siblings, a spouse, ancestors, and lineal descendants.\n- **Partner.** An individual who owns stock in the corporation (other than through family attribution) is also treated as owning the stock owned by his or her partners.\n- **No double attribution.** Stock attributed under the family or partner rule cannot be attributed again under those rules. Stock attributed from an entity is treated as actually owned, so it can.\n\nApply the last rule to the statements. Stock a partner picks up from a partnership counts as the partner's own, so the family rule passes it to the partner's spouse. Stock an individual picks up from a parent came through the family rule, so it cannot pass on to the individual's spouse. A corporation's stock goes to every shareholder in proportion, not only to large owners, and the partner rule needs the individual to own some stock first.\n\nThe chapter's table is in [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
       "followups": [
@@ -24,11 +24,11 @@
         "Can stock owned by a trust be attributed to a beneficiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01208.mcq-explain-choices": 1,
-    "MCQ-TCP-01208.mcq-concept": 1
+    "MCQ-TCP-01208.mcq-explain-choices": 2,
+    "MCQ-TCP-01208.mcq-concept": 2
   }
 }

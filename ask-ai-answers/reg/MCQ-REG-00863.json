@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00863",
-  "hash": "9c2e95b911ea",
+  "hash": "d65f1a49b25a",
   "answers": [
     {
-      "id": "MCQ-REG-00863.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00863.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is a §527 political action committee. A political organization is exempt only on its exempt function income, such as contributions and dues, so its interest is taxed at the highest corporate rate.\n\n**A §501(c)(3) public charity.** A charity is taxed only on unrelated business taxable income, and interest on a bank account is investment income, not income from an unrelated trade or business. It owes nothing on the interest.\n\n**A §501(c)(4) social welfare organization.** Interest is not unrelated business income, and because the organization spends nothing on campaigns, §527(f) does not tax its investment income either. Had it spent money supporting or opposing a candidate, it would include the lesser of that spending or its net investment income.\n\n**A §501(c)(6) business league.** Like the charity, a business league is taxed only on unrelated business income, and interest on its bank account is not unrelated business income.\n\n**A §527 political action committee.** This is the answer. Its exemption covers only exempt function income: contributions, membership dues, and proceeds from political fundraising events. The $5,000 of interest is other income, so it is taxed at the highest corporate rate.\n\nThe stem rules out the two ways a §501(c) organization could owe tax on the interest: none carries on an unrelated business, and none but the PAC spends on campaigns.",
       "followups": [
@@ -12,10 +12,10 @@
         "What income of a §527 organization is exempt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00863.mcq-concept.v1",
+      "id": "MCQ-REG-00863.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the tax on investment income differs between a §527 political organization and §501(c) organizations.\n\nIn plain English, most §501(c) organizations are exempt on everything except income from an unrelated business. Bank interest is investment income, not business income, so they keep it untaxed. A §527 political organization works the other way around: it is exempt only on the money it raises for its political purpose, and everything else it earns is taxed.\n\n| Organization | What is taxed | $5,000 of bank interest taxed? |\n|---|---|---|\n| §501(c)(3) public charity | UBTI | No |\n| §501(c)(4) social welfare | UBTI, plus §527(f) income if it spends on campaigns | No, with no campaign spending |\n| §501(c)(6) business league | UBTI | No |\n| §527 political organization | Everything but exempt function income | Yes, at the highest corporate rate |\n\nApply it. None of the §501(c) organizations carries on an unrelated business, and the social welfare organization spends nothing on campaigns, so none of them owes tax on its interest. The political action committee's interest is not exempt function income, so it is the one that owes federal income tax on it. See [Section 527 Political Organizations](/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations).",
       "followups": [
@@ -24,12 +24,12 @@
         "Are gifts to the PAC deductible by donors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00863.mcq-explain-choices": 1,
-    "MCQ-REG-00863.mcq-concept": 1,
+    "MCQ-REG-00863.mcq-explain-choices": 2,
+    "MCQ-REG-00863.mcq-concept": 2,
     "MCQ-REG-00863.mcq-remember": 1
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01061",
-  "hash": "e33f50ba6347",
+  "hash": "20d687b6b843",
   "answers": [
     {
-      "id": "MCQ-TCP-01061.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01061.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $150,000. Only the travel agency produces unrelated business income; the other three items fall under exclusions that apply even when the activity is a business.\n\n**$150,000.** This is the answer. Booking vacations for the general public is a trade or business, it is run year-round, and it does nothing to further education, so all three elements of the unrelated business income test are met and no exclusion applies.\n\n**$240,000.** This adds the $90,000 gain on the stock. Gains from selling property are excluded, other than gains on inventory or property held for sale to customers. Stock held as an investment is neither, and Polar has no debt that would make it debt-financed.\n\n**$270,000.** This adds the $120,000 of research fees, as if only research for the government were excluded. The exclusion is broader for schools and hospitals: research performed by a college, university, or hospital is excluded whoever it is performed for, including a private drug company.\n\n**$450,000.** This adds the $300,000 of cafeteria sales. A business run primarily for the convenience of members, students, patients, or employees is excluded, and a university cafeteria is the chapter's own example.\n\n| Item | Amount | Excluded because |\n|---|---:|---|\n| Travel agency | $150,000 | Not excluded |\n| Cafeteria | 300,000 | Convenience of students and employees |\n| Research fees | 120,000 | Research by a university |\n| Gain on investment stock | 90,000 | Gain on property that is not inventory |",
       "followups": [
@@ -12,10 +12,10 @@
         "When is research income excluded for other organizations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01061.mcq-concept.v1",
+      "id": "MCQ-TCP-01061.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the exclusions from unrelated business taxable income.\n\nThe idea: the tax on unrelated business income targets activities that compete with taxable businesses. Passive investment income does not compete, and Congress also chose to exclude certain activities that do look like businesses because they serve the organization's own community or its research mission.\n\nThe rules from the chapter:\n\n- **Passive income excluded:** dividends, interest, and annuities, royalties, rents from real property, and gains from selling property other than inventory or property held for sale to customers, unless debt-financed or, for some items, paid by a controlled entity.\n- **Research income excluded:** research for the government, and research by a college, university, or hospital.\n- **Activities excluded:** a business in which substantially all the work is done by volunteers, a business run primarily for the convenience of members, students, patients, or employees, the sale of donated merchandise, qualified sponsorship payments, and legal bingo.\n\nApplied to Polar University: the cafeteria serves its students and employees, so it falls under the convenience exclusion. The research for the drug company is research by a university, excluded whoever pays for it. The gain on investment stock is a gain on property that is not inventory, and Polar has no debt. The travel agency fits no exclusion, so its $150,000 is gross unrelated business income.\n\nThe list is in [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
       "followups": [
@@ -24,10 +24,10 @@
         "Are royalties from a controlled subsidiary excluded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01061.mcq-steps.v1",
+      "id": "MCQ-TCP-01061.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Set up the test.** For each item, ask whether it comes from a regularly carried on, unrelated business, then whether an exclusion applies.\n2. **Travel agency.** A year-round business serving the public, unrelated to education, with no exclusion: $150,000.\n3. **Cafeteria.** Run for the convenience of students and employees, so excluded: $0.\n4. **Research fees.** Research performed by a university is excluded, whoever it is for: $0.\n5. **Gain on stock.** A gain on investment property, not inventory, with no debt: $0.\n6. **Add.** $150,000 + $0 + $0 + $0 = $150,000.\n\nGross unrelated business income is $150,000. On the exam, run every item past the exclusion list before adding it in; large amounts are often excluded.",
       "followups": [
@@ -36,12 +36,12 @@
         "What tax rate applies to Polar's UBTI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01061.mcq-explain-choices": 1,
-    "MCQ-TCP-01061.mcq-concept": 1,
-    "MCQ-TCP-01061.mcq-steps": 1
+    "MCQ-TCP-01061.mcq-explain-choices": 2,
+    "MCQ-TCP-01061.mcq-concept": 2,
+    "MCQ-TCP-01061.mcq-steps": 2
   }
 }

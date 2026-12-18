@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01099",
-  "hash": "82dc7ec51925",
+  "hash": "4476647c1407",
   "answers": [
     {
-      "id": "MCQ-TCP-01099.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01099.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $100,000. Section 1244 lets an individual deduct a loss on qualifying small business stock as an ordinary loss, up to $50,000 a year, or $100,000 on a joint return, and stock newly issued for money while the corporation is under the $1,000,000 limit qualifies on its own.\n\n**$50,000.** This uses the limit for a single taxpayer. Alex files jointly with his spouse, so the limit is $100,000.\n\n**$80,000.** This treats only the formation shares as §1244 stock. The 2024 shares were issued directly to Alex for money while Panda had received far less than $1,000,000 for stock and contributions, so they qualify too. A contribution to capital without new shares would not have.\n\n**$100,000.** This is the answer. Both blocks qualify, so the whole $140,000 loss is eligible, and the joint return limit caps the ordinary part at $100,000.\n\n**$140,000.** This deducts the whole loss as ordinary. The annual limit applies to the total §1244 loss, so the other $40,000 is a capital loss.\n\nA closing note: the $40,000 capital loss can offset capital gains and up to $3,000 a year of other income, with the rest carried forward. The couple's $250,000 of wages does not affect the §1244 limit.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why is a loan to Panda worse than buying new shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01099.mcq-concept.v1",
+      "id": "MCQ-TCP-01099.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how adding capital later affects §1244 treatment. The idea: a loss on small business stock is normally a capital loss, but §1244 turns it into an ordinary loss, which is far more useful to an individual. How the shareholder puts in more money decides whether that later money gets the same treatment.\n\nThe rule: an individual who acquired stock directly from a small business corporation can deduct a loss on it as an ordinary loss up to $50,000 a year ($100,000 on a joint return). The corporation qualifies only if the money and property it has received for stock and as contributions to capital total no more than $1,000,000 when the stock is issued. A later contribution without new shares raises basis but is treated as stock that is not §1244 stock, while newly issued shares can qualify on their own.\n\nApplied to Alex: his 2024 money bought newly issued shares while Panda was well under the $1,000,000 limit, so both blocks are §1244 stock and the whole $140,000 loss is eligible. The joint return limit caps the ordinary loss at $100,000, and $40,000 is a capital loss.\n\nSee [Adding Capital Later](/tcp/entity-tax-planning/tax-planning-for-c-corporations#adding-capital-later).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Panda had already received $1,200,000 by 2024?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01099.mcq-steps.v1",
+      "id": "MCQ-TCP-01099.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Total loss.** Basis $80,000 + $60,000 = $140,000. The stock is worthless, so the loss is $140,000.\n2. **Check each block.** The 2022 shares were issued to Alex at formation; the 2024 shares were newly issued for money while Panda was under the $1,000,000 limit. Both are §1244 stock.\n3. **Apply the annual limit.** On a joint return the ordinary loss limit is $100,000.\n4. **Split the loss.** Ordinary: $100,000. Capital: $140,000 - $100,000 = $40,000.\n\nThe answer is $100,000. On the exam, ask how each dollar of basis went in: newly issued stock, a contribution to capital, or a loan.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the stock were sold for $20,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01099.mcq-explain-choices": 1,
-    "MCQ-TCP-01099.mcq-concept": 1,
-    "MCQ-TCP-01099.mcq-steps": 1
+    "MCQ-TCP-01099.mcq-explain-choices": 2,
+    "MCQ-TCP-01099.mcq-concept": 2,
+    "MCQ-TCP-01099.mcq-steps": 2
   }
 }

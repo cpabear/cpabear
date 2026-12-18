@@ -515,7 +515,7 @@ For paying for college, a 529 plan is usually the better tool, because qualified
 
 <MultipleChoice id="MCQ-TCP-00193">
 
-Robin's daughter, a U.S. citizen born in 2025, has a Trump account. In 2027, the account receives the \$1,000 pilot contribution from the Treasury, a \$2,500 contribution from Robin's employer, Bear Co., under its §128 program, and a \$1,000 contribution from Robin. What is the most that Robin's parents can still contribute to the account for 2027?
+Robin's daughter, a U.S. citizen born in 2025, has a Trump account. In 2027, the account receives the \$1,000 pilot contribution from the Treasury, a \$2,500 contribution from Robin's employer, Bear Co., under its Trump account contribution program, and a \$1,000 contribution from Robin. What is the most that Robin's parents can still contribute to the account for 2027?
 
 - [o] \$1,500
   > The \$5,000 limit covers the employer's \$2,500 and Robin's \$1,000 but not the Treasury's pilot contribution, leaving \$1,500.
@@ -1052,7 +1052,7 @@ The 5-year election lets a donor treat a 529 contribution as made ratably over 5
 
 <MultipleChoice id="MCQ-TCP-00213">
 
-Kai's daughter, a U.S. citizen born in 2025, has a Trump account. By the end of 2043, the account has received the \$1,000 pilot contribution from the Treasury, \$7,500 of contributions from her parents' employers under §128 programs, and \$6,000 of contributions from her parents. In 2044, the year after she turns 18, she withdraws the entire \$40,000 balance. She has no other IRA. What amount of the withdrawal is included in her gross income?
+Kai's daughter, a U.S. citizen born in 2025, has a Trump account. By the end of 2043, the account has received the \$1,000 pilot contribution from the Treasury, \$7,500 of contributions from her parents' employers under their Trump account contribution programs, and \$6,000 of contributions from her parents. In 2044, the year after she turns 18, she withdraws the entire \$40,000 balance. She has no other IRA. What amount of the withdrawal is included in her gross income?
 
 - \$0
   > This treats the account like a Roth IRA. A Trump account is a traditional IRA, so withdrawals are taxable except for basis.

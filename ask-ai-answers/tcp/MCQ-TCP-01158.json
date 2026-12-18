@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01158",
-  "hash": "0eec7f47dfe9",
+  "hash": "0b482ef11965",
   "answers": [
     {
-      "id": "MCQ-TCP-01158.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01158.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $9,000. Casualty and theft gains and losses on business property held more than one year are netted first; when the gains exceed the losses, the net gain joins the main §1231 netting with everything else.\n\n**$9,000.** This is the answer. The casualty gain and theft loss net to $40,000 - $15,000 = $25,000, a net gain, so it joins the main netting: $25,000 - $10,000 - $6,000 = $9,000.\n\n**$15,000.** This leaves out the van's $6,000 loss, treating it as ordinary because the van is depreciable: $25,000 - $10,000 = $15,000. Recapture applies only to gains. A loss on business equipment held more than one year is a §1231 loss and belongs in the netting.\n\n**$19,000.** This leaves out the land's $10,000 loss, treating the land as a capital asset: $25,000 - $6,000 = $19,000. Land used in a business and held more than one year is §1231 property, even though it is not depreciable.\n\n**$24,000.** This keeps the theft loss out of §1231 as an ordinary loss but puts the casualty gain in: $40,000 - $10,000 - $6,000 = $24,000. Casualty and theft items are netted with each other first, and their net result decides where both go. Here the net is a gain, so both join the main netting.\n\n| Step | Amount |\n|---|---:|\n| Casualty gain | $40,000 |\n| Theft loss | (15,000) |\n| Net casualty gain, joins §1231 | 25,000 |\n| Land loss | (10,000) |\n| Van loss | (6,000) |\n| Net §1231 gain | $9,000 |\n\nWith no §1231 losses in the prior five years, the whole $9,000 is long-term capital gain.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why are casualty items netted separately first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01158.mcq-concept.v1",
+      "id": "MCQ-TCP-01158.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the §1231 netting process, including the separate first step for casualties and thefts.\n\nThe idea: at year end, all §1231 gains and losses (after recapture) are combined into one net number. A net gain is treated as long-term capital gain; a net loss is ordinary and fully deductible. Casualty and theft items on business property held more than one year get a preliminary round of their own.\n\nThe rules:\n\n1. Net the casualty and theft gains and losses on business property held more than one year.\n2. If the losses exceed the gains, both are ordinary and stay out of §1231.\n3. Otherwise, the net casualty gain joins the main §1231 netting.\n4. Net all §1231 items: a net gain is long-term capital gain, subject to the lookback rule, and a net loss is ordinary.\n\nApplied to Riley: the $40,000 casualty gain and the $15,000 theft loss net to a $25,000 gain, so it joins the main netting. The land and the van are §1231 property too, because each was used in the business and held more than one year, and losses carry no recapture. The net is $25,000 - $10,000 - $6,000 = $9,000, a net §1231 gain, all long-term capital gain because Riley has no §1231 losses in the lookback period.\n\nSee [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process) for a worked example of the main netting.",
       "followups": [
@@ -24,10 +24,10 @@
         "What if the casualty loss exceeded the casualty gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01158.mcq-steps.v1",
+      "id": "MCQ-TCP-01158.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Separate the casualty and theft items.** Casualty gain $40,000; theft loss ($15,000).\n2. **Net them.** $40,000 - $15,000 = $25,000, a net gain.\n3. **Decide where the net goes.** A net casualty gain joins the main §1231 netting; a net casualty loss would be ordinary.\n4. **Classify the other items.** The land and the van were used in the business and held more than one year, so both losses are §1231 losses.\n5. **Net everything.** $25,000 - $10,000 - $6,000 = $9,000.\n6. **Apply the lookback.** No §1231 losses in the prior five years, so all $9,000 is long-term capital gain.\n\nThe answer is $9,000. On the exam, always net casualties first, then check the sign before deciding where they go.",
       "followups": [
@@ -36,12 +36,12 @@
         "Is a loss on business land ever a capital loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01158.mcq-explain-choices": 1,
-    "MCQ-TCP-01158.mcq-concept": 1,
-    "MCQ-TCP-01158.mcq-steps": 1
+    "MCQ-TCP-01158.mcq-explain-choices": 2,
+    "MCQ-TCP-01158.mcq-concept": 2,
+    "MCQ-TCP-01158.mcq-steps": 2
   }
 }

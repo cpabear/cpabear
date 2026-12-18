@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00708",
-  "hash": "28a30563e4bc",
+  "hash": "4085372df119",
   "answers": [
     {
-      "id": "MCQ-REG-00708.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00708.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $95,000: Sarah's $48,000 share of ordinary business income less the $3,000 of §1245 recapture, plus her $50,000 guaranteed payment.\n\n**$45,000.** This removes the recapture correctly, $48,000 - $3,000, but leaves out the $50,000 guaranteed payment. A guaranteed payment for services is self-employment income to the partner who receives it.\n\n**$95,000.** This is the answer. $48,000 - $3,000 + $50,000 = $95,000. Self-employment income comes from the partnership's trade or business, and §1402(a) leaves out three kinds of income even for a general partner who works full time: rents from real estate (Polar is not a dealer), interest and dividends, and gains on property other than inventory. That removes the $6,000 of rent, the $1,200 of interest, the $4,000 of §1231 gain, and the $3,000 of recapture tucked inside ordinary business income.\n\n**$98,000.** This leaves the $3,000 of recapture in: $48,000 + $50,000. Recapture is ordinary income and sits in ordinary business income, but it is still gain on the sale of equipment, which is not inventory, so it is excluded from self-employment income.\n\n**$101,000.** This counts the $6,000 of net rental real estate income: $95,000 + $6,000. Rents from real estate are excluded unless the partnership is a real estate dealer or provides hotel-type services.\n\nSchedule SE then multiplies the $95,000 by 92.35%.",
       "followups": [
@@ -12,10 +12,10 @@
         "Do dividends on Polar's investments count either?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00708.mcq-concept.v1",
+      "id": "MCQ-REG-00708.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the §1402(a) exclusions: items on a general partner's K-1 that are not self-employment income.\n\nThe idea: self-employment tax applies to earnings from carrying on a trade or business, not to investment returns or gains on selling business assets. So even a general partner who works full time pays it only on her share of the partnership's operating income and on guaranteed payments for services. Three kinds of income are left out:\n\n| Excluded item | On Sarah's K-1 |\n|---|---|\n| Rents from real estate, unless the partnership is a dealer or provides hotel-type services | $6,000 of net rental income |\n| Interest and dividends on the partnership's investments | $1,200 of interest |\n| Gains on property other than inventory: capital gains, §1231 gains, and §1245 recapture | $4,000 of §1231 gain and $3,000 of recapture |\n\nThe recapture is the item that hides. It is ordinary income, so the partnership includes it in ordinary business income, but it is still gain on the sale of equipment, so it has to come back out of the ordinary business income share.\n\nSarah's self-employment income is $48,000 - $3,000 + $50,000 = $95,000, and Schedule SE then multiplies it by 92.35%. That is why the answer is $95,000. See [Items that are not self-employment income](/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income).",
       "followups": [
@@ -24,10 +24,10 @@
         "Would a limited partner's share be treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00708.mcq-steps.v1",
+      "id": "MCQ-REG-00708.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with the share of ordinary business income.** $48,000.\n2. **Remove the recapture inside it.** The $3,000 of §1245 recapture is gain on equipment, not inventory: $48,000 - $3,000 = $45,000.\n3. **Add the guaranteed payment for services.** $45,000 + $50,000 = $95,000.\n4. **Exclude the separately stated items.** The $6,000 of rental real estate income (Polar is not a dealer), the $1,200 of interest, and the $4,000 of §1231 gain are all excluded.\n5. **Stop before the 92.35% adjustment.** The question asks for self-employment income, so the answer is $95,000.\n\nOn the exam, read the line under a K-1 table. A note that ordinary business income \"includes\" recapture is there to be subtracted.",
       "followups": [
@@ -36,12 +36,12 @@
         "Does working full time change these exclusions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00708.mcq-explain-choices": 1,
-    "MCQ-REG-00708.mcq-concept": 1,
-    "MCQ-REG-00708.mcq-steps": 1
+    "MCQ-REG-00708.mcq-explain-choices": 2,
+    "MCQ-REG-00708.mcq-concept": 2,
+    "MCQ-REG-00708.mcq-steps": 2
   }
 }

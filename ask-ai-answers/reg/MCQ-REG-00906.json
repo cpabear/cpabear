@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00906",
-  "hash": "46259f5f3c07",
+  "hash": "8fd94e84c4cf",
   "answers": [
     {
-      "id": "MCQ-REG-00906.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00906.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $34,995. The failures to furnish a copy of the return are penalized per failure with an annual cap, and the endorsed refund checks are penalized per check with no cap, so the two are figured separately and added.\n\n**$33,000.** This applies the $33,000 annual cap to the whole total, checks included. The cap applies to the per-failure penalties of subsections (a) through (e), such as failing to furnish copies. The penalty for endorsing a refund check has no annual cap.\n\n**$33,195.** This caps the copy failures correctly but charges the checks at $65 each: 3 × $65 = $195. Endorsing or negotiating a client's refund check carries the higher penalty, $665 per check for returns filed in 2027.\n\n**$34,995.** This is the answer. The copy failures come to 620 × $65 = $40,300, which the cap reduces to $33,000. The checks add 3 × $665 = $1,995. Total: $33,000 + $1,995 = $34,995.\n\n**$42,295.** This skips the annual cap: $40,300 + $1,995 = $42,295. The penalty for failing to furnish copies is limited to $33,000 a year for returns filed in 2027.\n\n| Failure | Computation | Penalty |\n|---|---|---|\n| No copy to 620 clients | 620 × $65 = $40,300, capped | $33,000 |\n| 3 refund checks endorsed | 3 × $665 | $1,995 |\n| Total | | $34,995 |\n\nA preparer must never endorse or cash a client's refund check, even to deposit it in a client trust account. The refund should go straight to the client.",
       "followups": [
@@ -12,10 +12,10 @@
         "How long must a preparer keep copies of returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00906.mcq-concept.v1",
+      "id": "MCQ-REG-00906.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the §6695 penalties for a preparer's compliance failures.\n\nThe idea: some preparer duties are routine paperwork that protects clients and the IRS: giving the client a copy, signing, including a PTIN, keeping records, and never handling the client's refund. Section 6695 penalizes failures whether or not any tax is understated.\n\nThe rule has two kinds of penalties:\n\n- **Subsections (a) through (e):** failing to give the taxpayer a copy, failing to sign, leaving off the PTIN, failing to keep a copy or list of returns for 3 years, and failing to file information about the preparers a firm employs. For returns filed in 2027, each failure costs $65, capped at $33,000 a year.\n- **Subsections (f) and (g):** endorsing or negotiating a client's refund check, and failing due diligence for certain credits and head of household status. For returns filed in 2027, each costs $665, per check or per failure, with no annual cap.\n\nApplied here, Jamie gave no copies to 620 clients: 620 × $65 = $40,300, capped at $33,000. She endorsed 3 refund checks: 3 × $665 = $1,995 more. The total is $34,995.\n\nSee [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
       "followups": [
@@ -24,10 +24,10 @@
         "What are the amounts for returns filed in 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00906.mcq-steps.v1",
+      "id": "MCQ-REG-00906.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Sort the failures.** Failing to furnish copies falls under §6695(a), with a per-failure amount and an annual cap. Endorsing refund checks falls under §6695(f), per check, with no cap.\n2. **Compute the copy failures.** 620 × $65 = $40,300.\n3. **Apply the cap.** $40,300 is more than $33,000, so this penalty is $33,000.\n4. **Compute the checks.** 3 × $665 = $1,995.\n5. **Add.** $33,000 + $1,995 = $34,995.\n\nThe total is $34,995. On the exam, apply each cap to its own category before adding, never to the grand total.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if she also left off her PTIN on 10 returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00906.mcq-explain-choices": 1,
-    "MCQ-REG-00906.mcq-concept": 1,
-    "MCQ-REG-00906.mcq-steps": 1
+    "MCQ-REG-00906.mcq-explain-choices": 2,
+    "MCQ-REG-00906.mcq-concept": 2,
+    "MCQ-REG-00906.mcq-steps": 2
   }
 }

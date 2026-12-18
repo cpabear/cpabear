@@ -166,7 +166,7 @@ The election is made on Form 8855 by the due date, including extensions, of the 
 
 <MultipleChoice id="MCQ-TCP-00446">
 
-Sam died on March 1, 2026, and the revocable trust he had created and funded became irrevocable. His estate needs no estate tax return. Sam's executor and the trustee make a timely §645 election. Which of the following is a result of the election?
+Sam died on March 1, 2026, and the revocable trust he had created and funded became irrevocable. His estate needs no estate tax return. Sam's executor and the trustee make a timely election to treat the trust as part of Sam's estate. Which of the following is a result of the election?
 
 - The trust's assets take a basis equal to their value at Sam's death
   > This happens with or without the election. The trust's assets are included in Sam's gross estate, so their basis steps up under §1014 either way.
@@ -415,7 +415,7 @@ The trustee can instead elect under §643(e)(3) to treat the property as sold to
 
 <MultipleChoice id="MCQ-TCP-00453">
 
-The Cub Family Trust, a complex trust, has DNI of \$60,000 for 2026, all of it taxable interest. Its only distribution for the year is stock it gives Pat, with an adjusted basis to the trust of \$18,000 and a fair market value of \$30,000. The trustee does not make the §643(e)(3) election. What amount of interest does Pat report from the distribution, and what is her basis in the stock, respectively?
+The Cub Family Trust, a complex trust, has DNI of \$60,000 for 2026, all of it taxable interest. Its only distribution for the year is stock it gives Pat, with an adjusted basis to the trust of \$18,000 and a fair market value of \$30,000. The trustee does not make the election available for property distributed in kind. What amount of interest does Pat report from the distribution, and what is her basis in the stock, respectively?
 
 - [o] \$18,000; \$18,000
   > Without the election, the distribution counts at the lesser of the stock's basis or its value, \$18,000, and Pat takes the trust's \$18,000 basis.
@@ -432,7 +432,7 @@ Under §643(e), a distribution in kind counts at the lesser of the property's ba
 
 <MultipleChoice id="MCQ-TCP-00454">
 
-The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of it taxable interest, not counting any gain on the land described below. The trustee distributes \$10,000 of cash to Dana and, to Sam, land with an adjusted basis of \$12,000 and a fair market value of \$30,000, and makes the §643(e)(3) election. What gain does the trust recognize on the land, and what is its distribution deduction, respectively?
+The Kodiak Family Trust, a complex trust, has DNI of \$80,000 for 2026, all of it taxable interest, not counting any gain on the land described below. The trustee distributes \$10,000 of cash to Dana and, to Sam, land with an adjusted basis of \$12,000 and a fair market value of \$30,000, and makes the election available for property distributed in kind. What gain does the trust recognize on the land, and what is its distribution deduction, respectively?
 
 - \$0; \$22,000
   > This is the result without the election: no gain, and the land counts at its \$12,000 basis, so the deduction is \$10,000 + \$12,000 = \$22,000.
@@ -643,7 +643,7 @@ A trust is a grantor trust when the grantor keeps one of the powers or interests
 
 <MultipleChoice id="MCQ-TCP-00462">
 
-Sam created a revocable trust that held bonds. He died on March 1, 2026, and the trust became irrevocable; its terms let the trustee accumulate income for Sam's grandchildren. Before his death, the bonds paid \$6,000 of taxable interest. From his death through December 31, 2026, they paid \$30,000, none of which the trustee distributed. Sam's executor and the trustee do not make a §645 election. What is the trust's taxable income for 2026?
+Sam created a revocable trust that held bonds. He died on March 1, 2026, and the trust became irrevocable; its terms let the trustee accumulate income for Sam's grandchildren. Before his death, the bonds paid \$6,000 of taxable interest. From his death through December 31, 2026, they paid \$30,000, none of which the trustee distributed. Sam's executor and the trustee do not elect to treat the trust as part of Sam's estate. What is the trust's taxable income for 2026?
 
 - \$29,400
   > This uses the \$600 exemption of an estate. Without a §645 election, the trust is taxed as a trust, and its exemption is \$300 or \$100.
@@ -750,7 +750,7 @@ When distributions exceed DNI, DNI goes first to income required to be distribut
 
 <MultipleChoice id="MCQ-TCP-00467">
 
-The Cub Charitable Trust, a complex trust, has \$60,000 of taxable interest, \$20,000 of qualified dividends, a \$15,000 long-term capital gain allocated to corpus, and \$5,000 of deductible trustee fees for 2026, and no tax-exempt income. As its instrument permits, the trustee pays \$10,000 of the year's income to Polar University, a §501(c)(3) organization. What is the trust's distributable net income for 2026?
+The Cub Charitable Trust, a complex trust, has \$60,000 of taxable interest, \$20,000 of qualified dividends, a \$15,000 long-term capital gain allocated to corpus, and \$5,000 of deductible trustee fees for 2026, and no tax-exempt income. As its instrument permits, the trustee pays \$10,000 of the year's income to Polar University, a Section 501(c)(3) organization. What is the trust's distributable net income for 2026?
 
 - \$64,900
   > This removes the capital gain from taxable income before the distribution deduction but does not add back the \$100 exemption.

@@ -442,7 +442,7 @@ When an S corporation with AE&P has passive investment income near or above 25% 
 
 <MultipleChoice id="MCQ-TCP-00587">
 
-Polar Inc., an S corporation that was a C corporation until 2019, has one shareholder, Jordan, whose stock basis is \$400,000. At the end of 2027, before distributions, Polar's accumulated adjustments account (AAA) is \$150,000 and its accumulated earnings and profits (AE&P) are \$60,000. Polar distributes \$180,000 of cash to Jordan in 2027 and, with Jordan's consent, makes the §1368(e)(3) election to distribute AE&P first. What amount of dividend income does Jordan report for 2027?
+Polar Inc., an S corporation that was a C corporation until 2019, has one shareholder, Jordan, whose stock basis is \$400,000. At the end of 2027, before distributions, Polar's accumulated adjustments account (AAA) is \$150,000 and its accumulated earnings and profits (AE&P) are \$60,000. Polar distributes \$180,000 of cash to Jordan in 2027 and, with Jordan's consent, elects to treat its distributions as coming from AE&P first. What amount of dividend income does Jordan report for 2027?
 
 - \$0
   > This treats the whole distribution as a tax-free return of stock basis, the rule for an S corporation with no AE&P. Polar has AE&P from its C corporation years, and the election sends the distribution through it first.
@@ -781,7 +781,7 @@ Bear is treated as selling the land for its \$200,000 FMV, a \$150,000 gain. Wit
 
 <MultipleChoice id="MCQ-TCP-00601">
 
-Grizzly Inc., an S corporation, has \$30,000 of accumulated E&P from its C corporation years. At the end of 2026, before distributions, its AAA is \$80,000, and its sole shareholder, Sam, has a stock basis of \$100,000. Grizzly distributes \$60,000 of cash to Sam in 2026 and, with his consent, makes the §1368(e)(3) election to distribute AE&P first. What are Sam's stock basis and Grizzly's AAA after the distribution, respectively?
+Grizzly Inc., an S corporation, has \$30,000 of accumulated E&P from its C corporation years. At the end of 2026, before distributions, its AAA is \$80,000, and its sole shareholder, Sam, has a stock basis of \$100,000. Grizzly distributes \$60,000 of cash to Sam in 2026 and, with his consent, elects to treat its distributions as coming from AE&P first. What are Sam's stock basis and Grizzly's AAA after the distribution, respectively?
 
 - \$40,000; \$20,000
   > This reduces both stock basis and AAA by the whole distribution. The \$30,000 that comes from AE&P is a taxable dividend, which reduces neither.

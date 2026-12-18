@@ -545,9 +545,9 @@ Sarah is a general partner in Polar Partners and works full time in its business
 | Guaranteed payment for services | 50,000 |
 | Share of net rental real estate income | 6,000 |
 | Share of interest income | 1,200 |
-| Share of net §1231 gain | 4,000 |
+| Share of net Section 1231 gain | 4,000 |
 
-Her share of ordinary business income includes \$3,000 of §1245 recapture from Polar's sale of equipment. What is Sarah's 2026 self-employment income from Polar Partners, before the 92.35% adjustment?
+Her share of ordinary business income includes \$3,000 of Section 1245 recapture from Polar's sale of equipment. What is Sarah's 2026 self-employment income from Polar Partners, before the 92.35% adjustment?
 
 - \$45,000
   > This leaves out the guaranteed payment. A guaranteed payment for services is self-employment income to the partner who receives it.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00453",
-  "hash": "73183a7950a6",
+  "hash": "57cea502e039",
   "answers": [
     {
-      "id": "MCQ-TCP-00453.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00453.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $18,000; $18,000. Without the §643(e)(3) election, an in-kind distribution counts at the lesser of the property's basis or its fair market value, the trust recognizes no gain, and the beneficiary takes the trust's basis.\n\n**$18,000; $18,000.** This is the answer. The stock counts as an $18,000 distribution, the lesser of its $18,000 basis and its $30,000 value. That is below the $60,000 of DNI, so it carries out $18,000 of DNI, all taxable interest, and Pat's basis is the trust's $18,000.\n\n**$18,000; $30,000.** This gets the income right but gives Pat a fair market value basis. That basis comes only with the election, when the trust recognizes the gain. Without it, the trust recognizes nothing, so Pat takes the trust's basis.\n\n**$30,000; $18,000.** This counts the distribution at the stock's value. Without the election, it counts at the lesser of basis or value, here the $18,000 basis.\n\n**$30,000; $30,000.** This is the result with the §643(e)(3) election: the trust recognizes $12,000 of gain, the distribution counts at $30,000, and Pat's basis is $30,000. The trustee did not make the election.\n\nThe $12,000 of appreciation is not taxed to the trust. Pat inherits it in her $18,000 basis and will be taxed on it when she sells the stock.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can the trustee elect for only some distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00453.mcq-concept.v1",
+      "id": "MCQ-TCP-00453.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests distributions of property in kind under §643(e). A trustee can distribute stock instead of cash, and the rules decide three things: whether the trust recognizes gain, how much the distribution counts for, and the beneficiary's basis.\n\n| Item | Default rule | §643(e)(3) election |\n|---|---|---|\n| Trust's gain or loss | None | Recognized, as if sold at fair market value |\n| Amount distributed | Lesser of basis or fair market value | Fair market value |\n| Beneficiary's basis | Trust's basis | Fair market value |\n\nThe default rule keeps the pieces consistent. Because the trust recognizes no gain, the distribution counts only at basis, and the beneficiary carries over the basis along with the built-in gain. The election moves the gain to the trust now, in exchange for a larger distribution and a fair market value basis for the beneficiary. It is made on the trust's return and covers every in-kind distribution that year.\n\nFor the Cub Family Trust, the stock's basis is $18,000 and its value $30,000. Without the election, the distribution counts at $18,000, which carries out $18,000 of DNI, all taxable interest, and Pat takes an $18,000 basis. The $12,000 of appreciation waits until she sells.\n\nPat reports $18,000 of interest, and her basis is $18,000. See [Distributions of Property in Kind](/tcp/entity-tax-compliance/trusts#distributions-of-property-in-kind).",
       "followups": [
@@ -24,10 +24,10 @@
         "How much does the trust deduct for the stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00453.mcq-steps.v1",
+      "id": "MCQ-TCP-00453.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Check for the election.** The trustee did not make the §643(e)(3) election, so the default rule applies: the trust recognizes no gain.\n2. **Find the amount distributed.** The lesser of basis or fair market value: $18,000 against $30,000, so $18,000.\n3. **Compare with DNI.** $18,000 is less than the $60,000 of DNI, so the whole amount carries out DNI.\n4. **Determine the character.** DNI is all taxable interest, so Pat reports $18,000 of interest. The trust deducts $18,000.\n5. **Find Pat's basis.** Without the election she takes the trust's basis: $18,000.\n6. **Answer in the order asked.** Interest, then basis: $18,000; $18,000.\n\nFor appreciated property, the amount distributed and the beneficiary's basis are the same number under either rule: basis without the election, fair market value with it. A choice that splits them mixes the two rules.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if the stock were worth $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00453.mcq-explain-choices": 1,
-    "MCQ-TCP-00453.mcq-concept": 1,
-    "MCQ-TCP-00453.mcq-steps": 1
+    "MCQ-TCP-00453.mcq-explain-choices": 2,
+    "MCQ-TCP-00453.mcq-concept": 2,
+    "MCQ-TCP-00453.mcq-steps": 2
   }
 }

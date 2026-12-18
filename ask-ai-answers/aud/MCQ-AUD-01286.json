@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01286",
-  "hash": "91967aa965ee",
+  "hash": "2ac978a8dfa5",
   "answers": [
     {
-      "id": "MCQ-AUD-01286.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01286.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is yes, because Cub's statements are audited by another firm. Rule 3523 bars tax services to people in financial reporting oversight roles, but it excepts a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm.\n\n**No, because Cub's statements are material.** Materiality is only one of two routes. The test is \"not material or audited by another firm,\" so an affiliate audited by another firm qualifies even when its statements are material to Kodiak's. The mistake is reading the \"or\" as \"and.\"\n\n**No, because she holds an oversight role.** This stops at the general rule and forgets the exception. The CFO holds her oversight role at Kodiak only because of her job at Cub, which is the situation the affiliate exception addresses.\n\n**No, unless completed within 180 days.** The 180-day limit belongs to a different exception, for a person hired or promoted into an oversight role while a tax engagement was already in process. She has held her job for six years, so no hiring or promotion is involved.\n\n**Yes, because another firm audits Cub.** This is the answer. Another CPA firm audits Cub's statements, so the second branch of the affiliate exception applies, and Honeycomb & Hollow may prepare her return.\n\n| Rule 3523 exception | Who it covers |\n|---|---|\n| Directors | People in the role only because they sit on the board |\n| Affiliates | People in the role only through an affiliate that is immaterial or audited by another firm |\n| New role | People hired or promoted, for an engagement already in process and finished within 180 days |",
       "followups": [
@@ -12,10 +12,10 @@
         "When is a tax engagement considered in process?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01286.mcq-concept.v1",
+      "id": "MCQ-AUD-01286.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the exceptions to PCAOB Rule 3523. The rule bars tax services to a person in a financial reporting oversight role at an issuer audit client, because the auditor should not be serving the people who oversee the statements it audits. But the definition of the role reaches people whose real influence over the audited statements may be slight or already checked by someone else, so the rule makes room for them.\n\nRule 3523 has three exceptions:\n\n1. a person in the role only because he or she sits on the board of directors;\n2. a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm; and\n3. a person who was not in the role before a hiring, promotion, or other change in employment, for tax services under an engagement in process before the change and completed on or before 180 days after it.\n\nApplied to Kodiak: Cub's CFO is in a financial reporting oversight role at Kodiak only because of her job at Cub, an affiliate. Cub's statements are material to Kodiak's, so the first branch of the affiliate test fails, but another CPA firm audits them, so the second branch is met. Either branch is enough, and the firm may prepare her return. The 180-day exception plays no part, since nothing about her job changed.\n\nThe chapter covers these exceptions in [When Someone Moves Into an Oversight Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-someone-moves-into-an-oversight-role).",
       "followups": [
@@ -24,11 +24,11 @@
         "Why are directors excepted from Rule 3523?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01286.mcq-explain-choices": 1,
-    "MCQ-AUD-01286.mcq-concept": 1
+    "MCQ-AUD-01286.mcq-explain-choices": 2,
+    "MCQ-AUD-01286.mcq-concept": 2
   }
 }

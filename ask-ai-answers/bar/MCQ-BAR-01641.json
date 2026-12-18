@@ -1,9 +1,9 @@
 {
   "question": "MCQ-BAR-01641",
-  "hash": "175760186b5a",
+  "hash": "4b1592bc067f",
   "answers": [
     {
-      "id": "MCQ-BAR-01641.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01641.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is ASC 962. A pension plan's own financial statements follow the topic for its plan type, and a 401(k) plan, which promises a contribution rather than a benefit, is a defined contribution plan.\n\n**ASC 715.** This topic governs the sponsor's side: Panda's own pension cost and the funded status on Panda's balance sheet. The mistake is mixing the employer's accounting with the plan's. The plan is a separate entity, usually a trust, and issues its own statements under its own topic.\n\n**ASC 960.** This is the topic for defined benefit pension plans, such as Panda's traditional pension plan, which promises a benefit from a formula based on final salary and years of service. The 401(k) plan promises only a contribution of 4% of salary, so ASC 960 is the wrong plan type.\n\n**ASC 962.** This is the answer. Panda's promise is a specified contribution into each participant's account, and the participants bear the investment risk. That makes the 401(k) plan a defined contribution plan, and ASC 962 covers defined contribution pension plans.\n\n**ASC 965.** This topic covers health and welfare plans, which would include Panda's medical plan. The mistake is matching the plan to the wrong topic: a 401(k) plan is a retirement plan, not a health and welfare plan.\n\n| Plan or statements | Topic |\n|---|---|\n| Traditional pension plan | ASC 960 |\n| 401(k) plan | ASC 962 |\n| Medical plan | ASC 965 |\n| Panda's own pension accounting | ASC 715 |",
       "followups": [
@@ -12,10 +12,10 @@
         "Is a profit-sharing plan also covered by ASC 962?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-BAR-01641.mcq-concept.v1",
+      "id": "MCQ-BAR-01641.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how to tell the two kinds of pension plan apart, and which standard governs each plan's own statements.\n\nThe idea: a pension plan is a separate entity, usually a trust, that holds assets and pays benefits. It issues its own statements, separate from the employer's. What the employer promises decides the plan type. A defined benefit plan promises a specified future benefit, usually from a formula based on salary and years of service, so the sponsor bears the investment risk. A defined contribution plan promises a specified contribution now into an individual account, so the participants bear the risk and each is entitled to his or her account balance.\n\nThe rule: ASC 960 covers defined benefit pension plans, and ASC 962 covers defined contribution pension plans, such as 401(k), 403(b), and profit-sharing plans. The sponsor's own pension accounting, its pension cost and funded status, falls under ASC 715 and appears in a different set of statements. Health and welfare plans fall under ASC 965.\n\nApplied here: Panda contributes 4% of each participant's salary to the 401(k) plan, a promise of a contribution, not of a benefit. The plan is a defined contribution plan, so its statements follow ASC 962. Panda's traditional pension plan would follow ASC 960.\n\nThe chapter compares the two plan types in [Two Kinds of Pension Plan](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan).",
       "followups": [
@@ -24,11 +24,11 @@
         "How does the plan's reporting differ from Panda's own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-BAR-01641.mcq-explain-choices": 1,
-    "MCQ-BAR-01641.mcq-concept": 1
+    "MCQ-BAR-01641.mcq-explain-choices": 2,
+    "MCQ-BAR-01641.mcq-concept": 2
   }
 }

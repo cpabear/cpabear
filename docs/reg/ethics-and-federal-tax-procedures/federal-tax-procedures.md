@@ -493,7 +493,7 @@ Once an understatement is substantial, the 20% penalty applies to the whole unde
 
 <MultipleChoice id="MCQ-REG-00063">
 
-Taylor, a single taxpayer who claims the qualified business income (QBI) deduction, filed her current-year return showing tax of \$54,000. An IRS examination later determined that her correct tax was \$60,000. Her adjusted gross income was \$310,000. No part of the understatement was disclosed, had substantial authority, or came from a tax shelter, and Taylor was not negligent. What amount, if any, is Taylor's accuracy-related penalty under §6662?
+Taylor, a single taxpayer who claims the qualified business income (QBI) deduction, filed her current-year return showing tax of \$54,000. An IRS examination later determined that her correct tax was \$60,000. Her adjusted gross income was \$310,000. No part of the understatement was disclosed, had substantial authority, or came from a tax shelter, and Taylor was not negligent. What amount, if any, is Taylor's accuracy-related penalty?
 
 - \$0
   > This applies the usual 10% test: 10% of \$60,000 is \$6,000, which a \$6,000 understatement does not exceed. A taxpayer who claims the QBI deduction uses 5% instead.
@@ -545,7 +545,7 @@ Once the IRS proves fraud by clear and convincing evidence, the whole underpayme
 
 <MultipleChoice id="MCQ-REG-00065">
 
-Polar Co. files an amended income tax return claiming a refund of \$80,000. The IRS allows \$30,000 of the claim and disallows the rest. Polar cannot show reasonable cause for the disallowed part, and the IRS does not assert an accuracy-related or fraud penalty against Polar. What is Polar's penalty under §6676 for an excessive refund claim?
+Polar Co. files an amended income tax return claiming a refund of \$80,000. The IRS allows \$30,000 of the claim and disallows the rest. Polar cannot show reasonable cause for the disallowed part, and the IRS does not assert an accuracy-related or fraud penalty against Polar. What is Polar's penalty for an excessive refund claim?
 
 - \$6,000
   > This takes 20% of the \$30,000 the IRS allowed. The penalty applies to the excessive amount, the part of the claim that was not allowable.
@@ -797,7 +797,7 @@ The assessment period has no limit when a return is fraudulent, so the passing o
 
 <MultipleChoice id="MCQ-REG-00075">
 
-Casey, a single taxpayer who does not claim the qualified business income deduction, reported tax of \$80,000 on her current-year return. An IRS examination determines that her correct tax is \$100,000. Of the \$20,000 understatement, \$6,000 comes from a position that had substantial authority, and the rest from positions that had neither substantial authority nor disclosure. None of the understatement involves a tax shelter, and Casey was not negligent. What is her accuracy-related penalty under §6662?
+Casey, a single taxpayer who does not claim the qualified business income deduction, reported tax of \$80,000 on her current-year return. An IRS examination determines that her correct tax is \$100,000. Of the \$20,000 understatement, \$6,000 comes from a position that had substantial authority, and the rest from positions that had neither substantial authority nor disclosure. None of the understatement involves a tax shelter, and Casey was not negligent. What is her accuracy-related penalty?
 
 - \$800
   > This applies 20% only to the \$4,000 by which the \$14,000 understatement exceeds the \$10,000 threshold. Once the understatement is substantial, the penalty applies to all of it.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00293",
-  "hash": "17bad8b28926",
+  "hash": "08e1cc130b22",
   "answers": [
     {
-      "id": "MCQ-TCP-00293.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00293.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $550,000. Sloth Security joined without an ownership change, so the SRLY rule limits its $200,000 NOL to its own contribution to CTI. In 2026 its items produce a $50,000 loss, so it contributes nothing, and none of the old NOL can be deducted. Its 2026 loss is a current loss of the group, though: $600,000 - $50,000 = $550,000.\n\n**$350,000.** This deducts the whole $200,000 NOL as if it were the group's own loss: $550,000 - $200,000. The NOL arose in 2024, before Sloth Security joined, so it is a SRLY loss, usable only against Sloth Security's own contribution to CTI.\n\n**$390,000.** This deducts 80% of the NOL, 80% × $200,000 = $160,000: $550,000 - $160,000. The SRLY limit turns on Sloth Security's contribution to CTI, and with a loss for 2026, that contribution allows no deduction at all.\n\n**$550,000.** This is the answer: the current loss offsets the other members' income, and the SRLY loss waits.\n\n**$600,000.** This also holds back Sloth Security's 2026 loss. The SRLY rule limits losses from before it joined; a loss it incurs as a member offsets the group's income at once.\n\nThe $200,000 NOL carries forward, still usable only against Sloth Security's future income in the group.",
       "followups": [
@@ -12,10 +12,10 @@
         "Could the old NOL be carried back to an earlier year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00293.mcq-concept.v1",
+      "id": "MCQ-TCP-00293.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the difference between a member's old loss and its current loss under the SRLY rule.\n\nThe idea: the SRLY rule fences off losses that a member brings into the group, so the group cannot use them against other members' income. It does not fence off losses the member incurs after it joins. Those are part of the group's current results, offset at once like any other member's.\n\nThe rules:\n\n- A SRLY loss, from a year when the member was not in the group, may be deducted only to the extent of the member's cumulative contribution to CTI since it joined, and for a post-2017 loss, only 80% of that.\n- A loss incurred while the corporation is a member is part of the group's current result.\n- The SRLY rule applies when the member joins without an ownership change. Panda's stake rose only 10 points, so it applies here.\n\n| Sloth Security's loss | When it arose | Treatment in 2026 |\n|---|---|---|\n| $200,000 NOL | 2024, before it joined | SRLY: limited to its contribution to CTI, which is a loss, so $0 |\n| $50,000 loss | 2026, as a member | Offsets the other members' $600,000 now |\n\nCTI is $600,000 - $50,000 = $550,000. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
@@ -24,10 +24,10 @@
         "What tax does the group pay on $550,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00293.mcq-steps.v1",
+      "id": "MCQ-TCP-00293.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify the old NOL.** It arose in 2024, before Sloth Security joined, and Panda's stake rose only 10 points, so there is no ownership change. It is a SRLY loss.\n2. **Combine the current results.** $600,000 from the other members - $50,000 from Sloth Security = $550,000 before any NOL deduction.\n3. **Find Sloth Security's contribution to CTI.** Its items produce a $50,000 loss, so it contributes no income.\n4. **Apply the SRLY limit.** With no income from Sloth Security, the group may deduct none of the $200,000 NOL.\n5. **Compute CTI.** $550,000 - $0 = $550,000.\n6. **Carry forward the NOL.** All $200,000, still usable only against Sloth Security's future income in the group.\n\nThe answer is $550,000.\n\nOn the exam, keep a SRLY member's current loss and its old NOL apart: the current loss counts in full, and the old NOL depends on what the member earns.",
       "followups": [
@@ -36,12 +36,12 @@
         "Can the old NOL ever offset Panda Industries' income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00293.mcq-explain-choices": 1,
-    "MCQ-TCP-00293.mcq-concept": 1,
-    "MCQ-TCP-00293.mcq-steps": 1
+    "MCQ-TCP-00293.mcq-explain-choices": 2,
+    "MCQ-TCP-00293.mcq-concept": 2,
+    "MCQ-TCP-00293.mcq-steps": 2
   }
 }

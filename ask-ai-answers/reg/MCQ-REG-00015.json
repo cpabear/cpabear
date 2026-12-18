@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00015",
-  "hash": "d7e4acef9d43",
+  "hash": "a603e6f12ca0",
   "answers": [
     {
-      "id": "MCQ-REG-00015.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00015.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0. Section 6694(a) penalizes a preparer only for an understatement caused by a position the preparer knew or should have known was unreasonable. A position disclosed on Form 8275 is reasonable if it has a reasonable basis, and Taylor's has one.\n\n**$0.** This is the answer. The deduction is not a tax shelter or a reportable transaction, so the standard for a disclosed position applies, and a reasonable basis meets it. The IRS's disallowance of the deduction does not by itself make the position unreasonable, so no §6694(a) penalty applies.\n\n**$1,000.** This treats the $1,000 minimum as a charge that follows any disallowed position. The minimum matters only once the penalty applies, and the penalty applies only when the position was unreasonable.\n\n**$3,000.** This is 50% × $6,000, the §6694(a) penalty for an undisclosed position that lacks substantial authority. Taylor would owe it, since it is greater than $1,000, if Taylor had not disclosed. Disclosure lowers the standard from substantial authority to reasonable basis.\n\n**$4,500.** This is 75% × $6,000, using the §6694(b) rate for a willful attempt to understate the tax or a reckless or intentional disregard of the rules. Nothing suggests either, and Taylor disclosed the position. Even where §6694(b) applies, the penalty is the greater of $5,000 or 75% of the fee, so on a $6,000 fee it would be $5,000, not $4,500.\n\nThe $6,000 fee matters only when a penalty applies, because it sets the 50% or 75% amount. Here no penalty applies.",
       "followups": [
@@ -12,10 +12,10 @@
         "Can reasonable cause excuse an undisclosed weak position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00015.mcq-concept.v2",
+      "id": "MCQ-REG-00015.mcq-concept.v3",
       "preset": "mcq-concept",
       "text": "This question tests how disclosure changes the standard a preparer's position must meet under §6694(a).\n\nThe penalty is not for being wrong. It is for an understatement caused by a position the preparer knew or should have known was **unreasonable**, and whether a position is reasonable depends on its strength and on whether it was disclosed:\n\n| Position | Standard the preparer needs |\n|---|---|\n| Not disclosed | Substantial authority |\n| Disclosed (Form 8275 or 8275-R, or on the return) | Reasonable basis |\n| Tax shelter or reportable transaction | A reasonable belief that it is more likely than not to be sustained; disclosure does not help |\n\nWhen a position falls short, the penalty is the greater of $1,000 or 50% of the income the preparer derived from the return, unless the preparer shows reasonable cause and good faith.\n\nTaylor's deduction has a reasonable basis but not substantial authority, so its treatment turns on disclosure. Taylor disclosed it on Form 8275, and it is neither a tax shelter nor a reportable transaction, so reasonable basis is the standard, and the position meets it. The position was not unreasonable, and the penalty is $0, even though the IRS later disallowed the deduction. Undisclosed, the same position would have cost Taylor the greater of $1,000 or 50% × $6,000 = $3,000. See [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
       "followups": [
@@ -24,10 +24,10 @@
         "Could Circular 230 discipline Taylor for this position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00015.mcq-steps.v2",
+      "id": "MCQ-REG-00015.mcq-steps.v3",
       "preset": "mcq-steps",
       "text": "1. **Name the penalty and its trigger.** Section 6694(a) applies to an understatement caused by a position the preparer knew or should have known was unreasonable. The IRS disallowed the deduction, so there is an understatement. The question is whether the position was unreasonable.\n2. **Rule out the special case.** The stem says the position is not a tax shelter or a reportable transaction, so the more-likely-than-not standard does not apply.\n3. **Check disclosure.** Taylor disclosed the position on Form 8275, so the standard is reasonable basis, not substantial authority.\n4. **Measure the position against that standard.** Taylor reasonably concluded there is a reasonable basis. The position meets the standard, so it was not unreasonable.\n5. **Compute.** With no unreasonable position, there is no penalty: $0.\n6. **Check the other amounts.** Undisclosed, the penalty would be the greater of $1,000 or 50% × $6,000 = $3,000. Under §6694(b), it would be the greater of $5,000 or 75% × $6,000 = $4,500, so $5,000.\n\nOn the exam, decide whether a penalty applies before you compute one. Every wrong choice here computes a penalty that does not apply.",
       "followups": [
@@ -36,12 +36,12 @@
         "How is the penalty figured if the fee is unpaid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00015.mcq-explain-choices": 2,
-    "MCQ-REG-00015.mcq-concept": 2,
-    "MCQ-REG-00015.mcq-steps": 2
+    "MCQ-REG-00015.mcq-explain-choices": 3,
+    "MCQ-REG-00015.mcq-concept": 3,
+    "MCQ-REG-00015.mcq-steps": 3
   }
 }

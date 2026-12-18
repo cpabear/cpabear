@@ -131,7 +131,7 @@ Beyond making the QBI deduction permanent, OBBBA changed three rules that favor 
 
 <MultipleChoice id="MCQ-TCP-00500">
 
-On September 1, 2025, Pat, an individual, bought newly issued stock of Panda Industries, a C corporation, for \$1,000,000. The stock is qualified small business stock. On March 1, 2030, Pat sells it for \$9,000,000, a gain well under the per-company limit on excludable gain. What amount of the gain can Pat exclude under §1202?
+On September 1, 2025, Pat, an individual, bought newly issued stock of Panda Industries, a C corporation, for \$1,000,000. The stock is qualified small business stock. On March 1, 2030, Pat sells it for \$9,000,000, a gain well under the per-company limit on excludable gain. What amount of the gain can Pat exclude under Section 1202?
 
 - \$0
   > This applies the rule for stock acquired on or before July 4, 2025, which allows an exclusion only after more than 5 years. Pat bought her stock after that date, so the new partial exclusions apply.
@@ -288,7 +288,7 @@ An existing shareholder can join the control group by transferring property too,
 
 <MultipleChoice id="MCQ-TCP-00506">
 
-Panda Industries has 100 shares of stock outstanding, all owned by Dana and worth \$500,000 in total. In a single exchange, Riley transfers equipment (FMV \$250,000, adjusted basis \$90,000) to Panda for 50 newly issued shares, and Dana transfers \$30,000 of cash for 6 newly issued shares, mainly so that Riley's exchange can qualify under §351. What amount of gain does Riley recognize, and what is his basis in his Panda stock, respectively?
+Panda Industries has 100 shares of stock outstanding, all owned by Dana and worth \$500,000 in total. In a single exchange, Riley transfers equipment (FMV \$250,000, adjusted basis \$90,000) to Panda for 50 newly issued shares, and Dana transfers \$30,000 of cash for 6 newly issued shares, mainly so that Riley's exchange can qualify as a tax-free transfer to a controlled corporation. What amount of gain does Riley recognize, and what is his basis in his Panda stock, respectively?
 
 - \$0; \$90,000
   > This counts Dana as a transferor. Her \$30,000 is only 6% of the value of the stock she already owned, short of the 10% guideline, so her shares do not count toward control.
@@ -859,7 +859,7 @@ A C corporation cannot pass a loss through to its owners, so the 2026 bonus depr
 
 <MultipleChoice id="MCQ-TCP-00528">
 
-Kim has run her business as a single-member LLC since 2019. On January 2, 2027, she transfers all of the LLC's assets (FMV \$2,000,000, adjusted basis \$500,000) to newly formed Brown Bear Inc., a C corporation, for all of its stock in a §351 exchange. On July 1, 2031, she sells the stock for \$9,000,000. The stock is qualified small business stock, and the gain is well under the per-company limit. What amount of Kim's gain can she exclude under §1202?
+Kim has run her business as a single-member LLC since 2019. On January 2, 2027, she transfers all of the LLC's assets (FMV \$2,000,000, adjusted basis \$500,000) to newly formed Brown Bear Inc., a C corporation, for all of its stock in a tax-free exchange. On July 1, 2031, she sells the stock for \$9,000,000. The stock is qualified small business stock, and the gain is well under the per-company limit. What amount of Kim's gain can she exclude under Section 1202?
 
 - [o] \$5,250,000
   > Kim excludes 75% of the \$7,000,000 of gain that arose after the incorporation, because she held the stock at least 4 years but less than 5.
@@ -910,7 +910,7 @@ Under §721, Pat recognizes no gain unless her net liability relief exceeds the 
 
 <MultipleChoice id="MCQ-TCP-00531">
 
-Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are not related. In complete liquidation, it distributes to Pat a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed to Grizzly in a §351 exchange three years ago, when it was worth more than its basis. It distributes to Jordan equipment (FMV \$180,000, adjusted basis \$200,000) that Grizzly bought six years ago and \$60,000 of cash. What is Grizzly's net recognized gain on the liquidation?
+Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are not related. In complete liquidation, it distributes to Pat a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed to Grizzly in a tax-free exchange three years ago, when it was worth more than its basis. It distributes to Jordan equipment (FMV \$180,000, adjusted basis \$200,000) that Grizzly bought six years ago and \$60,000 of cash. What is Grizzly's net recognized gain on the liquidation?
 
 - \$0
   > This treats the liquidation as tax-free to the corporation, as a partnership's would be. Grizzly recognizes gain and loss on each asset as if it sold it.

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01144",
-  "hash": "d3ea8d70a26d",
+  "hash": "c1ff26cb64f7",
   "answers": [
     {
-      "id": "MCQ-TCP-01144.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01144.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $200,000; $240,000. A direct conversion carries over the old property's basis, while replacement property bought with proceeds takes its cost less the deferred gain.\n\nBoth garages have a realized gain of $500,000 - $200,000 = $300,000, and Polar defers all of it in both cases. What differs is how the basis comes out.\n\n**$200,000; $200,000.** This gets the first garage right but treats the garage Polar bought as if it were a direct conversion too. Polar paid $540,000 for it, $40,000 more than the award, and that new money belongs in basis: $540,000 - $300,000 = $240,000.\n\n**$200,000; $240,000.** This is the answer. The garage the city handed over takes the old garage's $200,000 basis, because nonrecognition is mandatory in a direct conversion. The garage Polar bought takes its $540,000 cost less the $300,000 deferred gain.\n\n**$200,000; $540,000.** This gives the purchased garage a cost basis, which would be right only if Polar had recognized its whole gain. Because Polar elected §1033 and reinvested more than the proceeds, the $300,000 gain is deferred, and deferred gain reduces basis.\n\n**$500,000; $240,000.** This gives the garage received from the city a basis equal to its value. A $500,000 basis would let the $300,000 deferred gain escape tax for good. In a direct conversion, the old basis carries over, so the gain stays built into the new garage.\n\n| Garage | Rule | Basis |\n|---|---|--:|\n| Received from the city | Old basis carries over | $200,000 |\n| Bought with the award | $540,000 cost - $300,000 deferred gain | $240,000 |",
       "followups": [
@@ -12,10 +12,10 @@
         "Is gain ever recognized in a direct conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01144.mcq-concept.v1",
+      "id": "MCQ-TCP-01144.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how basis works in the two kinds of involuntary conversion. In both, the deferred gain is not forgiven: it is carried into the replacement through a lower basis. The two rules just get there by different routes.\n\n**Direct conversion.** When the owner receives replacement property instead of cash, as when a city hands over a similar garage for the one it condemns, no gain is recognized, and no election is needed. The replacement simply takes the old property's basis.\n\n**Proceeds received.** When the owner receives an award or insurance money, deferral is elective. If the owner elects §1033, it recognizes gain only to the extent the proceeds exceed the cost of the replacement, and the replacement's basis is its cost less the deferred gain.\n\nApplied to Polar: each garage has a $300,000 realized gain. The garage from the city keeps the old $200,000 basis. For the award, Polar spent $540,000, more than the $500,000 of proceeds, so it recognizes nothing and defers $300,000; its basis in that garage is $540,000 - $300,000 = $240,000. The two bases differ by exactly the $40,000 of new money Polar put in. Had Polar spent exactly $500,000, both garages would have a $200,000 basis.\n\nThe chapter compares the two cases in [Direct Conversion versus Proceeds Received](/tcp/property-transactions/nontaxable-disposition-of-assets#direct-conversion-versus-proceeds-received), and the basis formula is in [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Polar had spent only $480,000 on the garage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01144.mcq-steps.v1",
+      "id": "MCQ-TCP-01144.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find each realized gain.** Each garage: $500,000 - $200,000 = $300,000.\n2. **Classify the first garage.** The city gave property, not cash, so it is a direct conversion: no gain is recognized, and the old basis carries over. Basis: $200,000.\n3. **Compare proceeds with cost for the second.** Polar received $500,000 and spent $540,000, so the proceeds not reinvested are $0. Recognized gain is the lesser of $300,000 or $0, which is $0.\n4. **Find the deferred gain.** $300,000 - $0 = $300,000.\n5. **Compute the second garage's basis.** $540,000 - $300,000 = $240,000.\n6. **Check.** The old $200,000 basis plus the $40,000 of new money is $240,000.\n\nThe bases are $200,000 and $240,000. On the exam, first ask whether the owner received property or cash, because that decides which basis rule applies.",
       "followups": [
@@ -36,12 +36,12 @@
         "How would a partial reinvestment of the award change basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01144.mcq-explain-choices": 1,
-    "MCQ-TCP-01144.mcq-concept": 1,
-    "MCQ-TCP-01144.mcq-steps": 1
+    "MCQ-TCP-01144.mcq-explain-choices": 2,
+    "MCQ-TCP-01144.mcq-concept": 2,
+    "MCQ-TCP-01144.mcq-steps": 2
   }
 }

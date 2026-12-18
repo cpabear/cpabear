@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00904",
-  "hash": "57a78c3819eb",
+  "hash": "e9015c87b85e",
   "answers": [
     {
-      "id": "MCQ-REG-00904.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00904.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is the retired banker paid $400 to prepare a friend's Schedule C. Under IRC §7701(a)(36), anyone who prepares all or a substantial portion of a return for compensation is a tax return preparer unless an exclusion applies, and none applies to the banker.\n\n**Retired banker.** This is the answer. The banker was paid and prepared a substantial portion of the return. It does not matter that the client is a friend or that the banker prepared only one schedule. Friendship matters only when the work is free, because compensation is part of the definition.\n\n**Data-entry clerk.** Typing, data entry, and other mechanical help are excluded, even when paid, because they involve no tax judgment. The clerk keys in Forms W-2; someone else decides how to report them. The mistake is counting anyone who touches the return for pay.\n\n**Salaried controller.** A person who prepares a return for her regular employer is excluded. The controller is paid, but by the employer whose return she prepares. The mistake is treating any compensation as enough.\n\n**Executor.** A person who prepares a return as a fiduciary, such as an executor, is excluded. The executor prepares the estate's return in that role. The mistake is overlooking the fiduciary exclusion.\n\n| Person | Paid? | Exclusion | Preparer? |\n|---|---|---|---|\n| Retired banker | Yes | None | Yes |\n| Data-entry clerk | Yes | Mechanical help | No |\n| Controller | Yes | Regular employer | No |\n| Executor | Yes | Fiduciary | No |\n\nAs a paid preparer, the banker needs a PTIN.",
       "followups": [
@@ -12,10 +12,10 @@
         "Who signs a return when several preparers work on it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00904.mcq-concept.v1",
+      "id": "MCQ-REG-00904.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the Code's definition of a tax return preparer, which decides who is subject to the preparer penalties.\n\nThe idea: the penalties are aimed at people who make tax judgments on someone else's return as a paid service. People who only type, who prepare a return for their own employer, or who act as the taxpayer's fiduciary are not in that business.\n\nThe rule, from §7701(a)(36): a tax return preparer is any person who prepares for compensation, or employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer needs a PTIN. Three points decide most questions:\n\n- Compensation is required: free help for a friend or relative does not count.\n- A substantial portion is enough: a schedule, or advice on an entry, can make someone a preparer.\n- Three exclusions apply: mechanical help such as typing and data entry, preparing a return for one's regular employer, and preparing a return as a fiduciary.\n\nApplied here, all four people were paid and worked on all or a substantial portion of a return. The clerk's work is mechanical, the controller works for her regular employer, and the executor acts as a fiduciary, so each is excluded. The banker fits none of the exclusions and was paid, so the banker is a preparer.\n\nSee [Who Is a Tax Return Preparer?](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer).",
       "followups": [
@@ -24,11 +24,11 @@
         "What penalties can a paid preparer face?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00904.mcq-explain-choices": 1,
-    "MCQ-REG-00904.mcq-concept": 1
+    "MCQ-REG-00904.mcq-explain-choices": 2,
+    "MCQ-REG-00904.mcq-concept": 2
   }
 }

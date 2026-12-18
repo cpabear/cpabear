@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-01806",
-  "hash": "defb405faccf",
+  "hash": "edcbaac30a25",
   "answers": [
     {
-      "id": "MCQ-AUD-01806.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01806.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"No; up to or close to June 15, Year 2.\" AS 2710 does not apply to a registration statement under the Securities Act of 1933. AS 4101 does, and it extends subsequent events procedures toward the effective date.\n\n**No; up to or close to June 15, Year 2.** This is the answer. The Form 10-K was an annual report filed under the Securities Exchange Act of 1934, so AS 2710 covered the MD&A in it. The registration statement is a different kind of filing. For it, the auditor follows AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, whose procedures include extending subsequent events procedures up to, or close to, the effective date of June 15, Year 2.\n\n**No; only through February 20, Year 2.** The first part is right, but this stops subsequent events procedures at the report date, as in an ordinary audit. AS 4101 carries them forward to, or close to, the effective date.\n\n**Yes; up to or close to June 15, Year 2.** The second part is right, but AS 2710 does not apply when the statements and the auditor's report appear in a registration statement under the Securities Act of 1933. The extension of procedures comes from AS 4101.\n\n**Yes; only through February 20, Year 2.** This treats the registration statement like the Form 10-K: AS 2710, and no procedures after the report date. Both parts are wrong.\n\n| Filing | Statute | Standard for the auditor |\n|---|---|---|\n| Form 10-K | Securities Exchange Act of 1934 | AS 2710 |\n| Registration statement | Securities Act of 1933 | AS 4101, with subsequent events procedures extended up to, or close to, the effective date |\n\nThe filing dates and the $75 million the offering is expected to raise do not change the analysis.",
       "followups": [
@@ -12,10 +12,10 @@
         "Does AS 2710 cover a charity's annual report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-AUD-01806.mcq-concept.v1",
+      "id": "MCQ-AUD-01806.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the scope of AS 2710, the PCAOB's standard on other information, and what takes its place for a registration statement.\n\nThe idea: an annual report such as Form 10-K looks back on a year that has ended. A registration statement offers new securities, and it can become effective months after the audit report is dated, so the PCAOB has a separate standard for it, with procedures that reach toward that later date.\n\nThe rule: AS 2710 applies to other information in annual reports to holders of securities, annual reports of charitable organizations distributed to the public, annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and other documents to which the auditor devotes attention at the company's request. It does not apply when the statements and the auditor's report appear in a registration statement under the Securities Act of 1933. Those filings fall under AS 4101, which has its own procedures, including extending subsequent events procedures up to, or close to, the effective date.\n\nApplied to Polar: the auditor read the MD&A in the Form 10-K under AS 2710, with its report dated February 20, Year 2. The registration statement filed May 10, Year 2, falls under AS 4101, so the auditor extends its subsequent events procedures to, or close to, June 15, Year 2, the effective date. The answer is \"No; up to or close to June 15, Year 2.\"\n\nSee [Documents Covered by AS 2710](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#documents-covered-by-as-2710).",
       "followups": [
@@ -24,11 +24,11 @@
         "Does AS 2710 cover documents read at a client's request?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-AUD-01806.mcq-explain-choices": 1,
-    "MCQ-AUD-01806.mcq-concept": 1
+    "MCQ-AUD-01806.mcq-explain-choices": 2,
+    "MCQ-AUD-01806.mcq-concept": 2
   }
 }

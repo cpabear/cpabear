@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-01216",
-  "hash": "935edf635e91",
+  "hash": "f0d54cf07e74",
   "answers": [
     {
-      "id": "MCQ-TCP-01216.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01216.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $5,000; $0. Section 1239 has no family category, so a sale to a sibling keeps its normal character, but family attribution still counts in deciding whether an entity is controlled.\n\n**$0; $0.** This applies §1239 to the sale to Blake as well, making all of Machine A's gain ordinary. Siblings are family under §267, but a sale directly between them is not a sale between related persons under §1239. Machine A's gain follows the normal rules: §1245 recapture up to the depreciation, and §1231 gain for the rest.\n\n**$5,000; $0.** This is the answer. Machine A's gain is $45,000 - $15,000 = $30,000, of which $25,000 is §1245 recapture and $5,000 is §1231 gain. Machine B's gain is $70,000 - $20,000 = $50,000, and because Polar is Drew's controlled entity, §1239 makes all of it ordinary.\n\n**$5,000; $10,000.** This gets Machine A right but treats Polar as unrelated, because Drew owns only 30% directly. Section 1239 measures control with the §267(c) attribution rules (other than the partner rule), and those count a sibling's stock, so Drew owns 30% + 25% = 55%. Without §1239, Machine B's gain would be $40,000 of §1245 recapture and $10,000 of §1231 gain, which is where this choice comes from.\n\n**$30,000; $0.** This treats all of Machine A's gain as §1231 gain, as if a sale to a sibling escaped recapture. Section 1245 applies whoever the buyer is, so the $25,000 of depreciation taken is ordinary income.\n\n| | Machine A (to Blake) | Machine B (to Polar) |\n|---|---|---|\n| Gain | $30,000 | $50,000 |\n| Rule | §1245 | §1239 |\n| Ordinary income | $25,000 | $50,000 |\n| §1231 gain | $5,000 | $0 |",
       "followups": [
@@ -12,10 +12,10 @@
         "Would a loss on Machine A be disallowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01216.mcq-concept.v1",
+      "id": "MCQ-TCP-01216.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests who is related under §1239, and it turns on a contrast the exam likes.\n\nIn plain English: §1239 is about entities. It reaches sales between a person and an entity the person controls, between two entities controlled by the same person, and a few trust and estate relationships. It does not reach sales directly between family members, even though §267 treats siblings, parents, and children as related for losses.\n\nThe rule: a controlled entity is a corporation in which the seller owns more than 50% of the value of the stock, or a partnership in which the seller owns more than 50% of the capital or profits. Ownership is measured with the §267(c) attribution rules, other than the partner rule. So family members' shares count in measuring control, even though a sale to a family member is outside §1239.\n\nApplied here:\n\n- **Machine A to Blake.** A sister is not a related person under §1239, so the gain keeps its normal character. The $30,000 gain is $25,000 of §1245 recapture and $5,000 of §1231 gain.\n- **Machine B to Polar.** Drew owns 30% directly and is treated as owning Blake's 25%, for 55%. Polar is his controlled entity, and it will depreciate the machine, so all of the $50,000 gain is ordinary.\n\nThe same sister is ignored for one sale and counted for the other. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239), whose table and note on attribution cover both points.",
       "followups": [
@@ -24,10 +24,10 @@
         "Are two corporations controlled by the same person related?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01216.mcq-steps.v1",
+      "id": "MCQ-TCP-01216.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Find Drew's ownership of Polar.** 30% directly + 25% from his sister by family attribution = 55%. That is more than 50%, so Polar is his controlled entity.\n2. **Check Blake under §1239.** A sibling buying directly is not a related person under §1239, so Machine A gets normal treatment.\n3. **Machine A's gain.** Basis $40,000 - $25,000 = $15,000; gain $45,000 - $15,000 = $30,000.\n4. **Split Machine A's gain.** §1245 recapture is the lesser of the gain or the depreciation: $25,000 ordinary. §1231 gain: $30,000 - $25,000 = $5,000.\n5. **Machine B's gain.** Basis $60,000 - $40,000 = $20,000; gain $70,000 - $20,000 = $50,000.\n6. **Apply §1239 to Machine B.** Polar is controlled and will depreciate the machine, so all $50,000 is ordinary. §1231 gain: $0.\n\nThe answer is $5,000; $0. On the exam, settle each buyer's relationship first, then apply recapture or §1239 asset by asset.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Drew's total ownership of Polar were exactly 50%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-01216.mcq-explain-choices": 1,
-    "MCQ-TCP-01216.mcq-concept": 1,
-    "MCQ-TCP-01216.mcq-steps": 1
+    "MCQ-TCP-01216.mcq-explain-choices": 2,
+    "MCQ-TCP-01216.mcq-concept": 2,
+    "MCQ-TCP-01216.mcq-steps": 2
   }
 }

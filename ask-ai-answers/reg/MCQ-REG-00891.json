@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-00891",
-  "hash": "a37320e8fbfb",
+  "hash": "67d169e2ff5c",
   "answers": [
     {
-      "id": "MCQ-REG-00891.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00891.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $0. Derek acquired his stock on March 1, 2022, before July 5, 2025, so the earlier rule applies: no exclusion unless the stock is held more than 5 years. He held it about 4 years and 3 months.\n\n**$0.** This is the answer. The OBBBA tiers (50% after 3 years, 75% after 4, and 100% after 5) apply only to stock acquired after July 4, 2025. Under the rule for older stock, Derek's 4 years and 3 months fall short of the 5-year requirement, so he excludes nothing and reports the whole $5,000,000 - $1,000,000 = $4,000,000 as a long-term capital gain.\n\n**$2,000,000.** This applies the 50% exclusion for stock held 3 years: 50% × $4,000,000 = $2,000,000. That tier exists only for stock acquired after July 4, 2025.\n\n**$3,000,000.** This applies the 75% exclusion for stock held 4 years: 75% × $4,000,000 = $3,000,000. Derek's holding period does match the 4-year tier, which makes this the most tempting choice, but the tier is available only for stock acquired after July 4, 2025.\n\n**$4,000,000.** This gives the full exclusion, which stock acquired before July 5, 2025, earns only after it is held more than 5 years. Had Derek kept the stock past that point, the whole $4,000,000 would have been excluded, since stock acquired after September 27, 2010, gets a 100% exclusion.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why does the acquisition date matter so much here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00891.mcq-concept.v1",
+      "id": "MCQ-REG-00891.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the acquisition date decides which version of the qualified small business stock (QSBS) exclusion applies.\n\nIn plain English, OBBBA made the §1202 exclusion easier to earn, but only for stock acquired after July 4, 2025. Older stock keeps the older all-or-nothing rule.\n\n| Stock acquired | Exclusion |\n|---|---|\n| After July 4, 2025 | 50% after 3 years, 75% after 4 years, 100% after 5 years |\n| After September 27, 2010, and before July 5, 2025 | Nothing unless held more than 5 years; then 100% |\n\nSo a holder of older stock who sells at 3 or 4 years gets no partial exclusion. The whole gain is simply a long-term capital gain.\n\nApply it to Derek. He bought on March 1, 2022, so the older rule applies. He sold on June 1, 2026, about 4 years and 3 months later. That holding period would earn a 75% exclusion for stock bought after July 4, 2025, but it is short of the more than 5 years his stock needs. He excludes $0 and reports the whole $5,000,000 - $1,000,000 = $4,000,000 as long-term capital gain. See [Portfolio company structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#portfolio-company-structure).",
       "followups": [
@@ -24,10 +24,10 @@
         "How is gain taxed when only 75% is excluded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00891.mcq-steps.v1",
+      "id": "MCQ-REG-00891.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the gain.** $5,000,000 - $1,000,000 = $4,000,000.\n2. **Find the acquisition date.** March 1, 2022, is before July 5, 2025, so the OBBBA tiers do not apply. The older rule does: more than 5 years for any exclusion, then 100% for stock acquired after September 27, 2010.\n3. **Measure the holding period.** March 1, 2022, to June 1, 2026, is about 4 years and 3 months.\n4. **Apply the test.** 4 years and 3 months is not more than 5 years, so the exclusion is 0%.\n5. **Compute the exclusion.** 0% × $4,000,000 = $0. Derek reports the whole $4,000,000 as long-term capital gain.\n\nOn the exam, check the acquisition date before you look at the holding period. The 3- and 4-year tiers are new, and a question that pairs them with stock bought before July 5, 2025, is testing whether you know they do not apply.",
       "followups": [
@@ -36,12 +36,12 @@
         "Is any of Derek's gain taxed at the 28% rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-00891.mcq-explain-choices": 1,
-    "MCQ-REG-00891.mcq-concept": 1,
-    "MCQ-REG-00891.mcq-steps": 1
+    "MCQ-REG-00891.mcq-explain-choices": 2,
+    "MCQ-REG-00891.mcq-concept": 2,
+    "MCQ-REG-00891.mcq-steps": 2
   }
 }

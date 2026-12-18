@@ -38,7 +38,7 @@ Every §501(c)(3) organization is either a **public charity** or a **private fou
 
 <MultipleChoice id="MCQ-REG-00846">
 
-Bruin Community Foundation is a §501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
+Bruin Community Foundation is a Section 501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
 
 - Lobbying for a state literacy bill as a small part of its work
   > Lobbying is allowed as long as it is not a substantial part of a §501(c)(3) organization's activities. A small amount does not threaten exemption.
@@ -61,7 +61,7 @@ Compared with a private foundation, a public charity is **not** subject to the e
 
 <MultipleChoice id="MCQ-REG-00847">
 
-Each of the following organizations is exempt under §501(c)(3). Which one is most likely a private foundation rather than a public charity?
+Each of the following organizations is exempt under Section 501(c)(3). Which one is most likely a private foundation rather than a public charity?
 
 - A church supported by weekly gifts from its many members
   > Churches qualify as public charities by the nature of their activity, whatever their sources of support.
@@ -172,7 +172,7 @@ The label matters most to donors. Gifts to a private operating foundation are de
 
 <MultipleChoice id="MCQ-REG-00851">
 
-Each of the following §501(c)(3) organizations is funded and controlled by one family. Which one is most likely a private operating foundation?
+Each of the following Section 501(c)(3) organizations is funded and controlled by one family. Which one is most likely a private operating foundation?
 
 - [o] A foundation that owns and runs a public art museum with its own staff
   > Spending its income directly on a program it runs itself, the museum, is what makes a private foundation an operating foundation.
@@ -213,7 +213,7 @@ Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-2
 
 <MultipleChoice id="MCQ-REG-00853">
 
-Each of the following is a private college. Unless stated otherwise, more than half of its tuition-paying students are in the United States. Which college is subject to the §4968 excise tax on net investment income for 2026?
+Each of the following is a private college. Unless stated otherwise, more than half of its tuition-paying students are in the United States. Which college is subject to the excise tax on the net investment income of private colleges and universities for 2026?
 
 - 2,000 tuition-paying students and \$1,000,000 of endowment per student
   > This applies the threshold before 2026, when 500 tuition-paying students was enough. A college now needs at least 3,000.
@@ -254,7 +254,7 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 
 <MultipleChoice id="MCQ-REG-00854">
 
-Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a §501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a §527 political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
+Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a Section 501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
 
 - \$0
   > This treats both payments as nondeductible because neither recipient is a §501(c)(3) charity. That rule governs charitable contributions; dues to a business league can still be a business expense.
@@ -313,7 +313,7 @@ A **§527 political organization** is a party, committee, fund, or similar group
 
 <MultipleChoice id="MCQ-REG-00856">
 
-The Ursa Political Action Committee is a §527 political organization that supports candidates for local office. During the current year, it receives the following:
+The Ursa Political Action Committee is a political organization that supports candidates for local office. During the current year, it receives the following:
 
 | Item | Amount |
 |---|---:|
@@ -346,7 +346,7 @@ A §501(c)(3) organization may not intervene in political campaigns at all, but 
 
 <MultipleChoice id="MCQ-REG-00857">
 
-During the current year, the Ursa Valley Taxpayers Association, a §501(c)(4) social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in income subject to the §527(f) tax?
+During the current year, the Ursa Valley Taxpayers Association, a Section 501(c)(4) social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in taxable income for the current year?
 
 - \$0
   > This treats the political spending as untaxed because the association keeps its exemption. A §501(c) organization that spends on campaigns is taxed on the lesser of that spending or its net investment income.
@@ -384,13 +384,13 @@ The most tested distinction is **donor deductibility**. Only contributions to §
 
 Sarah itemizes her deductions. During the current year, she makes each of the following payments to an organization that is exempt from federal income tax. Which payment is deductible as a charitable contribution?
 
-- A gift to a §501(c)(4) social welfare group
+- A gift to a Section 501(c)(4) social welfare group
   > A §501(c)(4) organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
-- A gift to a §527 political action committee
+- A gift to a political action committee
   > Contributions to political organizations are never deductible, as charitable contributions or otherwise.
-- [o] A gift to a §501(c)(19) veterans' post
+- [o] A gift to a Section 501(c)(19) veterans' post
   > Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only §501(c)(3) organizations receive deductible contributions.
-- Dues paid to a §501(c)(7) country club
+- Dues paid to a Section 501(c)(7) country club
   > Social clubs are exempt on income from their members, but dues paid to them are personal expenses, not charitable contributions.
 
 Exempt status and donor deductibility are separate questions. Contributions are deductible when made to §501(c)(3) organizations and to a few other recipients the Code lists, such as governmental units and veterans' organizations. Payments to social welfare organizations, social clubs, and political organizations are not charitable contributions, and dues to a business league are at most a business expense.
@@ -403,7 +403,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00859">
 
-Which of the following organizations most likely qualifies for exemption under §501(c)(3)?
+Which of the following organizations most likely qualifies for exemption under Section 501(c)(3)?
 
 - [o] A group that tests consumer products for public safety
   > Testing for public safety is one of the purposes listed in §501(c)(3), along with religious, charitable, scientific, literary, and educational purposes.
@@ -420,7 +420,7 @@ A §501(c)(3) organization must be organized and operated exclusively for a list
 
 <MultipleChoice id="MCQ-REG-00860">
 
-Bruin Food Pantry, a §501(c)(3) public charity, normally has gross receipts of about \$30,000 a year, small enough to file the Form 990-N e-postcard. The Cub Family Foundation, a §501(c)(3) private foundation, also has gross receipts of about \$30,000 a year. Neither organization has unrelated business income. Which annual information returns must Bruin and Cub file, respectively?
+Bruin Food Pantry, a Section 501(c)(3) public charity, normally has gross receipts of about \$30,000 a year, small enough to file the Form 990-N e-postcard. The Cub Family Foundation, a Section 501(c)(3) private foundation, also has gross receipts of about \$30,000 a year. Neither organization has unrelated business income. Which annual information returns must Bruin and Cub file, respectively?
 
 - Form 990-N; Form 990-N
   > This applies the small-organization rule to the foundation. Every private foundation files Form 990-PF, whatever its size.
@@ -454,7 +454,7 @@ Self-dealing is a transaction between a private foundation and a disqualified pe
 
 <MultipleChoice id="MCQ-REG-00862">
 
-Polar University, a private university exempt under §501(c)(3), pays the following compensation for 2026 to its seven highest-paid employees. None of the pay is for medical services.
+Polar University, a private university exempt under Section 501(c)(3), pays the following compensation for 2026 to its seven highest-paid employees. None of the pay is for medical services.
 
 | Employee | Compensation |
 |---|---:|
@@ -466,7 +466,7 @@ Polar University, a private university exempt under §501(c)(3), pays the follow
 | General counsel | 1,100,000 |
 | Dean of the business school | 1,100,000 |
 
-What is Polar's excise tax under §4960 for 2026?
+What is Polar's excise tax on excess executive compensation for 2026?
 
 - \$336,000
   > This taxes only this year's five highest-paid employees, as the rule before 2026 did for anyone not covered in an earlier year: 21% × \$1,600,000. Starting in 2026, a covered employee includes any employee.
@@ -485,13 +485,13 @@ Starting in 2026, every employee is a covered employee for §4960, so the 21% ta
 
 Each of the following organizations earns \$5,000 of interest on its bank account during the current year. None of them carries on an unrelated business, and none except the political action committee spends money on political campaigns. Which organization owes federal income tax on the interest?
 
-- A §501(c)(3) public charity
+- A Section 501(c)(3) public charity
   > Interest is investment income, not income from an unrelated trade or business, so a charity owes no tax on it.
-- A §501(c)(4) social welfare organization
+- A Section 501(c)(4) social welfare organization
   > Interest is not unrelated business income, and because the organization spends nothing on campaigns, §527(f) does not tax its investment income either.
-- A §501(c)(6) business league
+- A Section 501(c)(6) business league
   > A business league is taxed only on unrelated business income, and interest on its bank account is not unrelated business income.
-- [o] A §527 political action committee
+- [o] A political action committee
   > A political organization is exempt only on its exempt function income, such as contributions and dues. Its investment income is taxed at the highest corporate rate.
 
 Most exempt organizations are taxed only on unrelated business taxable income, and interest on a bank account is investment income rather than income from a trade or business, so the charity, the social welfare organization, and the business league owe nothing on it. A §527 political organization is different: only its exempt function income is exempt, so its interest is taxed at the highest corporate rate. The §501(c)(4) organization would be taxed on its investment income too, up to the amount of its political expenditures, if it spent money on campaigns.

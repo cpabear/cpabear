@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00964",
-  "hash": "333029d47d99",
+  "hash": "d73f5e0067ca",
   "answers": [
     {
-      "id": "MCQ-TCP-00964.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00964.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $58,000. The members' current capital gains and losses are netted together, but a capital loss carryover brought into the group can absorb only the loss member's own net capital gain, and Sun Bear Sporting's own items net to a loss.\n\n**$18,000.** This uses the whole $40,000 carryover against the group's $58,000 of net gains. The carryover arose in a separate return year, so other members' gains cannot absorb it. Panda Industries' $70,000 gain is off limits.\n\n**$33,000.** This lets the carryover absorb Sun Bear Sporting's $25,000 long-term gain by itself. The member's contribution is computed from all of its capital and §1231 items: $25,000 - $37,000 = a $12,000 loss. It contributes nothing to absorb the carryover.\n\n**$58,000.** This is the answer. The members' current items net to $70,000 + $25,000 - $37,000 = $58,000, and none of the carryover is used.\n\n**$70,000.** This leaves Sun Bear Sporting's current-year items out of the group's netting, as if the SRLY rule fenced off its 2026 results too. The SRLY rule limits only the carryover from before it joined. Its 2026 gains and losses are netted with the other members' like everyone else's, so its $12,000 net loss reduces the group's gain.\n\nThe 80% limit plays no part, because it applies to NOLs, not capital losses. The $40,000 carryover keeps its 5-year life and can be used through 2029, still only against Sun Bear Sporting's own net capital gains.",
       "followups": [
@@ -12,10 +12,10 @@
         "When does the $40,000 carryover expire?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00964.mcq-concept.v1",
+      "id": "MCQ-TCP-00964.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests the SRLY rule for a capital loss carryover that a new member brings into a consolidated group.\n\nThe idea: the group should not be able to buy a corporation with old capital losses and shelter the group's own capital gains with them. So the old carryover is fenced off: only the loss member's own gains can absorb it. The member's current-year results are not fenced off, because they arise inside the group.\n\nThe rule: a net capital loss carryover from a separate return year may be used only against the loss member's own contribution to the group's capital gain net income, computed from that member's capital and §1231 gains and losses alone and added up over the years it has been a member. Other members' gains cannot absorb it, even though the members' current capital gains and losses are netted together. The 80% limit does not apply, and the carryover keeps its 5-year carryforward. If the member joined within six months of an ownership change, §382 (through §383) applies instead.\n\nApplied here: Panda's stake rose only 25 points, so the SRLY rule applies. The members' current items net to $58,000. Sun Bear Sporting's own items net to a $12,000 loss, so it contributes nothing, and none of the $40,000 carryover is used in 2026. The group's capital gain net income is $58,000.\n\nSee [Capital Loss Carryovers Brought Into the Group](/tcp/entity-tax-compliance/consolidated-returns#capital-loss-carryovers-brought-into-the-group).",
       "followups": [
@@ -24,10 +24,10 @@
         "Why doesn't the 80% limit apply here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00964.mcq-steps.v1",
+      "id": "MCQ-TCP-00964.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Net all members' current capital items.** $70,000 + $25,000 - $37,000 = $58,000.\n2. **Confirm the SRLY rule applies.** Panda's stake rose 25 points, so there is no ownership change, and the SRLY rule, not §383, limits the carryover.\n3. **Compute Sun Bear Sporting's own contribution.** $25,000 - $37,000 = ($12,000), so it contributes nothing.\n4. **Apply the carryover.** The limit is $0, so none of the $40,000 is used.\n5. **State the result.** Capital gain net income is $58,000, and the $40,000 carries forward to 2027.\n\nThe answer is $58,000. On the exam, compute the loss member's own net result before you apply its old carryover.",
       "followups": [
@@ -36,12 +36,12 @@
         "When does the carryover expire?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00964.mcq-explain-choices": 1,
-    "MCQ-TCP-00964.mcq-concept": 1,
-    "MCQ-TCP-00964.mcq-steps": 1
+    "MCQ-TCP-00964.mcq-explain-choices": 2,
+    "MCQ-TCP-00964.mcq-concept": 2,
+    "MCQ-TCP-00964.mcq-steps": 2
   }
 }

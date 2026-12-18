@@ -75,7 +75,7 @@ The netting also brings in the owner's own history. A net §1231 gain is ordinar
 
 <MultipleChoice id="MCQ-REG-00503">
 
-In 2026, Opal's Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary business income and a net §1231 gain of \$15,000. Her own sole proprietorship sold a delivery van, held four years, at a §1231 loss of \$9,000. On her 2024 return she deducted a \$4,000 net §1231 loss, none of which has been recaptured, and she had no other §1231 items from 2021 through 2025. What amount of Opal's 2026 §1231 gains is taxed as long-term capital gain?
+In 2026, Opal's Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary business income and a net Section 1231 gain of \$15,000. Her own sole proprietorship sold a delivery van, held four years, at a Section 1231 loss of \$9,000. On her 2024 return she deducted a \$4,000 net Section 1231 loss, none of which has been recaptured, and she had no other Section 1231 items from 2021 through 2025. What amount of Opal's 2026 Section 1231 gains is taxed as long-term capital gain?
 
 - [o] \$2,000
   > Opal nets the K-1 gain with her own van loss for a \$6,000 net §1231 gain, and the first \$4,000 of it is ordinary income under the five-year lookback.
@@ -247,7 +247,7 @@ Jordan is a general partner in Kodiak Partners and works full time in its busine
 | Ordinary business income | \$50,000 |
 | Guaranteed payments for services | 18,000 |
 | Interest income | 2,000 |
-| Net §1231 gain | 5,000 |
+| Net Section 1231 gain | 5,000 |
 | Cash distributions | 30,000 |
 
 What are Jordan's net earnings from self-employment from the partnership, before the 92.35% factor?
@@ -347,7 +347,7 @@ An S corporation generally must use a calendar year. A partnership generally mus
 
 <MultipleChoice id="MCQ-REG-00511">
 
-Grizzly Partners uses a fiscal year ending September 30 under a §444 election. Morgan, a calendar-year partner, receives guaranteed payments of \$5,000 a month for the partnership year from October 1, 2025, through September 30, 2026, and \$6,000 a month starting October 1, 2026. What amount of guaranteed payments should Morgan report on the 2026 return?
+Grizzly Partners has elected to use a fiscal year ending September 30. Morgan, a calendar-year partner, receives guaranteed payments of \$5,000 a month for the partnership year from October 1, 2025, through September 30, 2026, and \$6,000 a month starting October 1, 2026. What amount of guaranteed payments should Morgan report on the 2026 return?
 
 - \$45,000
   > This counts only the January through September 2026 payments. Morgan reports the payments for the whole partnership year that ends in 2026, including October through December 2025.
@@ -372,7 +372,7 @@ The year does not close for a partner who sells or gives away only part of an in
 
 <MultipleChoice id="MCQ-REG-00512">
 
-Kodiak Partners uses a fiscal year ending October 31 under a §444 election. Pia, a calendar-year individual, is a partner. Her distributive share of Kodiak's ordinary business income is \$48,000 for the year ended October 31, 2026, and \$10,000 for November 1 through December 31, 2026. She received \$20,000 of distributions during 2026, and on December 31, 2026, she sold her entire interest to Quinn. What amount of Kodiak's ordinary business income should Pia report on her 2026 return?
+Kodiak Partners has elected to use a fiscal year ending October 31. Pia, a calendar-year individual, is a partner. Her distributive share of Kodiak's ordinary business income is \$48,000 for the year ended October 31, 2026, and \$10,000 for November 1 through December 31, 2026. She received \$20,000 of distributions during 2026, and on December 31, 2026, she sold her entire interest to Quinn. What amount of Kodiak's ordinary business income should Pia report on her 2026 return?
 
 - \$10,000
   > This reports only the short period that ended with the sale. Pia also reports her share for Kodiak's year ended October 31, 2026, which ended within her 2026 year.
@@ -530,7 +530,7 @@ A shareholder who works for an S corporation is its employee. Bea's \$70,000 sal
 
 <MultipleChoice id="MCQ-REG-00519">
 
-Bruin Partners is formed in 2026, and all of its partners are calendar-year individuals. It has no business purpose for using a fiscal year, but it wants one and makes a §444 election. Which of the following tax years may Bruin adopt?
+Bruin Partners is formed in 2026, and all of its partners are calendar-year individuals. It has no business purpose for using a fiscal year, but it wants one, so it makes the fiscal-year election available to a partnership without a business purpose. Which of the following tax years may Bruin adopt?
 
 - A year ending January 31
   > A year ending January 31 defers 11 months of income for calendar-year partners. A §444 election allows a deferral of no more than three months.

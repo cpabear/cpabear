@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00784",
-  "hash": "746bfc911578",
+  "hash": "38daa16d1076",
   "answers": [
     {
-      "id": "MCQ-TCP-00784.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00784.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is 64%. Logan owns 30% himself. His wife, Priya, owns 10% directly and is treated as owning 24% through Kodiak Partners, and Logan is treated as owning all 34% she owns.\n\n**30%.** This counts only Logan's 300 shares. He is also treated as owning his wife's shares, including shares attributed to her from an entity.\n\n**40%.** This attributes Priya's own 100 shares to Logan but not the 240 she owns through Kodiak. Stock attributed from an entity is treated as actually owned, so it can be attributed again to family. The limit on a second round applies only to stock that reached someone through the family or partner rule.\n\n**64%.** This is the answer. Kodiak's 400 shares go to its partners in proportion, so Priya is treated as owning 60% × 400 = 240 shares. Her 100 + 240 = 340 shares are attributed to Logan, and with his own 300 he owns 640 of 1,000, or 64%.\n\n**80%.** This attributes all 400 of Kodiak's shares instead of Priya's 60% share of them: (300 + 100 + 400) ÷ 1,000. Entity attribution is proportionate to the owner's interest.\n\nAt 64%, Logan owns more than 50%, so he and Panda are related parties.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why can entity-attributed stock be attributed again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00784.mcq-concept.v1",
+      "id": "MCQ-TCP-00784.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how entity attribution and family attribution work together under §267(c).\n\nIn plain English, stock owned by a partnership is treated as owned by its partners in proportion to their interests. Once it lands on a partner, it counts as that partner's own stock, so it can move on to her family like any share she holds directly. What cannot move twice is stock that arrived through the family or partner rule.\n\n| Shares | Rule | Count |\n|---|---|---:|\n| Logan's own | Direct | 300 |\n| Priya's own | Family (spouse) | 100 |\n| Priya's share of Kodiak's stock, 60% × 400 | Entity to owner, then family | 240 |\n| Total | | 640 |\n\nThe last row is the one the question tests. The 240 shares reach Priya through entity attribution, which treats them as actually owned by her. The no-double-attribution limit does not apply to them, so family attribution carries them on to Logan, her husband.\n\n640 ÷ 1,000 = 64%, more than 50%, so Logan and Panda are related parties, and a loss on a sale between them would be disallowed. See [Entity Attribution](/tcp/property-transactions/related-party-transactions#entity-attribution).",
       "followups": [
@@ -24,10 +24,10 @@
         "How would Logan's 64% affect a loss sale to Panda?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00784.mcq-steps.v1",
+      "id": "MCQ-TCP-00784.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Start with Logan's direct shares.** 300.\n2. **Work out Priya's ownership first.** She owns 100 shares directly. Kodiak's 400 shares are attributed to its partners in proportion, so she is treated as owning 60% × 400 = 240. Priya's total: 100 + 240 = 340.\n3. **Check whether those 340 shares can move to Logan.** Her 100 are her own. The 240 came through entity attribution, which counts as actual ownership, so they can be attributed again.\n4. **Apply family attribution.** Logan is Priya's spouse, so add all 340: 300 + 340 = 640.\n5. **Convert.** 640 ÷ 1,000 = 64%.\n\nAnswer: 64%.\n\nBefore attributing a family member's shares, ask how that person came to own them. Shares that came from an entity pass along; shares that came through the family or partner rule stop.",
       "followups": [
@@ -36,12 +36,12 @@
         "What if Kodiak owned 200 Panda shares instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00784.mcq-explain-choices": 1,
-    "MCQ-TCP-00784.mcq-concept": 1,
-    "MCQ-TCP-00784.mcq-steps": 1
+    "MCQ-TCP-00784.mcq-explain-choices": 2,
+    "MCQ-TCP-00784.mcq-concept": 2,
+    "MCQ-TCP-00784.mcq-steps": 2
   }
 }

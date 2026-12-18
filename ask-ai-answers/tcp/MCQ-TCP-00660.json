@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00660",
-  "hash": "1efafc2c06fd",
+  "hash": "dbea93cde4d4",
   "answers": [
     {
-      "id": "MCQ-TCP-00660.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00660.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is Drew, an individual with a realized gain of $80,000. Section 1033(i) denies deferral for replacement property bought from a related person only to C corporations, partnerships more than 50% owned by C corporations, and other taxpayers whose realized gains from involuntary conversions for the year total more than $100,000.\n\n**Drew, an individual with a realized gain of $80,000.** This is the answer. An individual comes under the rule only when the year's realized gains from involuntary conversions exceed $100,000. Drew's $80,000 is below that, and he had no other conversions, so he may buy from a related person and still defer.\n\n**Bear Co., a C corporation with a realized gain of $40,000.** A C corporation cannot buy its replacement from a related person, however small its gain. The $100,000 threshold applies only to other taxpayers.\n\n**Casey, an individual with a realized gain of $150,000.** Casey's realized gains from involuntary conversions exceed $100,000, so the rule reaches her even though she is an individual.\n\n**Kodiak Partners, owned 70% by C corporations.** A partnership in which C corporations own more than 50% of the capital or profits interests is covered, whatever the size of its gain.\n\nThe one exception, for property the related person itself bought from an unrelated person during the replacement period, helps none of them: each seller has owned its property for many years.",
       "followups": [
@@ -12,10 +12,10 @@
         "What if Kodiak Partners were 40% owned by C corporations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00660.mcq-concept.v1",
+      "id": "MCQ-TCP-00660.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests the limit on buying §1033 replacement property from a related person.\n\nAn owner with a large deferred gain might buy its replacement from a relative or an affiliated company. The family as a whole would then have turned the related party's property into cash while the owner kept its gain deferred, and no new property would have entered the family. Section 1033(i) shuts this off for the taxpayers most able to arrange it.\n\nDeferral is denied when the replacement is bought from a related person (as defined in §267(b) or §707(b)(1)) by:\n\n- a C corporation,\n- a partnership in which C corporations own more than 50% of the capital or profits interests, or\n- any other taxpayer, including an individual, whose realized gains from involuntary conversions for the year total more than $100,000.\n\nThe rule does not apply to the extent the related person bought the property from an unrelated person during the replacement period.\n\n| Taxpayer | Covered? | Why | Can defer? |\n|---|---|---|---|\n| Drew, individual, $80,000 | No | Gains of $100,000 or less | Yes |\n| Bear Co., C corporation, $40,000 | Yes | Any C corporation | No |\n| Casey, individual, $150,000 | Yes | Gains over $100,000 | No |\n| Kodiak Partners, 70% C corporations | Yes | More than 50% owned by C corporations | No |\n\nSee [Replacement Property from a Related Party](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-from-a-related-party).",
       "followups": [
@@ -24,12 +24,12 @@
         "Why is there an exception for recently bought property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00660.mcq-explain-choices": 1,
-    "MCQ-TCP-00660.mcq-concept": 1,
+    "MCQ-TCP-00660.mcq-explain-choices": 2,
+    "MCQ-TCP-00660.mcq-concept": 2,
     "MCQ-TCP-00660.mcq-remember": 1
   }
 }

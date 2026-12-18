@@ -1,9 +1,9 @@
 {
   "question": "MCQ-REG-01243",
-  "hash": "3361c0fd018b",
+  "hash": "3ddee72a6b61",
   "answers": [
     {
-      "id": "MCQ-REG-01243.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01243.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $105,000; $0. On the sale of depreciated equipment, gain up to the depreciation taken is §1245 recapture, ordinary income included in ordinary business income; only gain above original cost is §1231 gain.\n\n**$80,000; ($10,000).** This compares the $50,000 price with the forklift's $60,000 cost and sees a $10,000 loss. Gain is measured against adjusted basis, and depreciation has reduced the basis to $60,000 - $35,000 = $25,000. The sale produces a gain, not a loss.\n\n**$80,000; $25,000.** This computes the $25,000 gain correctly but separately states all of it as §1231 gain. Gain up to the depreciation taken is recaptured as ordinary income first, and the whole gain is within the $35,000 of depreciation.\n\n**$105,000; $0.** This is the answer. The $25,000 gain is less than the $35,000 of depreciation, so all of it is §1245 recapture, added to ordinary business income: $80,000 + $25,000 = $105,000. The price did not exceed the $60,000 cost, so nothing is left for §1231.\n\n**$115,000; ($10,000).** This recaptures all $35,000 of depreciation and reports the $10,000 difference as a §1231 loss. Recapture is limited to the gain actually realized, so a sale at a $25,000 gain cannot produce $35,000 of ordinary income and a loss.\n\n| Piece of the gain | Amount | Where it goes |\n|---|---|---|\n| Up to depreciation taken (lesser of $25,000 or $35,000) | $25,000 | Ordinary business income |\n| Above original cost | $0 | Separately stated §1231 gain |",
       "followups": [
@@ -12,10 +12,10 @@
         "Is the recapture part of a partner's self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01243.mcq-concept.v1",
+      "id": "MCQ-REG-01243.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how a partnership splits gain on the sale of business equipment between ordinary income and §1231 gain.\n\n**The idea.** Depreciation deductions reduced ordinary income in earlier years. When equipment sells for more than its depreciated basis, part of the gain simply gives back those deductions, so the tax law treats that part as ordinary income. Only appreciation above what the equipment cost is §1231 gain.\n\n**The rule.** Gain up to the depreciation taken is §1245 recapture, which the partnership computes on Form 4797 and includes in ordinary business income. Gain above the recapture, which arises only when the price exceeds original cost, is §1231 gain, separately stated so each partner can net it with his or her own §1231 items. A loss has no recapture and is a separately stated §1231 loss.\n\n**Applied here.** The forklift's adjusted basis is $60,000 - $35,000 = $25,000, and the $50,000 price gives a $25,000 gain. Recapture is the lesser of the gain and the depreciation, so all $25,000 is ordinary income, and ordinary business income rises from $80,000 to $105,000. The price is below the $60,000 cost, so there is no §1231 gain.\n\nSee [Sales of business property](/reg/taxation-of-entities/general-partnership#sales-of-business-property).",
       "followups": [
@@ -24,10 +24,10 @@
         "What happens if the equipment is sold at a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01243.mcq-steps.v1",
+      "id": "MCQ-REG-01243.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute adjusted basis.** $60,000 cost - $35,000 depreciation = $25,000.\n2. **Compute the gain.** $50,000 price - $25,000 basis = $25,000.\n3. **Find the §1245 recapture.** The lesser of the gain ($25,000) and the depreciation taken ($35,000): $25,000.\n4. **Find the §1231 gain.** Gain left after recapture: $25,000 - $25,000 = $0. The price did not exceed the $60,000 cost, which confirms it.\n5. **Add the recapture to ordinary business income.** $80,000 + $25,000 = $105,000.\n\nAnswer: $105,000; $0. Exam habit: recapture can never exceed the gain, so compute the gain before splitting it.",
       "followups": [
@@ -36,12 +36,12 @@
         "Where does Polar compute the recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-REG-01243.mcq-explain-choices": 1,
-    "MCQ-REG-01243.mcq-concept": 1,
-    "MCQ-REG-01243.mcq-steps": 1
+    "MCQ-REG-01243.mcq-explain-choices": 2,
+    "MCQ-REG-01243.mcq-concept": 2,
+    "MCQ-REG-01243.mcq-steps": 2
   }
 }

@@ -1,9 +1,9 @@
 {
   "question": "MCQ-TCP-00766",
-  "hash": "6da5029b1793",
+  "hash": "8e7a1aed509d",
   "answers": [
     {
-      "id": "MCQ-TCP-00766.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00766.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is $50,000; $200,000. Under §1033, Grizzly recognizes gain only on the part of the award it did not reinvest, and the deferred gain reduces the replacement's basis.\n\n**$50,000; $200,000.** This is the answer. The realized gain is $500,000 - $200,000 = $300,000. Grizzly reinvested $450,000 of the $500,000 award, so it recognizes $500,000 - $450,000 = $50,000, a §1231 gain. The other $300,000 - $50,000 = $250,000 is deferred, and the office building's basis is $450,000 - $250,000 = $200,000.\n\n**$50,000; $400,000.** This reduces the building's cost by the gain recognized: $450,000 - $50,000. The replacement's basis is its cost less the gain deferred.\n\n**$50,000; $450,000.** This records the building at cost. The $250,000 of deferred gain reduces the replacement's basis.\n\n**$300,000; $450,000.** This treats the office building as failing the replacement test because it does not serve the same function as a parking lot. For condemned real property held for business or investment, any like-kind real property qualifies, and an office building is like-kind to land.\n\nThe timing works too. For condemned business real property, the replacement period runs three years after the close of the first tax year in which gain is realized, to December 31, 2029, so a 2027 purchase is in time. The condemnation is reported on Form 4797, not Form 4684.",
       "followups": [
@@ -12,10 +12,10 @@
         "Why must the election and reduced basis reach the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00766.mcq-concept.v1",
+      "id": "MCQ-TCP-00766.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests §1033 deferral for a condemnation, and the two ways condemned real property is treated more generously than a casualty.\n\nWhen property is condemned, the owner can defer the gain by reinvesting the award. Gain is recognized only to the extent the award exceeds the cost of the replacement, and the deferred gain reduces the replacement's basis, so the gain is postponed, not forgiven.\n\nFor condemned real property held for business or investment, two rules are looser than for a casualty:\n\n| Rule | Casualty or theft | Condemned business or investment real property |\n|---|---|---|\n| Replacement period | Two years after the end of the year the gain is realized | Three years after the close of the first tax year in which gain is realized |\n| Qualifying replacement | Similar property | Any like-kind real property |\n\nGrizzly's numbers:\n\n| Grizzly | Amount |\n|---|---:|\n| Award | $500,000 |\n| Adjusted basis | (200,000) |\n| Realized gain | $300,000 |\n| Recognized: award not reinvested, $500,000 - $450,000 | $50,000 |\n| Deferred | $250,000 |\n| Building's basis: $450,000 - $250,000 | $200,000 |\n\nAn office building is like-kind to land, so it qualifies even though it serves a different function, and Grizzly has until December 31, 2029. The answer is $50,000; $200,000. See [Condemnations Are Not Casualties](/tcp/property-transactions/how-to-review-asset-disposition-schedules#condemnations-are-not-casualties).",
       "followups": [
@@ -24,10 +24,10 @@
         "What if Grizzly had bought the building in 2030?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00766.mcq-steps.v1",
+      "id": "MCQ-TCP-00766.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Compute the realized gain.** $500,000 award - $200,000 basis = $300,000.\n2. **Check the replacement.** An office building is like-kind real property, which qualifies for condemned business real property, and 2027 is within the period ending December 31, 2029.\n3. **Compute the gain recognized.** Award not reinvested: $500,000 - $450,000 = $50,000, less than the $300,000 realized, so $50,000.\n4. **Compute the deferred gain.** $300,000 - $50,000 = $250,000.\n5. **Compute the replacement's basis.** $450,000 - $250,000 = $200,000.\n6. **Answer in the order asked.** $50,000; $200,000.\n\nA quick check on any §1033 basis: the replacement's basis equals the old basis plus any money invested beyond the award. Grizzly invested less than the award, so the basis equals the old $200,000.",
       "followups": [
@@ -36,12 +36,12 @@
         "Where does Grizzly report the $50,000 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-18"
     }
   ],
   "versions": {
-    "MCQ-TCP-00766.mcq-explain-choices": 1,
-    "MCQ-TCP-00766.mcq-concept": 1,
-    "MCQ-TCP-00766.mcq-steps": 1
+    "MCQ-TCP-00766.mcq-explain-choices": 2,
+    "MCQ-TCP-00766.mcq-concept": 2,
+    "MCQ-TCP-00766.mcq-steps": 2
   }
 }

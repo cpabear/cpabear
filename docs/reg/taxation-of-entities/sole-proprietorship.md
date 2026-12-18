@@ -482,7 +482,7 @@ In 2026, Nora sells the assets of Polar Supply, the sole proprietorship she has 
 | Land used as the customer parking lot, bought six years ago | 80,000 | 50,000 |
 | Goodwill Nora built up herself | 50,000 | 0 |
 
-What amount of Nora's gain on the sale is §1231 gain?
+What amount of Nora's gain on the sale is Section 1231 gain?
 
 - \$30,000
   > This counts only the land and treats the whole equipment gain as depreciation recapture. Recapture is limited to the \$25,000 of depreciation taken; the \$10,000 by which the price exceeds cost is §1231 gain.
