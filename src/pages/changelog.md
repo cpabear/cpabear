@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Right and wrong at a glance in Ask AI.** When Ask AI explains why each answer choice is right or wrong, each choice now starts with a green check or a red x, and the choice itself is in the same green or red.
 - **Larger text.** Chapter text is a little larger by default on every screen. The text size slider in the reader settings now runs from 80% to 140%, so it can also make text smaller than before.
 - **A roomier Ask AI.** On a computer, drag the left edge of the Ask AI panel to make it wider or narrower; it keeps the width you choose, and a double-click on the edge sets it back. Its questions and answers are now in the same sans-serif type as the rest of the panel, a little larger. Suggested questions sit under a "Suggested questions" heading, and a polar bear with a crystal ball waits in the panel before your first question. The reminder that answers can be wrong sits behind an info button beside the panel's name, and Sign out is in the account menu only, which leaves more room for the chat.
 - **A simpler answer to each practice question.** Right and wrong answers are marked with softer green and red, the explanations under the choices are no longer in boxes, Try again sits in the corner of the answer you picked, and the suggested questions for Ask AI sit under the explanation of the choice you picked, with "Ask your own question" after them. While the Ask AI panel is open, the question's Ask AI button closes it.

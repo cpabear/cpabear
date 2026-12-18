@@ -22,12 +22,6 @@ import {
   EXPLAIN_CHOICES_PRESET,
 } from "../src/components/AskAI/saved";
 
-/** The chapters whose "Explain why each answer choice is right or wrong"
- *  answers are served with marks, which the panel draws as a green check or
- *  a red x beside each choice, with the choice in the same color. A pilot:
- *  once it is settled, every chapter gets them. */
-const CHOICE_MARK_PAGES = new Set(["far-introduction"]);
-
 // The book's text for Ask AI. The chat API (worker/) never trusts page text
 // from the browser: the browser names the page, section, and question the
 // reader is looking at, and the Worker reads their text from the files this
@@ -418,10 +412,11 @@ export function writeSavedAnswers(
       const served: SavedAnswers = {
         question: id,
         answers: file.answers.map(({ id: answerId, preset, text, followups, model }) => {
+          // An answer that explains each choice says which are right and
+          // wrong, which the panel draws as a green check or a red x beside
+          // each choice, with the choice in the same color.
           const marks =
-            preset === EXPLAIN_CHOICES_PRESET && CHOICE_MARK_PAGES.has(question.page)
-              ? choiceMarks(text, question.choices)
-              : null;
+            preset === EXPLAIN_CHOICES_PRESET ? choiceMarks(text, question.choices) : null;
           return {
             id: answerId,
             preset,
