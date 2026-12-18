@@ -64,6 +64,8 @@ const URL_ERRORS: Record<string, string> = {
   INVALID_TOKEN: "This link has expired or was already used. Ask for a new one.",
   invalid_token: "This link has expired or was already used. Ask for a new one.",
   token_expired: "This link has expired. Ask for a new one.",
+  banned: "This account has been suspended.",
+  BANNED_USER: "This account has been suspended.",
 };
 const URL_ERROR_FALLBACK = "Something went wrong while signing in. Try again.";
 
@@ -132,8 +134,9 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
           </div>
           {mode === "sign-in" || mode === "sign-up" ? (
             <p className={styles.note}>
-              Your questions and {ASK_AI_NAME}&apos;s answers are saved to improve it. The
-              book itself needs no account.
+              Your questions and {ASK_AI_NAME}&apos;s answers are saved to improve it, and
+              the chapters you read go in a history you can pause or clear. The book itself
+              needs no account.
             </p>
           ) : null}
         </div>

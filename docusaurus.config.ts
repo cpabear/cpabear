@@ -188,6 +188,7 @@ const config: Config = {
   clientModules: [
     "./src/clientModules/tableLayout.ts",
     "./src/clientModules/sidebarScroll.ts",
+    "./src/clientModules/history.ts",
   ],
 
   plugins: [

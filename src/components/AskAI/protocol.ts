@@ -164,6 +164,10 @@ export type Status = {
     plan: string;
     /** Admins have no daily limit. */
     admin: boolean;
+    /** Whether an admin is browsing as this reader (the admin pages'
+     *  Impersonate), which the navbar and a bar at the foot of the window
+     *  show. */
+    impersonating: boolean;
   } | null;
   usage: Usage | null;
 };

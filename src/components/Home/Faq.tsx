@@ -3,6 +3,7 @@ import Link from "@docusaurus/Link";
 import { Accordion } from "@base-ui/react/accordion";
 import { ChevronDown } from "lucide-react";
 import { LIMITS } from "@site/src/components/AskAI/protocol";
+import { HISTORY } from "@site/src/components/Dashboard/protocol";
 import { floorTo, useHomeContent } from "./shared";
 import styles from "./styles.module.css";
 
@@ -21,7 +22,7 @@ function useItems(): Item[] {
     },
     {
       q: "Do I need an account?",
-      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions.`,
+      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters and practice sets you read for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },
     {
       q: "Which exam does CPA Bear follow?",

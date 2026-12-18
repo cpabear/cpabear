@@ -1,28 +1,37 @@
 import { API, type Status } from "../src/components/AskAI/protocol";
-import { configuredProviders, currentUser, getAuth } from "./auth";
+import { DASHBOARD_API } from "../src/components/Dashboard/protocol";
+import { handleAccount } from "./account";
+import { handleAdminUsers } from "./admin";
+import { configuredProviders, currentUser, getAuth, signInReady } from "./auth";
 import { handleChat, isAvailable } from "./chat";
 import { emailConfigured } from "./email";
 import type { Env } from "./env";
 import { handleFeedback } from "./feedback";
+import { handleHistory } from "./history";
 import { apiError, json, onOwnHost } from "./http";
 import { isAdmin, planOf, questionLimit } from "./plans";
 import { readUsage } from "./usage";
 
 // The book's Worker. Static assets serve every page; wrangler.jsonc sends
-// only /api/* here (run_worker_first), for Ask AI:
+// only /api/* here (run_worker_first), for Ask AI and readers' accounts:
 //
 //   /api/auth/*           sign-in with Google, GitHub, or an email and
-//                         password (better-auth)
+//                         password (better-auth), and its admin routes
 //   /api/ask-ai/status    whether Ask AI is set up, the reader, and their
 //                         questions left today
 //   /api/ask-ai/chat      ask a question; the answer streams back
 //   /api/ask-ai/feedback  rate an answer
+//   /api/account          the account page (worker/account.ts)
+//   /api/history          the reader's reading history (worker/history.ts)
+//   /api/admin/users      the admin pages' list of readers (worker/admin.ts)
 //
-// See "Ask AI" in AGENTS.md for the setup.
+// See "Ask AI" and "Accounts" in AGENTS.md for the setup.
 
 async function handleStatus(request: Request, env: Env): Promise<Response> {
   const available = isAvailable(request, env);
-  const user = available ? await currentUser(request, env) : null;
+  // The reader is named whenever sign-in works, even while Ask AI itself is
+  // not set up, so the navbar can show their account.
+  const user = signInReady(request, env) ? await currentUser(request, env) : null;
   const status: Status = {
     available,
     providers: available ? configuredProviders(env) : [],
@@ -35,6 +44,7 @@ async function handleStatus(request: Request, env: Env): Promise<Response> {
           image: user.image,
           plan: planOf(user),
           admin: isAdmin(user, env),
+          impersonating: user.impersonatedBy !== null,
         }
       : null,
     usage: user ? await readUsage(env, user.id, questionLimit(user, env)) : null,
@@ -60,6 +70,18 @@ export default {
       }
       if (pathname === API.feedback && request.method === "POST") {
         return await handleFeedback(request, env);
+      }
+      if (pathname === DASHBOARD_API.account && request.method === "GET") {
+        return await handleAccount(request, env);
+      }
+      if (pathname === DASHBOARD_API.adminUsers && request.method === "GET") {
+        return await handleAdminUsers(request, env);
+      }
+      if (pathname === DASHBOARD_API.history || pathname === DASHBOARD_API.historySettings) {
+        if (!signInReady(request, env)) {
+          return apiError(503, "unavailable", "Sign-in is not set up yet.");
+        }
+        return await handleHistory(request, env, pathname);
       }
       return apiError(404, "not-found", "Not found.");
     } catch (error) {
