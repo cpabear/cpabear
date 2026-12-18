@@ -1,7 +1,8 @@
 import { themes as prismThemes } from "prism-react-renderer";
-import { chmodSync, existsSync, mkdirSync, statSync } from "node:fs";
+import { existsSync, statSync } from "node:fs";
 import { readdir, rm, stat } from "node:fs/promises";
-import { dirname, join, resolve } from "node:path";
+import { homedir } from "node:os";
+import { dirname, join } from "node:path";
 import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
@@ -25,28 +26,23 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
 
-// Docusaurus minifies each page's HTML with @swc/html, a native addon that
-// unpacks itself into a cache folder. It uses the folder only when no other
-// user can write to it or to any folder above it, and on Cloudflare's build
-// machines the default folders fail that check, so it fails to load. Give it
-// a private folder in .docusaurus instead. If it still cannot load,
-// Docusaurus minifies with html-minifier-terser, which takes about 6 seconds
-// longer and leaves the pages about 7% larger. See "Build time and caches"
-// in AGENTS.md.
+// Docusaurus minifies each page's HTML with @swc/html where its native addon
+// loads, and otherwise with html-minifier-terser, which takes about 6 seconds
+// longer and leaves the pages about 7% larger. The addon unpacks itself into
+// a cache folder and refuses one that another user could write to, or that
+// sits under such a folder. On Cloudflare's build machines another user owns
+// `/`, so it never loads there, and the build log says why. See "Build time
+// and caches" in AGENTS.md.
 function swcHtmlMinifierLoads(): boolean {
-  const folder = process.env.SWC_NATIVE_BINDING_CACHE || resolve(".docusaurus/swc-native");
   try {
-    if (!process.env.SWC_NATIVE_BINDING_CACHE) {
-      mkdirSync(folder, { recursive: true, mode: 0o700 });
-      chmodSync(folder, 0o700);
-      process.env.SWC_NATIVE_BINDING_CACHE = folder;
-    }
     require("@swc/html");
     return true;
   } catch (error) {
     // Docusaurus reads the config more than once; warn the first time.
     if (!process.env.CPABEAR_SWC_HTML_WARNED) {
       process.env.CPABEAR_SWC_HTML_WARNED = "1";
+      const folder =
+        process.env.SWC_NATIVE_BINDING_CACHE || process.env.XDG_CACHE_HOME || join(homedir(), ".cache");
       console.warn(
         `[swc html] The SWC HTML minifier did not load, so pages are minified with html-minifier-terser: ${(error as Error).message}. ${openFolderAbove(folder)}`,
       );
@@ -68,7 +64,7 @@ function openFolderAbove(folder: string): string {
         return `${dir} is mode ${(mode & 0o7777).toString(8)} and owned by uid ${owner}; the build runs as uid ${uid}.`;
       }
     } catch {
-      // A folder that cannot be read is skipped.
+      // A folder that does not exist yet, or cannot be read, is skipped.
     }
     if (dirname(dir) === dir) return `No folder above ${folder} looks writable by another user.`;
   }
