@@ -100,6 +100,8 @@ cpabear/
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
 │   ├── illustration-styles/  # The script that makes the sample illustration styles, and their manifest
 │   └── research/             # Research notes for agents, such as how CPA exam questions are written
+├── flashcards/               # Flashcard decks (a prototype): recall cards written for a chapter, at the chapter's path (see Flashcards)
+│   └── far/                  # flashcards/far/assets/inventory.md for docs/far/assets/inventory.md
 ├── practice/                 # Practice sets: multiple-choice questions kept apart from the book, one set per chapter (see Practice Sets)
 │   ├── far/                  # Same paths as the chapters in docs/ (practice/far/assets/inventory.mdx)
 │   └── ...
@@ -118,6 +120,7 @@ cpabear/
 │   │   ├── Auth/             # The sign-in pages, shared by /sign-in, /sign-up, /forgot-password, /reset-password, and their globe of bears
 │   │   ├── Dashboard/        # The account and admin pages (/account, /account/history, /admin, /admin/test-users), and the bar shown while an admin impersonates a reader
 │   │   ├── FinancialStatement/ # Financial statements from `statement` fences, set as they are printed
+│   │   ├── Flashcards/       # Flashcards (a prototype): /flashcards and each chapter's deck, the scheduler, and its stylesheet
 │   │   ├── IllustrationStyles/ # The /dev/illustration-styles page for comparing illustration styles
 │   │   ├── Home/             # The home page's sections, after Dataslope's home page, and their stylesheet
 │   │   ├── JournalEntry/     # Journal entries from `journal` fences, with account type labels
@@ -168,6 +171,7 @@ cpabear/
 ├── plugins/
 │   ├── ask-ai-context.ts     # Writes each chapter's text, each question's parts, and the saved answers for Ask AI (build/ask-ai-context/)
 │   ├── bear-gallery.ts       # Adds /dev/bears, with the files in brand/bears
+│   ├── flashcards.ts         # Adds /flashcards and a deck page for each chapter; reads and checks the decks in flashcards/
 │   ├── book-refs.ts          # Checks page uids, heading IDs, and question IDs; writes refs.json and /ref/ redirects
 │   ├── book-version.ts       # The book version: the date of the commit being built
 │   ├── home-content.ts       # Gives the home page its figures and sample questions, read from the chapters
@@ -550,6 +554,15 @@ A reader who signs in (see Sign-in under [Ask AI](#ask-ai)) has an account page,
 - **Impersonation.** While an admin browses as a reader, the status (`/api/ask-ai/status`) says so, the navbar's account menu and a bar at the foot of each page offer Stop impersonating, and `worker/auth.ts` refuses every change to the account (deleting it, linking or unlinking a sign-in method, changing the email, name, or password). The reader's history is not recorded or changed, and the admin pages and their endpoints are closed until the admin stops.
 - **Navbar.** The account menu lists Account, History, and, for admins, Admin, then Stop impersonating while impersonating, then Sign out. In the phone drawer, the reader's name and email link to `/account`.
 - **Setup.** `migrations/0003_history.sql` adds the history tables. While the book is in development, apply it to the shared database once with `npx wrangler d1 execute cpabear-db --remote --file migrations/0003_history.sql`, and locally with `npx wrangler d1 migrations apply cpabear-db --local`. The pages need sign-in to be set up and nothing more; without it, they say accounts are not available.
+
+## Flashcards
+
+Flashcards are a prototype: `/flashcards` lists a deck for every chapter, by exam section and part of the book, and `/flashcards/<chapter's path>` (`/flashcards/far/assets/inventory`) studies one. Nothing in the navigation links to them yet. `plugins/flashcards.ts` adds the pages, and `src/components/Flashcards` draws them. Both pages carry `noindex, nofollow`, and Pagefind skips them.
+
+- **What a deck holds.** A chapter's deck has three kinds of card. Its multiple-choice questions, in the chapter and in its practice set, are answered by picking a choice, as in the book, with each choice's explanation and the overall explanation after. Its open-ended practice questions flip to their answers. Its key ideas are recall cards written for the deck: a short question on the front and the answer on the back. The plugin puts only the questions' IDs in the page; the browser reads their text from the files the build writes for Ask AI (`/ask-ai-context/questions/`, `loadCards` in `cards.ts`), so the deck pages carry no second copy of the book's questions, and on the dev server they need the Worker beside it (see Local development under [Ask AI](#ask-ai)).
+- **Deck files.** A chapter's key ideas are in `flashcards/`, at the chapter's own path with a `.md` extension (`flashcards/far/assets/inventory.md` for `docs/far/assets/inventory.md`). The front matter names the chapter (`chapter: far-inventory`). Each card starts with `## <card-id>`, lowercase words joined by hyphens and unique in the deck, which names the card for good, so a reader's progress follows it through rewording. Under it, an optional `section: <heading-id>` line names the part of the chapter the card tests, which the back links to; then the front, a line of `???`, and the back. Both sides are the book's Markdown: escaped dollar signs, math between single dollar signs, tables, and `journal` and `statement` fences, with a type code on every journal line. Write a card as the chapter teaches the point: one idea, a front that asks one thing, and a back of a sentence or a short paragraph, an entry, or a computation. The build fails on a deck whose chapter is wrong, a card without a front, a back, or a `???` line, a repeated or malformed card ID, a section the chapter does not have, or a deck file with no chapter at its path (the dev server warns instead).
+- **Studying.** The deck's page counts its new, due, and learned cards and keeps the reader's options in `localStorage` (`cpabear-flashcards-options`): which kinds of card, how many new cards a session (10, 20, 50, or all), and whether to shuffle. A session shows due cards, then new ones. After each card the reader grades their recall: Again, Hard, Good, or Easy, each showing when the card would come back. `schedule.ts` sets that, after SM-2: a new card returns in 1, 3, or 7 days, a remembered card's interval grows by its ease (2.5 at first, lowered by Hard and raised by Easy), and Again brings the card back three cards later and counts it as due until it is remembered. A multiple-choice card suggests Good when the reader picked the answer and Again when not; Space takes the suggested grade. Progress is kept per card in `localStorage` (`cpabear-flashcards`). Keys: Space or Enter shows the answer, 1 to 4 (or A to D) pick a choice, 1 to 4 grade, Z undoes the last grade, and Escape ends the session. On touch screens a revealed card can be swiped, right for Good and left for Again. The end of a session sums up the grades and offers the cards the reader missed again.
+- **Design.** The pages follow the practice pages: one column in Inter, with no fills and as few rules as will do, faint ones. The card is the one surface: the page color with a soft shadow in light mode, and a step lighter than the page in dark mode, with no border. A recall card turns over in 3D to its back (at once for readers who prefer reduced motion), which repeats the front quietly over a faint rule. Card text is the book's, Source Serif 4 through `.markdown` at the reader's text size; a multiple-choice card is Inter, a little smaller, with choice rows that turn green or red like the book's questions. The grade buttons stick to the bottom of the window, with the suggested grade filled. Set in `src/components/Flashcards/styles.module.css`.
 
 ## Sidebar Configuration
 
