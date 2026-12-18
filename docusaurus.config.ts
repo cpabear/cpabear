@@ -1,7 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
-import { chmodSync, existsSync, mkdirSync } from "node:fs";
+import { chmodSync, existsSync, mkdirSync, statSync } from "node:fs";
 import { readdir, rm, stat } from "node:fs/promises";
-import { join, resolve } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
@@ -34,9 +34,9 @@ const repository = "https://github.com/cpabear/cpabear";
 // longer and leaves the pages about 7% larger. See "Build time and caches"
 // in AGENTS.md.
 function swcHtmlMinifierLoads(): boolean {
+  const folder = process.env.SWC_NATIVE_BINDING_CACHE || resolve(".docusaurus/swc-native");
   try {
     if (!process.env.SWC_NATIVE_BINDING_CACHE) {
-      const folder = resolve(".docusaurus/swc-native");
       mkdirSync(folder, { recursive: true, mode: 0o700 });
       chmodSync(folder, 0o700);
       process.env.SWC_NATIVE_BINDING_CACHE = folder;
@@ -44,10 +44,33 @@ function swcHtmlMinifierLoads(): boolean {
     require("@swc/html");
     return true;
   } catch (error) {
-    console.warn(
-      `[swc html] The SWC HTML minifier did not load, so pages are minified with html-minifier-terser: ${(error as Error).message}`,
-    );
+    // Docusaurus reads the config more than once; warn the first time.
+    if (!process.env.CPABEAR_SWC_HTML_WARNED) {
+      process.env.CPABEAR_SWC_HTML_WARNED = "1";
+      console.warn(
+        `[swc html] The SWC HTML minifier did not load, so pages are minified with html-minifier-terser: ${(error as Error).message}. ${openFolderAbove(folder)}`,
+      );
+    }
     return false;
+  }
+}
+
+// Names the first folder at or above `folder` that another user could write
+// to, the check that keeps the SWC addon from loading, for the warning above.
+function openFolderAbove(folder: string): string {
+  const uid = process.getuid?.() ?? -1;
+  for (let dir = folder; ; dir = dirname(dir)) {
+    try {
+      const { mode, uid: owner } = statSync(dir);
+      const sticky = (mode & 0o1000) !== 0 && owner === 0;
+      const open = (mode & 0o022) !== 0 || (owner !== uid && owner !== 0);
+      if (open && !sticky) {
+        return `${dir} is mode ${(mode & 0o7777).toString(8)} and owned by uid ${owner}; the build runs as uid ${uid}.`;
+      }
+    } catch {
+      // A folder that cannot be read is skipped.
+    }
+    if (dirname(dir) === dir) return `No folder above ${folder} looks writable by another user.`;
   }
 }
 
