@@ -1,5 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
-import { existsSync } from "node:fs";
+import { chmodSync, existsSync, mkdirSync } from "node:fs";
+import { readdir, rm, stat } from "node:fs/promises";
+import { join, resolve } from "node:path";
 import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
@@ -22,6 +24,32 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // in refs.json.
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
+
+// Docusaurus minifies each page's HTML with @swc/html, a native addon that
+// unpacks itself into a cache folder. It uses the folder only when no other
+// user can write to it or to any folder above it, and on Cloudflare's build
+// machines the default folders fail that check, so it fails to load. Give it
+// a private folder in .docusaurus instead. If it still cannot load,
+// Docusaurus minifies with html-minifier-terser, which takes about 6 seconds
+// longer and leaves the pages about 7% larger. See "Build time and caches"
+// in AGENTS.md.
+function swcHtmlMinifierLoads(): boolean {
+  try {
+    if (!process.env.SWC_NATIVE_BINDING_CACHE) {
+      const folder = resolve(".docusaurus/swc-native");
+      mkdirSync(folder, { recursive: true, mode: 0o700 });
+      chmodSync(folder, 0o700);
+      process.env.SWC_NATIVE_BINDING_CACHE = folder;
+    }
+    require("@swc/html");
+    return true;
+  } catch (error) {
+    console.warn(
+      `[swc html] The SWC HTML minifier did not load, so pages are minified with html-minifier-terser: ${(error as Error).message}`,
+    );
+    return false;
+  }
+}
 
 // The practice sets: multiple-choice questions kept apart from the book,
 // one set for each chapter, in practice/ with the same paths as the
@@ -55,13 +83,10 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    // The v4 flag turns on every Docusaurus Faster option except the one
-    // turned off here. The SWC HTML minifier's native addon must unpack itself
-    // into a cache folder that no other user can write to, a check that fails
-    // on Cloudflare's build machines. Docusaurus falls back to
-    // html-minifier-terser.
+    // The v4 flag turns on every Docusaurus Faster option. The SWC HTML
+    // minifier stays on only where it loads (see swcHtmlMinifierLoads).
     faster: {
-      swcHtmlMinimizer: false,
+      swcHtmlMinimizer: swcHtmlMinifierLoads(),
     },
   },
 
@@ -211,6 +236,43 @@ const config: Config = {
     // /dev/illustration-styles: sample illustration styles, for choosing one
     // for the book's pictures.
     illustrationStyles,
+    // Keep Rspack's persistent cache in .docusaurus/rspack-cache instead of
+    // node_modules/.cache/rspack. Cloudflare's build cache saves both folders
+    // but restores them before `npm clean-install`, which deletes
+    // node_modules, so only this one is still there when the build runs.
+    // See "Build time and caches" in AGENTS.md.
+    (context) => {
+      const folder = join(context.generatedFilesDir, "rspack-cache");
+      const started = Date.now();
+      return {
+        name: "rspack-cache-folder",
+        configureWebpack(config) {
+          // webpack's types do not know Rspack's persistent cache.
+          const cache = (config.experiments as { cache?: unknown } | undefined)?.cache;
+          if (cache && typeof cache === "object" && "type" in cache && cache.type === "persistent") {
+            Object.assign(cache, { storage: { type: "filesystem", directory: folder } });
+          }
+          return {};
+        },
+        // In CI (Workers Builds and GitHub Actions set CI), delete the caches
+        // this build did not write, which an earlier Docusaurus version or
+        // set of swizzled components left behind (Rspack starts a new folder
+        // for each), so the saved cache does not grow. Each build rewrites
+        // its folders' storage_meta. Local builds keep the dev server's.
+        async postBuild() {
+          if (!process.env.CI) return;
+          const entries = await readdir(folder, { withFileTypes: true }).catch(() => []);
+          for (const entry of entries) {
+            if (!entry.isDirectory() || entry.name.startsWith(".")) continue;
+            const meta = await stat(join(folder, entry.name, "storage_meta")).catch(() => null);
+            if (!meta || meta.mtimeMs < started) {
+              await rm(join(folder, entry.name), { recursive: true, force: true });
+              console.log(`[rspack cache] Deleted unused cache ${entry.name}`);
+            }
+          }
+        },
+      };
+    },
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context
     // (the book's text for Ask AI, from the last build), which only the
