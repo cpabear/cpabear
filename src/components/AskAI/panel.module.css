@@ -516,6 +516,51 @@
   margin-top: 0.25em;
 }
 
+/* In an answer that explains each choice, each choice's paragraph hangs
+   from a mark like the practice question's: a solid green circle with a
+   check for the right answer, a red one with an x for the others. The bold
+   label that names the choice takes the deeper right or wrong text color.
+   Drawn as SVG rather than emoji, so it looks the same on every system. */
+.answer .choiceItem {
+  position: relative;
+  padding-left: 1.625em;
+}
+
+.choiceMark {
+  position: absolute;
+  left: 0;
+  top: 0.2375em; /* centered on the first line: (1.6em - 1.125em) / 2 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.125em;
+  height: 1.125em;
+  border-radius: 50%;
+}
+
+.choiceMark svg {
+  width: 0.6875em;
+  height: 0.6875em;
+}
+
+.choiceItem[data-mark="right"] .choiceMark {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.choiceItem[data-mark="wrong"] .choiceMark {
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.choiceItem[data-mark="right"] > strong:first-of-type {
+  color: var(--cpab-right);
+}
+
+.choiceItem[data-mark="wrong"] > strong:first-of-type {
+  color: var(--cpab-wrong);
+}
+
 .answer h1,
 .answer h2,
 .answer h3,

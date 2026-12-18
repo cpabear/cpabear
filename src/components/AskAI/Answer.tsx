@@ -10,8 +10,10 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import Link from "@docusaurus/Link";
+import { Check, X } from "lucide-react";
 import JournalEntry from "@site/src/components/JournalEntry";
 import FinancialStatement from "@site/src/components/FinancialStatement";
+import type { ChoiceMarks } from "./saved";
 import styles from "./panel.module.css";
 
 // An answer from Ask AI, in Markdown, set like the book: tables, math
@@ -53,18 +55,64 @@ function codeOf(children: ReactNode): { lang: string | null; text: string } {
   return { lang, text };
 }
 
+type Position = { start?: { offset?: number }; end?: { offset?: number } };
+type HastNode = {
+  type: string;
+  tagName?: string;
+  position?: Position;
+  children?: HastNode[];
+};
+
+/** The bold label a paragraph opens with, as the Markdown has it between
+ *  its asterisks, or null. Read from the source by position, so it matches
+ *  the keys of ChoiceMarks exactly. */
+function openingLabel(node: HastNode | undefined, text: string): string | null {
+  const first = node?.children?.[0];
+  if (first?.type !== "element" || first.tagName !== "strong") return null;
+  const start = first.position?.start?.offset;
+  const end = first.position?.end?.offset;
+  if (start === undefined || end === undefined) return null;
+  const raw = text.slice(start, end);
+  return raw.startsWith("**") && raw.endsWith("**") ? raw.slice(2, -2) : null;
+}
+
 export default function Answer({
   text,
   streaming,
+  marks,
   onNavigate,
 }: {
   text: string;
   /** While the answer is still arriving, a journal or statement may be
    *  half written, so it shows as plain text until the answer is done. */
   streaming: boolean;
+  /** For an answer that explains each choice: each choice's paragraph gets
+   *  a green check or a red x, and its bold label the same color. */
+  marks?: ChoiceMarks | null;
   onNavigate?: () => void;
 }): React.JSX.Element {
   const components: Components = {
+    p({ node, children }) {
+      const label = marks ? openingLabel(node as HastNode | undefined, text) : null;
+      const mark = label !== null ? marks?.[label] : undefined;
+      if (!mark) return <p>{children}</p>;
+      return (
+        <p className={styles.choiceItem} data-mark={mark}>
+          <span
+            className={styles.choiceMark}
+            role="img"
+            aria-label={mark === "right" ? "Correct choice:" : "Incorrect choice:"}
+          >
+            {mark === "right" ? (
+              <Check strokeWidth={3.5} aria-hidden />
+            ) : (
+              <X strokeWidth={3.5} aria-hidden />
+            )}
+          </span>
+          {children}
+        </p>
+      );
+    },
     pre({ children }) {
       const { lang, text: code } = codeOf(children);
       if (!streaming && (lang === "journal" || lang === "statement")) {

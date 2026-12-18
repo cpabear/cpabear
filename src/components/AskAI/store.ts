@@ -13,6 +13,7 @@ import {
 import { presetById, type Preset } from "./presets";
 import {
   savedAnswersPath,
+  type ChoiceMarks,
   type SavedAnswer,
   type SavedAnswers,
   type SavedTurn,
@@ -116,6 +117,10 @@ export type AssistantMessage = {
    *  API: its ID, which ratings go to, and the reader's pick when they
    *  asked. The next question to the API names it, so the chat keeps it. */
   saved: SavedTurn | null;
+  /** For a saved answer that explains each choice, whether each choice is
+   *  right or wrong (saved.ts, choiceMarks), which the answer draws as a
+   *  check or an x beside the choice. */
+  marks: ChoiceMarks | null;
 };
 
 export type Message = UserMessage | AssistantMessage;
@@ -320,6 +325,7 @@ export function restoreChat(): { open: boolean } | null {
     return {
       ...message,
       saved: message.saved ?? null,
+      marks: message.marks ?? null,
       feedback: message.feedback === "asking" ? "none" : message.feedback,
       ...(unfinished
         ? message.text
@@ -1017,6 +1023,7 @@ export async function ask(input: {
     feedback: "none",
     followups: [],
     saved: null,
+    marks: null,
   };
   const before = {
     draft: state.draft,
@@ -1068,7 +1075,10 @@ export async function ask(input: {
     if (abort.signal.aborted) return;
     if (saved) {
       const picked = answerTo(chatQuestion.id).picked;
-      updateMessage(answerKey, { saved: { id: saved.id, picked } });
+      updateMessage(answerKey, {
+        saved: { id: saved.id, picked },
+        marks: saved.marks ?? null,
+      });
       if (guest) countGuestAnswer();
       await playSaved(answerKey, saved, clicked, abort.signal);
       if (controller === abort) controller = null;

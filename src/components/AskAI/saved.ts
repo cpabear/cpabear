@@ -24,6 +24,10 @@ export type SavedAnswer = {
   followups: string[];
   /** The model that wrote it. */
   model: string;
+  /** For an answer that explains each choice, whether the choice each
+   *  paragraph opens with in bold is right or wrong (choiceMarks). The build
+   *  adds it; the repository's files do not have it. */
+  marks?: ChoiceMarks;
 };
 
 /** A question's file in the repository. */
@@ -83,4 +87,74 @@ export function parseSavedId(id: string): {
   const match = SAVED_ID.exec(id);
   if (!match) return null;
   return { question: match[1], preset: match[2], version: Number(match[3]) };
+}
+
+/** Whether each choice an answer explains is right or wrong, keyed by the
+ *  bold label that opens the choice's paragraph, as the Markdown has it
+ *  between its asterisks: { "$1,132,000.": "right", ... }. */
+export type ChoiceMarks = Record<string, "right" | "wrong">;
+
+/** The preset whose answers explain each choice in turn, one paragraph a
+ *  choice, each opening with the choice in bold. */
+export const EXPLAIN_CHOICES_PRESET = "mcq-explain-choices";
+
+const CHOICE_LABEL = /(?:^|\n\n)\*\*([^*\n]+?)\*\*/g;
+
+function words(text: string): string[] {
+  return text
+    .toLowerCase()
+    .replace(/\\/g, "")
+    .match(/[a-z0-9%§]+(?:[.,][0-9]+)*/g) ?? [];
+}
+
+/** How much of a label's words appear in a choice, from 0 to 1. Labels are
+ *  often the choice shortened ("Probable, with a range." for "A loss is
+ *  probable, with a range of $80,000 to $200,000"), so the label's words
+ *  are counted, not the choice's. */
+function overlap(label: string, choice: string): number {
+  const labelWords = words(label);
+  if (!labelWords.length) return 0;
+  const choiceWords = new Set(words(choice));
+  return labelWords.filter((word) => choiceWords.has(word)).length / labelWords.length;
+}
+
+function permutations(n: number): number[][] {
+  if (n === 0) return [[]];
+  return permutations(n - 1).flatMap((rest) =>
+    Array.from({ length: n }, (_, at) => [...rest.slice(0, at), n - 1, ...rest.slice(at)]),
+  );
+}
+
+/**
+ * Matches the bold labels of an answer that explains each choice to the
+ * question's choices, and marks each label right or wrong from the
+ * question's own answer key, so the panel can color them. Each label goes to
+ * a different choice, the pairing whose labels share the most words with
+ * their choices. Null when the answer does not have one label a choice, or a
+ * label shares no word with its choice, so an answer that cannot be matched
+ * is shown as written.
+ */
+export function choiceMarks(
+  text: string,
+  choices: { text: string; correct: boolean }[],
+): ChoiceMarks | null {
+  const labels = [...text.matchAll(CHOICE_LABEL)].map((match) => match[1]);
+  if (labels.length !== choices.length || labels.length > 6) return null;
+  if (new Set(labels).size !== labels.length) return null;
+  const scores = labels.map((label) => choices.map((choice) => overlap(label, choice.text)));
+  let best: number[] | null = null;
+  let bestScore = -1;
+  for (const order of permutations(labels.length)) {
+    const score = order.reduce((sum, choice, label) => sum + scores[label][choice], 0);
+    if (score > bestScore) {
+      best = order;
+      bestScore = score;
+    }
+  }
+  if (!best || best.some((choice, label) => scores[label][choice] === 0)) return null;
+  const marks: ChoiceMarks = {};
+  best.forEach((choice, label) => {
+    marks[labels[label]] = choices[choice].correct ? "right" : "wrong";
+  });
+  return Object.values(marks).filter((mark) => mark === "right").length === 1 ? marks : null;
 }
