@@ -1,0 +1,190 @@
+{
+  "title": "Adjusting journal entries",
+  "section": "FAR",
+  "source": "docs/far/accounting-basics/adjusting-journal-entries.md",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "XrExE9yKIg1WjnnlVkGX",
+    "voiceName": "Matilda",
+    "modelId": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0,
+      "use_speaker_boost": true
+    }
+  },
+  "leadIn": 0.5,
+  "tail": 0.7,
+  "scenes": [
+    {
+      "id": "intro",
+      "text": "It's December thirty-first, and the year's books are about to close.",
+      "cues": {
+        "dec31": "December thirty-first",
+        "close": "about to close"
+      }
+    },
+    {
+      "id": "cash",
+      "text": "All year, entries were triggered by cash. A customer pays. A supplier is paid. Payroll goes out. But at year-end, some revenue has been earned and some expenses incurred, with no cash moving yet. And some cash that already moved belongs partly to next year. Adjusting journal entries fix that timing.",
+      "cues": {
+        "triggered": "triggered by cash",
+        "customer": "a customer pays",
+        "supplier": "a supplier is paid",
+        "payroll": "payroll goes out",
+        "earned": "revenue has been earned",
+        "incurred": "expenses incurred",
+        "noCash": "no cash moving yet",
+        "moved": "cash that already moved",
+        "fix": "adjusting journal entries",
+        "andSome": "and some cash",
+        "already": "already",
+        "nextYear": "next year"
+      }
+    },
+    {
+      "id": "features",
+      "text": "Adjusting entries put the statements on the accrual basis, with revenue and expense in the period they belong to. Three features make them easy to spot. They're recorded at period-end, before the statements are issued. They don't involve cash. And each one touches one income statement account and one balance sheet account.",
+      "cues": {
+        "accrual": "accrual basis",
+        "spot": "easy to spot",
+        "periodEnd": "recorded at period-end",
+        "noCash": "don't involve cash",
+        "incomeStatement": "one income statement account",
+        "balanceSheet": "one balance sheet account",
+        "revenue": "with revenue",
+        "period": "period",
+        "features": "features"
+      }
+    },
+    {
+      "id": "question",
+      "text": "Every adjustment is either an accrual or a deferral, and one question tells you which. What came first, cash or performance? If performance came first, it's an accrual: revenue or expense is recorded before cash changes hands. If cash came first, it's a deferral: you adjust an amount that was already collected or paid.",
+      "cues": {
+        "either": "an accrual or a deferral",
+        "question": "what came first",
+        "perfFirst": "if performance came first",
+        "accrual": "it's an accrual",
+        "cashFirst": "if cash came first",
+        "deferral": "it's a deferral",
+        "before": "before cash",
+        "already": "already"
+      }
+    },
+    {
+      "id": "accrued-revenue",
+      "text": "Start with accrued revenue. Kodiak Partners earns eight thousand dollars of consulting revenue in December and bills the client in January. Performance came first. So on December thirty-first, Kodiak debits accounts receivable and credits consulting revenue for eight thousand dollars.",
+      "cues": {
+        "company": "Kodiak Partners",
+        "december": "in December",
+        "january": "in January",
+        "perfFirst": "performance came first",
+        "dec31": "December thirty-first",
+        "debit": "debits accounts receivable",
+        "credit": "credits consulting revenue"
+      }
+    },
+    {
+      "id": "accrued-expense",
+      "text": "Accrued expense works the same way. Panda Industries owes its employees twelve thousand dollars for the last week of the year, and will pay them in January. It debits wages expense and credits wages payable for twelve thousand dollars.",
+      "cues": {
+        "company": "Panda Industries",
+        "lastWeek": "last week of the year",
+        "january": "in January",
+        "debit": "debits wages expense",
+        "credit": "credits wages payable"
+      }
+    },
+    {
+      "id": "deferred-revenue",
+      "text": "Now the deferrals, where cash comes first. On October first, Cub Entertainment collects thirty-six thousand dollars for a twelve-month subscription, and records unearned revenue, a liability. By December thirty-first, three of the twelve months are earned. Three twelfths of thirty-six thousand is nine thousand, so Cub debits unearned revenue and credits subscription revenue for nine thousand dollars.",
+      "cues": {
+        "cashFirst": "cash comes first",
+        "oct1": "On October first",
+        "collects": "collects thirty-six thousand",
+        "unearned": "records unearned revenue",
+        "dec31": "December thirty-first",
+        "threeMonths": "three of the twelve months",
+        "math": "Three twelfths",
+        "debit": "debits unearned revenue",
+        "credit": "credits subscription revenue",
+        "twelveMonth": "twelve-month"
+      }
+    },
+    {
+      "id": "deferred-expense",
+      "text": "Deferred expense mirrors it. On July first, Bear Co. pays twenty-four thousand dollars for one year of insurance, and records prepaid insurance, an asset. By December thirty-first, six months of coverage have expired. That's twelve thousand dollars, so Bear Co. debits insurance expense and credits prepaid insurance.",
+      "cues": {
+        "jul1": "On July first",
+        "pays": "pays twenty-four thousand",
+        "prepaid": "records prepaid insurance",
+        "dec31": "December thirty-first",
+        "sixMonths": "six months of coverage",
+        "amount": "That's twelve thousand",
+        "debit": "debits insurance expense",
+        "credit": "credits prepaid insurance",
+        "oneYear": "one year"
+      }
+    },
+    {
+      "id": "summary",
+      "text": "Here are all four side by side. An accrual adds something new to the balance sheet: a receivable or a payable. A deferral uses up something that's already there: unearned revenue or a prepaid asset. Either way, revenue or expense increases.",
+      "cues": {
+        "four": "all four",
+        "accrual": "An accrual adds",
+        "receivable": "a receivable",
+        "payable": "a payable",
+        "deferral": "A deferral uses up",
+        "unearned": "unearned revenue",
+        "prepaid": "a prepaid asset",
+        "either": "Either way"
+      }
+    },
+    {
+      "id": "missed",
+      "text": "Because every adjustment touches both statements, missing one misstates both. Suppose Bear Co. skips its insurance adjustment. Prepaid insurance is overstated by twelve thousand dollars. Insurance expense is understated by twelve thousand. So pretax income is overstated by twelve thousand.",
+      "cues": {
+        "both": "misstates both",
+        "skips": "skips its insurance adjustment",
+        "prepaid": "Prepaid insurance is overstated",
+        "expense": "Insurance expense is understated",
+        "income": "pretax income",
+        "missing": "missing one",
+        "suppose": "suppose",
+        "over1": "overstated",
+        "tw1": "twelve",
+        "under": "understated",
+        "tw2": "twelve#2",
+        "over2": "overstated#2",
+        "tw3": "twelve#3"
+      }
+    },
+    {
+      "id": "correcting",
+      "text": "Finally, don't confuse adjusting entries with correcting entries. An adjusting entry updates timing. A correcting entry fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash, and may touch two balance sheet accounts or two income statement accounts. Adjusting entries don't.",
+      "cues": {
+        "confuse": "don't confuse",
+        "adjusting": "An adjusting entry updates",
+        "correcting": "A correcting entry fixes",
+        "example": "a payment posted",
+        "cash": "may involve cash",
+        "accounts": "may touch two",
+        "dont": "Adjusting entries don't",
+        "wrong": "wrong account",
+        "orTwo": "or two income"
+      }
+    },
+    {
+      "id": "close",
+      "text": "So when you see an adjustment on the exam, ask one question first. Did cash or performance come first? Performance first: accrue. Cash first: defer.",
+      "cues": {
+        "ask": "ask one question",
+        "question": "Did cash or performance",
+        "perf": "Performance first",
+        "cash": "Cash first"
+      },
+      "tail": 3.2
+    }
+  ]
+}

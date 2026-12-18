@@ -1,0 +1,89 @@
+{
+  "palettes": {
+    "full": [
+      "#1d4632",
+      "#1a402d",
+      "#21503a",
+      "#255a41",
+      "#2a6246",
+      "#2f6b4c"
+    ],
+    "neutral": [
+      "#1d4632",
+      "#24573e",
+      "#2e6a4a",
+      "#4f8f68",
+      "#c48a2c"
+    ],
+    "accrual": [
+      "#1d4632",
+      "#24573e",
+      "#2e7a51",
+      "#5c9a73",
+      "#b8cbbd"
+    ],
+    "deferral": [
+      "#153626",
+      "#1d4632",
+      "#2e6a4a",
+      "#c48a2c",
+      "#e9a83c"
+    ]
+  },
+  "patterns": [
+    {
+      "id": "full-intro",
+      "design": "frond",
+      "seed": "cpab-intro",
+      "palette": "full",
+      "size": "1920x1080",
+      "fit": "cover",
+      "options": "grid: 10x15"
+    },
+    {
+      "id": "full-close",
+      "design": "frond",
+      "seed": "cpab-close",
+      "palette": "full",
+      "size": "1920x1080",
+      "fit": "cover",
+      "options": "grid: 10x15"
+    },
+    {
+      "id": "panel-features",
+      "design": "frond",
+      "seed": "cpab-features",
+      "palette": "neutral",
+      "size": "960x1080",
+      "fit": "cover",
+      "options": "grid: 6x9; frequency: 0.7"
+    },
+    {
+      "id": "panel-accruals",
+      "design": "frond",
+      "seed": "cpab-ar",
+      "palette": "accrual",
+      "size": "960x1080",
+      "fit": "cover",
+      "options": "grid: 6x9; frequency: 0.7"
+    },
+    {
+      "id": "panel-deferrals",
+      "design": "frond",
+      "seed": "cpab-dr",
+      "palette": "deferral",
+      "size": "960x1080",
+      "fit": "cover",
+      "options": "grid: 6x9; frequency: 0.7"
+    },
+    {
+      "id": "panel-missed",
+      "design": "frond",
+      "seed": "cpab-missed",
+      "palette": "neutral",
+      "size": "960x1080",
+      "fit": "cover",
+      "options": "grid: 6x9; frequency: 0.7"
+    }
+  ]
+}

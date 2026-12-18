@@ -1,0 +1,209 @@
+{
+  "kodiak": {
+    "hash": "cdedf05a3d637e2a",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1536",
+    "cropped": {
+      "width": 1024,
+      "height": 1184
+    },
+    "usage": {
+      "input_tokens": 159,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 159
+      },
+      "output_tokens": 664,
+      "output_tokens_details": {
+        "image_tokens": 664,
+        "text_tokens": 0
+      },
+      "total_tokens": 823
+    }
+  },
+  "desk": {
+    "hash": "89a7fd0e7cecbb1b",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1024",
+    "cropped": {
+      "width": 896,
+      "height": 1024
+    },
+    "usage": {
+      "input_tokens": 162,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 162
+      },
+      "output_tokens": 824,
+      "output_tokens_details": {
+        "image_tokens": 824,
+        "text_tokens": 0
+      },
+      "total_tokens": 986
+    }
+  },
+  "spotting": {
+    "hash": "2b6549b218652191",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1536",
+    "cropped": {
+      "width": 930,
+      "height": 1508
+    },
+    "usage": {
+      "input_tokens": 145,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 145
+      },
+      "output_tokens": 664,
+      "output_tokens_details": {
+        "image_tokens": 664,
+        "text_tokens": 0
+      },
+      "total_tokens": 809
+    }
+  },
+  "panda": {
+    "hash": "28624266fe6506c6",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1536",
+    "cropped": {
+      "width": 818,
+      "height": 1380
+    },
+    "usage": {
+      "input_tokens": 153,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 153
+      },
+      "output_tokens": 664,
+      "output_tokens_details": {
+        "image_tokens": 664,
+        "text_tokens": 0
+      },
+      "total_tokens": 817
+    }
+  },
+  "cub": {
+    "hash": "0dea47aed7c78f2b",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1024",
+    "cropped": {
+      "width": 868,
+      "height": 1000
+    },
+    "usage": {
+      "input_tokens": 148,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 148
+      },
+      "output_tokens": 824,
+      "output_tokens_details": {
+        "image_tokens": 824,
+        "text_tokens": 0
+      },
+      "total_tokens": 972
+    }
+  },
+  "insurance": {
+    "hash": "2fc9cb991303c6af",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1024",
+    "cropped": {
+      "width": 992,
+      "height": 996
+    },
+    "usage": {
+      "input_tokens": 146,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 146
+      },
+      "output_tokens": 824,
+      "output_tokens_details": {
+        "image_tokens": 824,
+        "text_tokens": 0
+      },
+      "total_tokens": 970
+    }
+  },
+  "oops": {
+    "hash": "cb2c3e86d50011af",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1536",
+    "cropped": {
+      "width": 946,
+      "height": 1532
+    },
+    "usage": {
+      "input_tokens": 150,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 150
+      },
+      "output_tokens": 664,
+      "output_tokens_details": {
+        "image_tokens": 664,
+        "text_tokens": 0
+      },
+      "total_tokens": 814
+    }
+  },
+  "thumbs": {
+    "hash": "2d56389507c33d5b",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1536",
+    "cropped": {
+      "width": 884,
+      "height": 1458
+    },
+    "usage": {
+      "input_tokens": 142,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 142
+      },
+      "output_tokens": 664,
+      "output_tokens_details": {
+        "image_tokens": 664,
+        "text_tokens": 0
+      },
+      "total_tokens": 806
+    }
+  },
+  "eraser": {
+    "hash": "de83c70b2d200f97",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "low",
+    "size": "1024x1024",
+    "cropped": {
+      "width": 980,
+      "height": 1024
+    },
+    "usage": {
+      "input_tokens": 149,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 149
+      },
+      "output_tokens": 824,
+      "output_tokens_details": {
+        "image_tokens": 824,
+        "text_tokens": 0
+      },
+      "total_tokens": 973
+    }
+  }
+}

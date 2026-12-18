@@ -1,0 +1,53 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "low",
+  "background": "transparent",
+  "style": "Storybook illustration in the style of a warm children's picture book: soft painterly gouache with visible brush texture, gentle dark-brown outlines, warm brown fur, accents in forest green and honey gold, cream highlights. The animals are friendly cartoon bears with natural fur and no clothing unless an item is named. The whole figure sits inside the frame with a generous empty margin on every side. Isolated subject on a transparent background: no scenery, no floor, no cast shadow, no frame. No text, letters, numbers or logos anywhere.",
+  "images": [
+    {
+      "id": "desk",
+      "size": "1024x1024",
+      "prompt": "A friendly brown bear sitting at a small wooden desk at the end of the year, closing a large forest-green ledger book with both paws. A small desk calendar with a blank page and a green mug of tea sit on the desk."
+    },
+    {
+      "id": "spotting",
+      "size": "1024x1536",
+      "prompt": "A curious brown bear standing upright, holding a large brass magnifying glass up to one eye and inspecting an open ledger book held in the other paw."
+    },
+    {
+      "id": "kodiak",
+      "size": "1024x1536",
+      "prompt": "A large, confident Kodiak bear with dark brown fur working as a business consultant, standing beside a wooden flip-chart easel that shows a simple rising bar chart with no labels, pointing at the chart with one paw."
+    },
+    {
+      "id": "panda",
+      "size": "1024x1536",
+      "prompt": "A cheerful giant panda factory worker with black and white fur, wearing only a honey-yellow hard hat, standing and holding a metal lunch box at the end of the last shift of the week."
+    },
+    {
+      "id": "cub",
+      "size": "1024x1024",
+      "prompt": "A small, happy brown bear cub sitting cross-legged wearing big forest-green headphones, watching a tablet held in its paws, with a small bowl of popcorn beside it."
+    },
+    {
+      "id": "insurance",
+      "size": "1024x1024",
+      "prompt": "A calm brown bear standing beside a small wooden shop building with a green door and holding a large forest-green umbrella over the shop's roof to protect it."
+    },
+    {
+      "id": "oops",
+      "size": "1024x1536",
+      "prompt": "A worried brown bear standing upright and scratching its head with one paw while frowning at an open ledger book held in the other paw, a yellow pencil tucked behind one ear."
+    },
+    {
+      "id": "eraser",
+      "size": "1024x1024",
+      "prompt": "A focused brown bear sitting and carefully rubbing out a line in a large open ledger book with an oversized pink pencil eraser, a few eraser crumbs on the page."
+    },
+    {
+      "id": "thumbs",
+      "size": "1024x1536",
+      "prompt": "A happy brown bear standing upright and giving a thumbs-up with one paw while holding a closed forest-green ledger book under the other arm."
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+<template>
+  <style>
+    /* @shared */
+/* Shared styles for every scene. scripts/build.mjs copies this file into each
+   scene between the @shared markers, because a scene only keeps the styles
+   inside its own <template>. Edit this file, not the copies. */
+
+@font-face {
+  font-family: "Inter Var";
+  src: url("assets/fonts/Inter-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("assets/fonts/SourceSerif4-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+}
+
+.v-stage {
+  --ground: #f4f6f1;
+  --ink: #142019;
+  --ink-2: #45534a;
+  --ink-3: #69766d;
+  --line: #142019;
+  --forest: #1d4632;
+  --far: #2e7a51;
+  --far-soft: #dbe8df;
+  --honey: #e9a83c;
+  --honey-deep: #c48a2c;
+  --honey-text: #8a5a0b;
+  --honey-soft: #fbedd0;
+  --on-dark: #f1f5ef;
+  --on-dark-2: #b8cbbd;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: "Inter Var", sans-serif;
+  letter-spacing: -0.01em;
+  font-feature-settings: "cv11";
+}
+
+/* Half panel: a Tabbied pattern, full height and half the width, that holds
+   the scene's illustration. */
+.v-panel {
+  position: absolute;
+  top: 0;
+  width: 960px;
+  height: 1080px;
+  overflow: hidden;
+}
+.v-panel.left {
+  left: 0;
+}
+.v-panel.right {
+  left: 960px;
+}
+.v-pattern {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 960px;
+  height: 1080px;
+}
+.v-pattern.full {
+  width: 1920px;
+}
+.v-bear-wrap {
+  position: absolute;
+  left: 100px;
+  top: 150px;
+  width: 760px;
+  height: 860px;
+}
+.v-bear {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: 50% 100%;
+}
+.v-shadow {
+  position: absolute;
+  left: 140px;
+  right: 140px;
+  bottom: -26px;
+  height: 56px;
+  background: radial-gradient(closest-side, rgba(8, 24, 16, 0.42), rgba(8, 24, 16, 0));
+}
+
+/* The text half of a panel scene */
+.v-content {
+  position: absolute;
+  top: 0;
+  width: 960px;
+  height: 1080px;
+  padding: 104px 112px 0 112px;
+}
+.v-content.left {
+  left: 0;
+  padding: 104px 104px 0 128px;
+}
+.v-content.right {
+  left: 960px;
+}
+
+.v-kicker {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.2;
+  color: var(--far);
+}
+.v-kicker.deferral {
+  color: var(--honey-text);
+}
+.v-h1 {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 68px;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.v-sub {
+  margin-top: 14px;
+  font-family: "Source Serif 4", serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+  color: var(--ink-2);
+}
+.v-label {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--ink-2);
+}
+.v-word {
+  display: inline-block;
+}
+
+/* Journal entry, after src/components/JournalEntry in the book: no fill,
+   rules in the text color, an open corner over the account column, right-
+   aligned Debit and Credit, indented credits, tabular figures. */
+.je {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 160px 160px;
+  font-size: 30px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.je > div {
+  padding: 12px 16px;
+  border-right: 2px solid var(--line);
+  border-bottom: 2px solid var(--line);
+  white-space: nowrap;
+}
+.je .je-corner {
+  border-right: 2px solid var(--line);
+  border-bottom: 2px solid var(--line);
+}
+.je .je-head {
+  border-top: 2px solid var(--line);
+  font-weight: 600;
+  text-align: right;
+}
+.je .je-head.credit,
+.je .je-amt.credit {
+  border-right: none;
+}
+.je .je-acct.cr {
+  padding-left: 52px;
+}
+.je .je-amt {
+  display: flex;
+  justify-content: space-between;
+}
+.je .je-cur {
+  color: var(--ink-3);
+}
+
+/* Timeline: month blocks, a year-end line, cash markers. Performance (work
+   done, revenue earned, expense incurred) is green; cash is honey. */
+.tl {
+  position: relative;
+  width: 720px;
+  height: 280px;
+}
+.tl-blocks {
+  position: absolute;
+  left: 0;
+  top: 70px;
+  width: 720px;
+  height: 64px;
+  display: flex;
+  gap: 6px;
+}
+.tl-block {
+  position: relative;
+  flex: 1 1 0;
+  height: 64px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.tl-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: var(--far);
+  transform-origin: 0 50%;
+}
+.tl-months {
+  position: absolute;
+  left: 0;
+  top: 144px;
+  width: 720px;
+  display: flex;
+  gap: 6px;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+.tl-months > div {
+  flex: 1 1 0;
+  text-align: center;
+}
+/* Year-end marker: a zero-width anchor at the boundary (left set inline),
+   holding a line and, under the month names, a centered label. */
+.tl-ye {
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 236px;
+}
+.tl-ye-line {
+  position: absolute;
+  left: -2px;
+  top: 44px;
+  width: 4px;
+  height: 148px;
+  background: var(--honey-deep);
+  transform-origin: 50% 100%;
+}
+.tl-ye-label {
+  position: absolute;
+  left: -120px;
+  width: 240px;
+  top: 198px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--honey-text);
+  white-space: nowrap;
+}
+.tl-cash {
+  position: absolute;
+  top: 82px;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  border-radius: 50%;
+  background: var(--honey);
+  border: 3px solid var(--ink);
+}
+.tl-note {
+  position: absolute;
+  top: 10px;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.tl-note.green {
+  color: var(--far);
+}
+.tl-note.honey {
+  color: var(--honey-text);
+}
+.tl-caption {
+  position: absolute;
+  left: 0;
+  top: 246px;
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.v-math {
+  font-size: 40px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.v-math .hl {
+  color: var(--far);
+  font-weight: 600;
+}
+
+/* Plain tables (summary, missed adjustment, correcting entries), after the
+   book's chapter tables: no fill, rules in the text color, open outer edges. */
+.vt {
+  display: grid;
+  font-size: 32px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.vt > div {
+  padding: 18px 22px;
+  border-bottom: 2px solid var(--line);
+  border-right: 2px solid var(--line);
+}
+.vt > div.last {
+  border-right: none;
+}
+/* Header cells fill the row so the column rules run its full height; the
+   label still sits on the header rule. */
+.vt > div.head {
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.vt .sub {
+  display: block;
+  margin-top: 4px;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--ink-2);
+}
+
+.v-icon {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  color: var(--far);
+}
+
+/* Mini timeline for the accrual or deferral question */
+.mini {
+  position: relative;
+  width: 560px;
+  height: 150px;
+}
+.mini-axis {
+  position: absolute;
+  left: 0;
+  top: 58px;
+  width: 548px;
+  height: 3px;
+  background: var(--ink);
+  transform-origin: 0 50%;
+}
+.mini-head {
+  position: absolute;
+  left: 540px;
+  top: 50px;
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-left: 18px solid var(--ink);
+}
+.mini-perf {
+  position: absolute;
+  top: 32px;
+  width: 210px;
+  height: 56px;
+  border-radius: 4px;
+  background: var(--far);
+  transform-origin: 0 50%;
+}
+.mini-cash {
+  position: absolute;
+  top: 38px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--honey);
+  border: 3px solid var(--ink);
+}
+.mini-lab {
+  position: absolute;
+  top: 104px;
+  font-size: 30px;
+  font-weight: 500;
+  text-align: center;
+  color: var(--ink-2);
+}
+/* @end-shared */
+
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #ar-tl {
+      margin-top: 40px;
+    }
+    #ar-je-label {
+      margin-top: 18px;
+    }
+    #ar-je {
+      margin-top: 12px;
+    }
+  </style>
+  <div id="root" data-composition-id="accrued-revenue" data-width="1920" data-height="1080">
+    <div class="v-stage">
+      <div id="ar-panel" class="v-panel left">
+        <img class="v-pattern" src="assets/patterns/panel-accruals.svg" alt="" />
+        <div id="ar-bear" class="v-bear-wrap">
+          <div class="v-shadow"></div>
+          <img class="v-bear" src="assets/images/kodiak.webp" alt="A Kodiak bear consultant at a flip chart" />
+        </div>
+      </div>
+      <div id="ar-content" class="v-content right">
+        <div id="ar-kicker" class="v-kicker">Accrual: performance first</div>
+        <div id="ar-head" class="v-h1"><span class="v-word">Accrued</span> <span class="v-word">revenue</span></div>
+        <div id="ar-sub" class="v-sub">Kodiak Partners, consulting</div>
+        <div id="ar-tl" class="tl">
+          <div id="ar-base">
+            <div class="tl-blocks">
+              <div class="tl-block"><div id="ar-fill" class="tl-fill"></div></div>
+              <div class="tl-block"></div>
+            </div>
+            <div class="tl-months"><div>December</div><div>January</div></div>
+            <div class="tl-ye" style="left: 360px">
+              <div class="tl-ye-line"></div>
+              <div class="tl-ye-label">Dec 31</div>
+            </div>
+          </div>
+          <div id="ar-cash" class="tl-cash" style="left: 540px"></div>
+          <div id="ar-note-perf" class="tl-note green" style="left: 0px">$8,000 earned</div>
+          <div id="ar-note-cash" class="tl-note honey" style="left: 420px">Billed in January</div>
+          <div id="ar-caption" class="tl-caption">Performance first, so accrue</div>
+        </div>
+        <div id="ar-je-label" class="v-label">Adjusting entry, December 31</div>
+        <div id="ar-je" class="je">
+          <div class="je-corner ar-j0"></div>
+          <div class="je-head ar-j0">Debit</div>
+          <div class="je-head credit ar-j0">Credit</div>
+          <div class="je-acct ar-j1">Accounts receivable</div>
+          <div class="je-amt ar-j1"><span class="je-cur">$</span><span>8,000</span></div>
+          <div class="je-amt credit ar-j1"></div>
+          <div class="je-acct cr ar-j2">Consulting revenue</div>
+          <div class="je-amt ar-j2"></div>
+          <div class="je-amt credit ar-j2"><span class="je-cur">$</span><span>8,000</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    /* @cues */
+      const CUE = {"company":3.06,"december":6.7,"january":8.82,"perfFirst":10.26,"dec31":13.22,"debit":15.22,"credit":17.06};
+      const DUR = 21.18;
+/* @end-cues */
+
+    const tl = gsap.timeline({ paused: true });
+    const blurIn = (sel, at, dur = 0.22) =>
+      tl.fromTo(
+        sel,
+        { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: dur, ease: "power4.out" },
+        at,
+      );
+
+    // The panel wipes in from the left edge; the bear steps up into it.
+    tl.fromTo(
+      "#ar-panel",
+      { clipPath: "inset(0px 960px 0px 0px)" },
+      { clipPath: "inset(0px 0px 0px 0px)", duration: 0.7, ease: "power3.out" },
+      0.05,
+    );
+    tl.fromTo("#ar-bear", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 0.3);
+    blurIn("#ar-kicker", 0.3);
+    tl.fromTo(
+      "#ar-head .v-word",
+      { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.14, stagger: 0.07, ease: "power2.out" },
+      0.45,
+    );
+    blurIn("#ar-sub", CUE.company - 0.1);
+    blurIn("#ar-base", CUE.company + 0.6, 0.3);
+
+    // December's work fills in, then the January bill lands after year-end.
+    tl.fromTo("#ar-fill", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, CUE.december - 0.15);
+    blurIn("#ar-note-perf", CUE.december + 0.2);
+    tl.fromTo("#ar-cash", { scale: 0 }, { scale: 1, duration: 0.45, ease: "back.out(1.8)" }, CUE.january - 0.1);
+    blurIn("#ar-note-cash", CUE.january);
+    blurIn("#ar-caption", CUE.perfFirst - 0.1);
+
+    // The December 31 entry, one line per spoken account.
+    blurIn("#ar-je-label", CUE.dec31 - 0.1);
+    blurIn(".ar-j0", CUE.dec31 + 0.2);
+    blurIn(".ar-j1", CUE.debit - 0.1);
+    blurIn(".ar-j2", CUE.credit - 0.1);
+
+    // Exit: the bear steps down and the copy blurs out; the panel stays for
+    // the next accrual.
+    const out = DUR - 0.7;
+    tl.fromTo("#ar-bear", { opacity: 1, y: 0 }, { opacity: 0, y: 40, duration: 0.35, ease: "power3.in", immediateRender: false }, out);
+    tl.fromTo(
+      "#ar-content",
+      { opacity: 1, filter: "blur(0px)" },
+      { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power2.in", immediateRender: false },
+      out,
+    );
+
+    window.__timelines["accrued-revenue"] = tl;
+  </script>
+</template>

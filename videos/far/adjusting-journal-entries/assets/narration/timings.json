@@ -1,0 +1,2745 @@
+{
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "XrExE9yKIg1WjnnlVkGX",
+    "voiceName": "Matilda",
+    "modelId": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0,
+      "use_speaker_boost": true
+    }
+  },
+  "scenes": {
+    "intro": {
+      "hash": "bbc841545d5837cb",
+      "normalized": true,
+      "duration": 4.38,
+      "cues": {
+        "dec31": 0.48,
+        "close": 3.24
+      },
+      "words": [
+        {
+          "text": "It's",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "December",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "text": "thirty-first,",
+          "start": 0.8,
+          "end": 1.84
+        },
+        {
+          "text": "and",
+          "start": 1.92,
+          "end": 2
+        },
+        {
+          "text": "the",
+          "start": 2.04,
+          "end": 2.08
+        },
+        {
+          "text": "year's",
+          "start": 2.16,
+          "end": 2.48
+        },
+        {
+          "text": "books",
+          "start": 2.68,
+          "end": 2.88
+        },
+        {
+          "text": "are",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "text": "about",
+          "start": 3.24,
+          "end": 3.44
+        },
+        {
+          "text": "to",
+          "start": 3.52,
+          "end": 3.6
+        },
+        {
+          "text": "close.",
+          "start": 3.88,
+          "end": 4.4
+        }
+      ]
+    },
+    "cash": {
+      "hash": "f60b697b996091c1",
+      "normalized": true,
+      "duration": 22.46,
+      "cues": {
+        "triggered": 1.52,
+        "customer": 3.2,
+        "supplier": 4.693,
+        "payroll": 6.48,
+        "earned": 9.68,
+        "incurred": 11.52,
+        "noCash": 13.36,
+        "moved": 15.84,
+        "fix": 19.76,
+        "andSome": 15.36,
+        "already": 16.32,
+        "nextYear": 18.4
+      },
+      "words": [
+        {
+          "text": "All",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "year,",
+          "start": 0.32,
+          "end": 0.84
+        },
+        {
+          "text": "entries",
+          "start": 0.88,
+          "end": 1.28
+        },
+        {
+          "text": "were",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "text": "triggered",
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "text": "by",
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "text": "cash.",
+          "start": 2.16,
+          "end": 3.16
+        },
+        {
+          "text": "A",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "customer",
+          "start": 3.36,
+          "end": 3.76
+        },
+        {
+          "text": "pays.",
+          "start": 3.84,
+          "end": 4.667
+        },
+        {
+          "text": "A",
+          "start": 4.693,
+          "end": 4.72
+        },
+        {
+          "text": "supplier",
+          "start": 5.04,
+          "end": 5.36
+        },
+        {
+          "text": "is",
+          "start": 5.44,
+          "end": 5.52
+        },
+        {
+          "text": "paid.",
+          "start": 5.6,
+          "end": 6.44
+        },
+        {
+          "text": "Payroll",
+          "start": 6.48,
+          "end": 6.88
+        },
+        {
+          "text": "goes",
+          "start": 6.96,
+          "end": 7.12
+        },
+        {
+          "text": "out.",
+          "start": 7.28,
+          "end": 8.12
+        },
+        {
+          "text": "But",
+          "start": 8.16,
+          "end": 8.24
+        },
+        {
+          "text": "at",
+          "start": 8.32,
+          "end": 8.4
+        },
+        {
+          "text": "year-end,",
+          "start": 8.48,
+          "end": 9.4
+        },
+        {
+          "text": "some",
+          "start": 9.44,
+          "end": 9.6
+        },
+        {
+          "text": "revenue",
+          "start": 9.68,
+          "end": 10.08
+        },
+        {
+          "text": "has",
+          "start": 10.16,
+          "end": 10.24
+        },
+        {
+          "text": "been",
+          "start": 10.36,
+          "end": 10.48
+        },
+        {
+          "text": "earned",
+          "start": 10.56,
+          "end": 11.12
+        },
+        {
+          "text": "and",
+          "start": 11.2,
+          "end": 11.28
+        },
+        {
+          "text": "some",
+          "start": 11.36,
+          "end": 11.44
+        },
+        {
+          "text": "expenses",
+          "start": 11.52,
+          "end": 12.16
+        },
+        {
+          "text": "incurred,",
+          "start": 12.32,
+          "end": 13.12
+        },
+        {
+          "text": "with",
+          "start": 13.2,
+          "end": 13.28
+        },
+        {
+          "text": "no",
+          "start": 13.36,
+          "end": 13.6
+        },
+        {
+          "text": "cash",
+          "start": 13.8,
+          "end": 14
+        },
+        {
+          "text": "moving",
+          "start": 14.16,
+          "end": 14.32
+        },
+        {
+          "text": "yet.",
+          "start": 14.4,
+          "end": 15.28
+        },
+        {
+          "text": "And",
+          "start": 15.36,
+          "end": 15.44
+        },
+        {
+          "text": "some",
+          "start": 15.56,
+          "end": 15.68
+        },
+        {
+          "text": "cash",
+          "start": 15.84,
+          "end": 16
+        },
+        {
+          "text": "that",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "text": "already",
+          "start": 16.32,
+          "end": 16.64
+        },
+        {
+          "text": "moved",
+          "start": 16.72,
+          "end": 17.2
+        },
+        {
+          "text": "belongs",
+          "start": 17.44,
+          "end": 17.68
+        },
+        {
+          "text": "partly",
+          "start": 17.8,
+          "end": 18.08
+        },
+        {
+          "text": "to",
+          "start": 18.16,
+          "end": 18.24
+        },
+        {
+          "text": "next",
+          "start": 18.4,
+          "end": 18.56
+        },
+        {
+          "text": "year.",
+          "start": 19,
+          "end": 19.6
+        },
+        {
+          "text": "Adjusting",
+          "start": 19.76,
+          "end": 20.08
+        },
+        {
+          "text": "journal",
+          "start": 20.16,
+          "end": 20.4
+        },
+        {
+          "text": "entries",
+          "start": 20.48,
+          "end": 20.96
+        },
+        {
+          "text": "fix",
+          "start": 21.04,
+          "end": 21.28
+        },
+        {
+          "text": "that",
+          "start": 21.36,
+          "end": 21.52
+        },
+        {
+          "text": "timing.",
+          "start": 22,
+          "end": 22.56
+        }
+      ]
+    },
+    "features": {
+      "hash": "10c21885b33c8cc9",
+      "normalized": true,
+      "duration": 22.07,
+      "cues": {
+        "accrual": 2.48,
+        "spot": 9.04,
+        "periodEnd": 10.84,
+        "noCash": 15.04,
+        "incomeStatement": 18.48,
+        "balanceSheet": 20.4,
+        "revenue": 3.947,
+        "period": 5.76,
+        "features": 8
+      },
+      "words": [
+        {
+          "text": "Adjusting",
+          "start": 0,
+          "end": 0.56
+        },
+        {
+          "text": "entries",
+          "start": 0.64,
+          "end": 1.12
+        },
+        {
+          "text": "put",
+          "start": 1.28,
+          "end": 1.44
+        },
+        {
+          "text": "the",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "text": "statements",
+          "start": 1.68,
+          "end": 2.16
+        },
+        {
+          "text": "on",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "text": "the",
+          "start": 2.36,
+          "end": 2.4
+        },
+        {
+          "text": "accrual",
+          "start": 2.48,
+          "end": 2.96
+        },
+        {
+          "text": "basis,",
+          "start": 3.4,
+          "end": 3.893
+        },
+        {
+          "text": "with",
+          "start": 3.947,
+          "end": 4
+        },
+        {
+          "text": "revenue",
+          "start": 4.08,
+          "end": 4.56
+        },
+        {
+          "text": "and",
+          "start": 4.64,
+          "end": 4.72
+        },
+        {
+          "text": "expense",
+          "start": 5.08,
+          "end": 5.44
+        },
+        {
+          "text": "in",
+          "start": 5.48,
+          "end": 5.52
+        },
+        {
+          "text": "the",
+          "start": 5.6,
+          "end": 5.68
+        },
+        {
+          "text": "period",
+          "start": 5.76,
+          "end": 6.08
+        },
+        {
+          "text": "they",
+          "start": 6.16,
+          "end": 6.24
+        },
+        {
+          "text": "belong",
+          "start": 6.32,
+          "end": 6.64
+        },
+        {
+          "text": "to.",
+          "start": 6.72,
+          "end": 7.64
+        },
+        {
+          "text": "Three",
+          "start": 7.68,
+          "end": 7.92
+        },
+        {
+          "text": "features",
+          "start": 8,
+          "end": 8.48
+        },
+        {
+          "text": "make",
+          "start": 8.56,
+          "end": 8.72
+        },
+        {
+          "text": "them",
+          "start": 8.84,
+          "end": 8.96
+        },
+        {
+          "text": "easy",
+          "start": 9.04,
+          "end": 9.28
+        },
+        {
+          "text": "to",
+          "start": 9.36,
+          "end": 9.44
+        },
+        {
+          "text": "spot.",
+          "start": 9.52,
+          "end": 10.44
+        },
+        {
+          "text": "They're",
+          "start": 10.48,
+          "end": 10.64
+        },
+        {
+          "text": "recorded",
+          "start": 10.84,
+          "end": 11.2
+        },
+        {
+          "text": "at",
+          "start": 11.28,
+          "end": 11.44
+        },
+        {
+          "text": "period-end,",
+          "start": 11.52,
+          "end": 12.693
+        },
+        {
+          "text": "before",
+          "start": 12.827,
+          "end": 12.96
+        },
+        {
+          "text": "the",
+          "start": 13.04,
+          "end": 13.12
+        },
+        {
+          "text": "statements",
+          "start": 13.32,
+          "end": 13.52
+        },
+        {
+          "text": "are",
+          "start": 13.6,
+          "end": 13.68
+        },
+        {
+          "text": "issued.",
+          "start": 14.16,
+          "end": 14.68
+        },
+        {
+          "text": "They",
+          "start": 14.72,
+          "end": 14.96
+        },
+        {
+          "text": "don't",
+          "start": 15.04,
+          "end": 15.28
+        },
+        {
+          "text": "involve",
+          "start": 15.4,
+          "end": 15.76
+        },
+        {
+          "text": "cash.",
+          "start": 15.84,
+          "end": 16.84
+        },
+        {
+          "text": "And",
+          "start": 16.88,
+          "end": 17.28
+        },
+        {
+          "text": "each",
+          "start": 17.36,
+          "end": 17.6
+        },
+        {
+          "text": "one",
+          "start": 17.68,
+          "end": 17.92
+        },
+        {
+          "text": "touches",
+          "start": 18,
+          "end": 18.4
+        },
+        {
+          "text": "one",
+          "start": 18.48,
+          "end": 18.64
+        },
+        {
+          "text": "income",
+          "start": 18.72,
+          "end": 19.04
+        },
+        {
+          "text": "statement",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "text": "account",
+          "start": 19.76,
+          "end": 20.08
+        },
+        {
+          "text": "and",
+          "start": 20.2,
+          "end": 20.32
+        },
+        {
+          "text": "one",
+          "start": 20.4,
+          "end": 20.64
+        },
+        {
+          "text": "balance",
+          "start": 20.8,
+          "end": 20.96
+        },
+        {
+          "text": "sheet",
+          "start": 21.04,
+          "end": 21.12
+        },
+        {
+          "text": "account.",
+          "start": 21.2,
+          "end": 22.16
+        }
+      ]
+    },
+    "question": {
+      "hash": "41412acdb8b3d297",
+      "normalized": true,
+      "duration": 23.58,
+      "cues": {
+        "either": 1.6,
+        "question": 6.16,
+        "perfFirst": 9.6,
+        "accrual": 11.36,
+        "cashFirst": 17.28,
+        "deferral": 18.8,
+        "before": 15,
+        "already": 21.52
+      },
+      "words": [
+        {
+          "text": "Every",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "adjustment",
+          "start": 0.32,
+          "end": 0.96
+        },
+        {
+          "text": "is",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "text": "either",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "text": "an",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "accrual",
+          "start": 1.8,
+          "end": 2.48
+        },
+        {
+          "text": "or",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "text": "a",
+          "start": 2.68,
+          "end": 2.72
+        },
+        {
+          "text": "deferral,",
+          "start": 2.84,
+          "end": 3.64
+        },
+        {
+          "text": "and",
+          "start": 3.68,
+          "end": 3.84
+        },
+        {
+          "text": "one",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "text": "question",
+          "start": 4.16,
+          "end": 4.64
+        },
+        {
+          "text": "tells",
+          "start": 4.72,
+          "end": 4.88
+        },
+        {
+          "text": "you",
+          "start": 4.96,
+          "end": 5.04
+        },
+        {
+          "text": "which.",
+          "start": 5.12,
+          "end": 6.12
+        },
+        {
+          "text": "What",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "text": "came",
+          "start": 6.4,
+          "end": 6.64
+        },
+        {
+          "text": "first,",
+          "start": 6.72,
+          "end": 7.48
+        },
+        {
+          "text": "cash",
+          "start": 7.52,
+          "end": 8.08
+        },
+        {
+          "text": "or",
+          "start": 8.16,
+          "end": 8.24
+        },
+        {
+          "text": "performance?",
+          "start": 8.88,
+          "end": 9.56
+        },
+        {
+          "text": "If",
+          "start": 9.6,
+          "end": 9.68
+        },
+        {
+          "text": "performance",
+          "start": 9.76,
+          "end": 10.32
+        },
+        {
+          "text": "came",
+          "start": 10.4,
+          "end": 10.64
+        },
+        {
+          "text": "first,",
+          "start": 10.96,
+          "end": 11.32
+        },
+        {
+          "text": "it's",
+          "start": 11.36,
+          "end": 11.467
+        },
+        {
+          "text": "an",
+          "start": 11.493,
+          "end": 11.52
+        },
+        {
+          "text": "accrual:",
+          "start": 11.6,
+          "end": 12.68
+        },
+        {
+          "text": "revenue",
+          "start": 12.72,
+          "end": 13.2
+        },
+        {
+          "text": "or",
+          "start": 13.24,
+          "end": 13.28
+        },
+        {
+          "text": "expense",
+          "start": 13.36,
+          "end": 14
+        },
+        {
+          "text": "is",
+          "start": 14.08,
+          "end": 14.16
+        },
+        {
+          "text": "recorded",
+          "start": 14.36,
+          "end": 14.72
+        },
+        {
+          "text": "before",
+          "start": 15,
+          "end": 15.28
+        },
+        {
+          "text": "cash",
+          "start": 15.36,
+          "end": 15.68
+        },
+        {
+          "text": "changes",
+          "start": 15.88,
+          "end": 16.08
+        },
+        {
+          "text": "hands.",
+          "start": 16.16,
+          "end": 17.24
+        },
+        {
+          "text": "If",
+          "start": 17.28,
+          "end": 17.44
+        },
+        {
+          "text": "cash",
+          "start": 17.6,
+          "end": 17.76
+        },
+        {
+          "text": "came",
+          "start": 17.84,
+          "end": 18.08
+        },
+        {
+          "text": "first,",
+          "start": 18.4,
+          "end": 18.76
+        },
+        {
+          "text": "it's",
+          "start": 18.8,
+          "end": 18.88
+        },
+        {
+          "text": "a",
+          "start": 18.92,
+          "end": 18.96
+        },
+        {
+          "text": "deferral:",
+          "start": 19.08,
+          "end": 19.96
+        },
+        {
+          "text": "you",
+          "start": 20,
+          "end": 20.08
+        },
+        {
+          "text": "adjust",
+          "start": 20.28,
+          "end": 20.48
+        },
+        {
+          "text": "an",
+          "start": 20.52,
+          "end": 20.56
+        },
+        {
+          "text": "amount",
+          "start": 20.64,
+          "end": 21.04
+        },
+        {
+          "text": "that",
+          "start": 21.12,
+          "end": 21.2
+        },
+        {
+          "text": "was",
+          "start": 21.32,
+          "end": 21.44
+        },
+        {
+          "text": "already",
+          "start": 21.52,
+          "end": 21.92
+        },
+        {
+          "text": "collected",
+          "start": 22,
+          "end": 22.48
+        },
+        {
+          "text": "or",
+          "start": 22.56,
+          "end": 22.64
+        },
+        {
+          "text": "paid.",
+          "start": 23.12,
+          "end": 23.68
+        }
+      ]
+    },
+    "accrued-revenue": {
+      "hash": "154972048ce81e52",
+      "normalized": true,
+      "duration": 19.98,
+      "cues": {
+        "company": 2.56,
+        "december": 6.2,
+        "january": 8.32,
+        "perfFirst": 9.76,
+        "dec31": 12.72,
+        "debit": 14.72,
+        "credit": 16.56
+      },
+      "words": [
+        {
+          "text": "Start",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "with",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "text": "accrued",
+          "start": 0.68,
+          "end": 1.04
+        },
+        {
+          "text": "revenue.",
+          "start": 1.12,
+          "end": 2.48
+        },
+        {
+          "text": "Kodiak",
+          "start": 2.56,
+          "end": 3.04
+        },
+        {
+          "text": "Partners",
+          "start": 3.16,
+          "end": 3.6
+        },
+        {
+          "text": "earns",
+          "start": 3.68,
+          "end": 4
+        },
+        {
+          "text": "eight",
+          "start": 4.08,
+          "end": 4.24
+        },
+        {
+          "text": "thousand",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "text": "dollars",
+          "start": 4.76,
+          "end": 5.04
+        },
+        {
+          "text": "of",
+          "start": 5.08,
+          "end": 5.12
+        },
+        {
+          "text": "consulting",
+          "start": 5.2,
+          "end": 5.68
+        },
+        {
+          "text": "revenue",
+          "start": 5.76,
+          "end": 6.16
+        },
+        {
+          "text": "in",
+          "start": 6.2,
+          "end": 6.24
+        },
+        {
+          "text": "December",
+          "start": 6.32,
+          "end": 7.2
+        },
+        {
+          "text": "and",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "text": "bills",
+          "start": 7.48,
+          "end": 7.68
+        },
+        {
+          "text": "the",
+          "start": 7.76,
+          "end": 7.84
+        },
+        {
+          "text": "client",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "text": "in",
+          "start": 8.32,
+          "end": 8.48
+        },
+        {
+          "text": "January.",
+          "start": 9.08,
+          "end": 9.72
+        },
+        {
+          "text": "Performance",
+          "start": 9.76,
+          "end": 10.32
+        },
+        {
+          "text": "came",
+          "start": 10.4,
+          "end": 10.64
+        },
+        {
+          "text": "first.",
+          "start": 10.72,
+          "end": 11.76
+        },
+        {
+          "text": "So",
+          "start": 11.84,
+          "end": 12.32
+        },
+        {
+          "text": "on",
+          "start": 12.4,
+          "end": 12.48
+        },
+        {
+          "text": "December",
+          "start": 12.72,
+          "end": 12.96
+        },
+        {
+          "text": "thirty-first,",
+          "start": 13,
+          "end": 14.04
+        },
+        {
+          "text": "Kodiak",
+          "start": 14.08,
+          "end": 14.64
+        },
+        {
+          "text": "debits",
+          "start": 14.72,
+          "end": 15.04
+        },
+        {
+          "text": "accounts",
+          "start": 15.24,
+          "end": 15.44
+        },
+        {
+          "text": "receivable",
+          "start": 15.56,
+          "end": 16.32
+        },
+        {
+          "text": "and",
+          "start": 16.4,
+          "end": 16.48
+        },
+        {
+          "text": "credits",
+          "start": 16.56,
+          "end": 16.96
+        },
+        {
+          "text": "consulting",
+          "start": 17.2,
+          "end": 17.52
+        },
+        {
+          "text": "revenue",
+          "start": 17.6,
+          "end": 18.08
+        },
+        {
+          "text": "for",
+          "start": 18.2,
+          "end": 18.32
+        },
+        {
+          "text": "eight",
+          "start": 18.44,
+          "end": 18.56
+        },
+        {
+          "text": "thousand",
+          "start": 18.6,
+          "end": 18.88
+        },
+        {
+          "text": "dollars.",
+          "start": 18.96,
+          "end": 20.08
+        }
+      ]
+    },
+    "accrued-expense": {
+      "hash": "81338b50867ec286",
+      "normalized": true,
+      "duration": 16.71,
+      "cues": {
+        "company": 3.16,
+        "lastWeek": 7.28,
+        "january": 9.52,
+        "debit": 11.2,
+        "credit": 13.04
+      },
+      "words": [
+        {
+          "text": "Accrued",
+          "start": 0,
+          "end": 0.4
+        },
+        {
+          "text": "expense",
+          "start": 0.48,
+          "end": 1.04
+        },
+        {
+          "text": "works",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "text": "the",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "text": "same",
+          "start": 1.68,
+          "end": 1.92
+        },
+        {
+          "text": "way.",
+          "start": 2,
+          "end": 3.12
+        },
+        {
+          "text": "Panda",
+          "start": 3.16,
+          "end": 3.52
+        },
+        {
+          "text": "Industries",
+          "start": 3.6,
+          "end": 4.32
+        },
+        {
+          "text": "owes",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "text": "its",
+          "start": 4.64,
+          "end": 4.72
+        },
+        {
+          "text": "employees",
+          "start": 4.8,
+          "end": 5.52
+        },
+        {
+          "text": "twelve",
+          "start": 5.6,
+          "end": 5.84
+        },
+        {
+          "text": "thousand",
+          "start": 6,
+          "end": 6.32
+        },
+        {
+          "text": "dollars",
+          "start": 6.44,
+          "end": 6.8
+        },
+        {
+          "text": "for",
+          "start": 6.88,
+          "end": 6.96
+        },
+        {
+          "text": "the",
+          "start": 7.04,
+          "end": 7.12
+        },
+        {
+          "text": "last",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "text": "week",
+          "start": 7.52,
+          "end": 7.68
+        },
+        {
+          "text": "of",
+          "start": 7.72,
+          "end": 7.76
+        },
+        {
+          "text": "the",
+          "start": 7.84,
+          "end": 7.92
+        },
+        {
+          "text": "year,",
+          "start": 8,
+          "end": 8.667
+        },
+        {
+          "text": "and",
+          "start": 8.693,
+          "end": 8.72
+        },
+        {
+          "text": "will",
+          "start": 8.8,
+          "end": 8.96
+        },
+        {
+          "text": "pay",
+          "start": 9.08,
+          "end": 9.2
+        },
+        {
+          "text": "them",
+          "start": 9.32,
+          "end": 9.44
+        },
+        {
+          "text": "in",
+          "start": 9.52,
+          "end": 9.6
+        },
+        {
+          "text": "January.",
+          "start": 10.24,
+          "end": 10.96
+        },
+        {
+          "text": "It",
+          "start": 11.04,
+          "end": 11.12
+        },
+        {
+          "text": "debits",
+          "start": 11.2,
+          "end": 11.52
+        },
+        {
+          "text": "wages",
+          "start": 11.6,
+          "end": 11.92
+        },
+        {
+          "text": "expense",
+          "start": 12,
+          "end": 12.72
+        },
+        {
+          "text": "and",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "text": "credits",
+          "start": 13.04,
+          "end": 13.44
+        },
+        {
+          "text": "wages",
+          "start": 13.52,
+          "end": 13.92
+        },
+        {
+          "text": "payable",
+          "start": 14,
+          "end": 14.56
+        },
+        {
+          "text": "for",
+          "start": 14.64,
+          "end": 14.72
+        },
+        {
+          "text": "twelve",
+          "start": 14.8,
+          "end": 15.04
+        },
+        {
+          "text": "thousand",
+          "start": 15.2,
+          "end": 15.52
+        },
+        {
+          "text": "dollars.",
+          "start": 15.64,
+          "end": 16.8
+        }
+      ]
+    },
+    "deferred-revenue": {
+      "hash": "558f0f1782a2342c",
+      "normalized": true,
+      "duration": 28.23,
+      "cues": {
+        "cashFirst": 1.84,
+        "oct1": 3.72,
+        "collects": 6.24,
+        "unearned": 10.68,
+        "dec31": 14.32,
+        "threeMonths": 15.76,
+        "math": 18.4,
+        "debit": 22.72,
+        "credit": 24.56,
+        "twelveMonth": 8.72
+      },
+      "words": [
+        {
+          "text": "Now",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "the",
+          "start": 0.32,
+          "end": 0.4
+        },
+        {
+          "text": "deferrals,",
+          "start": 0.52,
+          "end": 1.44
+        },
+        {
+          "text": "where",
+          "start": 1.56,
+          "end": 1.68
+        },
+        {
+          "text": "cash",
+          "start": 1.84,
+          "end": 2
+        },
+        {
+          "text": "comes",
+          "start": 2.08,
+          "end": 2.32
+        },
+        {
+          "text": "first.",
+          "start": 2.4,
+          "end": 3.68
+        },
+        {
+          "text": "On",
+          "start": 3.72,
+          "end": 3.76
+        },
+        {
+          "text": "October",
+          "start": 3.84,
+          "end": 4.24
+        },
+        {
+          "text": "first,",
+          "start": 4.4,
+          "end": 5.12
+        },
+        {
+          "text": "Cub",
+          "start": 5.16,
+          "end": 5.36
+        },
+        {
+          "text": "Entertainment",
+          "start": 5.44,
+          "end": 6.08
+        },
+        {
+          "text": "collects",
+          "start": 6.24,
+          "end": 6.72
+        },
+        {
+          "text": "thirty-six",
+          "start": 6.76,
+          "end": 7.28
+        },
+        {
+          "text": "thousand",
+          "start": 7.44,
+          "end": 7.76
+        },
+        {
+          "text": "dollars",
+          "start": 7.84,
+          "end": 8.32
+        },
+        {
+          "text": "for",
+          "start": 8.4,
+          "end": 8.48
+        },
+        {
+          "text": "a",
+          "start": 8.56,
+          "end": 8.64
+        },
+        {
+          "text": "twelve-month",
+          "start": 8.72,
+          "end": 9.2
+        },
+        {
+          "text": "subscription,",
+          "start": 9.28,
+          "end": 10.28
+        },
+        {
+          "text": "and",
+          "start": 10.32,
+          "end": 10.4
+        },
+        {
+          "text": "records",
+          "start": 10.68,
+          "end": 10.96
+        },
+        {
+          "text": "unearned",
+          "start": 11.04,
+          "end": 11.44
+        },
+        {
+          "text": "revenue,",
+          "start": 11.52,
+          "end": 12.347
+        },
+        {
+          "text": "a",
+          "start": 12.373,
+          "end": 12.4
+        },
+        {
+          "text": "liability.",
+          "start": 12.48,
+          "end": 13.92
+        },
+        {
+          "text": "By",
+          "start": 14,
+          "end": 14.08
+        },
+        {
+          "text": "December",
+          "start": 14.32,
+          "end": 14.56
+        },
+        {
+          "text": "thirty-first,",
+          "start": 14.6,
+          "end": 15.72
+        },
+        {
+          "text": "three",
+          "start": 15.76,
+          "end": 16.08
+        },
+        {
+          "text": "of",
+          "start": 16.16,
+          "end": 16.24
+        },
+        {
+          "text": "the",
+          "start": 16.28,
+          "end": 16.32
+        },
+        {
+          "text": "twelve",
+          "start": 16.4,
+          "end": 16.72
+        },
+        {
+          "text": "months",
+          "start": 16.88,
+          "end": 17.04
+        },
+        {
+          "text": "are",
+          "start": 17.12,
+          "end": 17.28
+        },
+        {
+          "text": "earned.",
+          "start": 17.8,
+          "end": 18.36
+        },
+        {
+          "text": "Three",
+          "start": 18.4,
+          "end": 18.64
+        },
+        {
+          "text": "twelfths",
+          "start": 18.72,
+          "end": 19.2
+        },
+        {
+          "text": "of",
+          "start": 19.28,
+          "end": 19.36
+        },
+        {
+          "text": "thirty-six",
+          "start": 19.44,
+          "end": 19.92
+        },
+        {
+          "text": "thousand",
+          "start": 20,
+          "end": 20.56
+        },
+        {
+          "text": "is",
+          "start": 20.64,
+          "end": 20.8
+        },
+        {
+          "text": "nine",
+          "start": 20.88,
+          "end": 21.12
+        },
+        {
+          "text": "thousand,",
+          "start": 21.2,
+          "end": 22.12
+        },
+        {
+          "text": "so",
+          "start": 22.16,
+          "end": 22.32
+        },
+        {
+          "text": "Cub",
+          "start": 22.36,
+          "end": 22.64
+        },
+        {
+          "text": "debits",
+          "start": 22.72,
+          "end": 23.12
+        },
+        {
+          "text": "unearned",
+          "start": 23.2,
+          "end": 23.6
+        },
+        {
+          "text": "revenue",
+          "start": 23.68,
+          "end": 24.32
+        },
+        {
+          "text": "and",
+          "start": 24.4,
+          "end": 24.48
+        },
+        {
+          "text": "credits",
+          "start": 24.56,
+          "end": 24.96
+        },
+        {
+          "text": "subscription",
+          "start": 25.28,
+          "end": 25.6
+        },
+        {
+          "text": "revenue",
+          "start": 25.68,
+          "end": 26.16
+        },
+        {
+          "text": "for",
+          "start": 26.24,
+          "end": 26.32
+        },
+        {
+          "text": "nine",
+          "start": 26.4,
+          "end": 26.64
+        },
+        {
+          "text": "thousand",
+          "start": 26.72,
+          "end": 27.04
+        },
+        {
+          "text": "dollars.",
+          "start": 27.16,
+          "end": 28.32
+        }
+      ]
+    },
+    "deferred-expense": {
+      "hash": "292f4f0032a67c25",
+      "normalized": true,
+      "duration": 23.66,
+      "cues": {
+        "jul1": 2.72,
+        "pays": 4.8,
+        "prepaid": 9.04,
+        "dec31": 12.48,
+        "sixMonths": 13.92,
+        "amount": 16.4,
+        "debit": 19.6,
+        "credit": 21.44,
+        "oneYear": 7.04
+      },
+      "words": [
+        {
+          "text": "Deferred",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "expense",
+          "start": 0.4,
+          "end": 0.96
+        },
+        {
+          "text": "mirrors",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "text": "it.",
+          "start": 1.52,
+          "end": 2.64
+        },
+        {
+          "text": "On",
+          "start": 2.72,
+          "end": 2.8
+        },
+        {
+          "text": "July",
+          "start": 3,
+          "end": 3.2
+        },
+        {
+          "text": "first,",
+          "start": 3.28,
+          "end": 4.08
+        },
+        {
+          "text": "Bear",
+          "start": 4.16,
+          "end": 4.24
+        },
+        {
+          "text": "Co.",
+          "start": 4.32,
+          "end": 4.72
+        },
+        {
+          "text": "pays",
+          "start": 4.8,
+          "end": 5.12
+        },
+        {
+          "text": "twenty-four",
+          "start": 5.32,
+          "end": 5.76
+        },
+        {
+          "text": "thousand",
+          "start": 5.84,
+          "end": 6.16
+        },
+        {
+          "text": "dollars",
+          "start": 6.24,
+          "end": 6.72
+        },
+        {
+          "text": "for",
+          "start": 6.84,
+          "end": 6.96
+        },
+        {
+          "text": "one",
+          "start": 7.04,
+          "end": 7.2
+        },
+        {
+          "text": "year",
+          "start": 7.28,
+          "end": 7.44
+        },
+        {
+          "text": "of",
+          "start": 7.48,
+          "end": 7.52
+        },
+        {
+          "text": "insurance,",
+          "start": 7.6,
+          "end": 8.613
+        },
+        {
+          "text": "and",
+          "start": 8.667,
+          "end": 8.72
+        },
+        {
+          "text": "records",
+          "start": 9.04,
+          "end": 9.36
+        },
+        {
+          "text": "prepaid",
+          "start": 9.48,
+          "end": 9.84
+        },
+        {
+          "text": "insurance,",
+          "start": 10.32,
+          "end": 10.853
+        },
+        {
+          "text": "an",
+          "start": 10.907,
+          "end": 10.96
+        },
+        {
+          "text": "asset.",
+          "start": 11.04,
+          "end": 12.133
+        },
+        {
+          "text": "By",
+          "start": 12.187,
+          "end": 12.24
+        },
+        {
+          "text": "December",
+          "start": 12.48,
+          "end": 12.72
+        },
+        {
+          "text": "thirty-first,",
+          "start": 12.8,
+          "end": 13.88
+        },
+        {
+          "text": "six",
+          "start": 13.92,
+          "end": 14.16
+        },
+        {
+          "text": "months",
+          "start": 14.24,
+          "end": 14.4
+        },
+        {
+          "text": "of",
+          "start": 14.48,
+          "end": 14.56
+        },
+        {
+          "text": "coverage",
+          "start": 14.64,
+          "end": 15.04
+        },
+        {
+          "text": "have",
+          "start": 15.12,
+          "end": 15.2
+        },
+        {
+          "text": "expired.",
+          "start": 15.76,
+          "end": 16.36
+        },
+        {
+          "text": "That's",
+          "start": 16.4,
+          "end": 16.72
+        },
+        {
+          "text": "twelve",
+          "start": 16.8,
+          "end": 17.04
+        },
+        {
+          "text": "thousand",
+          "start": 17.12,
+          "end": 17.44
+        },
+        {
+          "text": "dollars,",
+          "start": 17.56,
+          "end": 18.48
+        },
+        {
+          "text": "so",
+          "start": 18.56,
+          "end": 18.72
+        },
+        {
+          "text": "Bear",
+          "start": 18.84,
+          "end": 18.96
+        },
+        {
+          "text": "Co.",
+          "start": 19.24,
+          "end": 19.52
+        },
+        {
+          "text": "debits",
+          "start": 19.6,
+          "end": 19.92
+        },
+        {
+          "text": "insurance",
+          "start": 20.16,
+          "end": 20.4
+        },
+        {
+          "text": "expense",
+          "start": 20.48,
+          "end": 21.2
+        },
+        {
+          "text": "and",
+          "start": 21.28,
+          "end": 21.36
+        },
+        {
+          "text": "credits",
+          "start": 21.44,
+          "end": 21.92
+        },
+        {
+          "text": "prepaid",
+          "start": 22.04,
+          "end": 22.4
+        },
+        {
+          "text": "insurance.",
+          "start": 23.04,
+          "end": 23.76
+        }
+      ]
+    },
+    "summary": {
+      "hash": "d7e95774c3df9aa2",
+      "normalized": true,
+      "duration": 18.39,
+      "cues": {
+        "four": 0.56,
+        "accrual": 2.8,
+        "receivable": 6.133,
+        "payable": 7.2,
+        "deferral": 8.373,
+        "unearned": 12,
+        "prepaid": 13.28,
+        "either": 14.88
+      },
+      "words": [
+        {
+          "text": "Here",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "are",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "all",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "text": "four",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "text": "side",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "text": "by",
+          "start": 1.64,
+          "end": 1.76
+        },
+        {
+          "text": "side.",
+          "start": 2.24,
+          "end": 2.76
+        },
+        {
+          "text": "An",
+          "start": 2.8,
+          "end": 2.88
+        },
+        {
+          "text": "accrual",
+          "start": 2.96,
+          "end": 3.52
+        },
+        {
+          "text": "adds",
+          "start": 3.68,
+          "end": 3.84
+        },
+        {
+          "text": "something",
+          "start": 3.92,
+          "end": 4.32
+        },
+        {
+          "text": "new",
+          "start": 4.4,
+          "end": 4.56
+        },
+        {
+          "text": "to",
+          "start": 4.64,
+          "end": 4.72
+        },
+        {
+          "text": "the",
+          "start": 4.76,
+          "end": 4.8
+        },
+        {
+          "text": "balance",
+          "start": 4.88,
+          "end": 5.2
+        },
+        {
+          "text": "sheet:",
+          "start": 5.28,
+          "end": 6.107
+        },
+        {
+          "text": "a",
+          "start": 6.133,
+          "end": 6.16
+        },
+        {
+          "text": "receivable",
+          "start": 6.32,
+          "end": 6.96
+        },
+        {
+          "text": "or",
+          "start": 7.04,
+          "end": 7.12
+        },
+        {
+          "text": "a",
+          "start": 7.2,
+          "end": 7.24
+        },
+        {
+          "text": "payable.",
+          "start": 7.28,
+          "end": 8.347
+        },
+        {
+          "text": "A",
+          "start": 8.373,
+          "end": 8.4
+        },
+        {
+          "text": "deferral",
+          "start": 8.56,
+          "end": 9.12
+        },
+        {
+          "text": "uses",
+          "start": 9.28,
+          "end": 9.6
+        },
+        {
+          "text": "up",
+          "start": 9.68,
+          "end": 9.84
+        },
+        {
+          "text": "something",
+          "start": 9.92,
+          "end": 10.24
+        },
+        {
+          "text": "that's",
+          "start": 10.32,
+          "end": 10.56
+        },
+        {
+          "text": "already",
+          "start": 10.64,
+          "end": 11.04
+        },
+        {
+          "text": "there:",
+          "start": 11.48,
+          "end": 11.96
+        },
+        {
+          "text": "unearned",
+          "start": 12,
+          "end": 12.4
+        },
+        {
+          "text": "revenue",
+          "start": 12.48,
+          "end": 13.04
+        },
+        {
+          "text": "or",
+          "start": 13.12,
+          "end": 13.2
+        },
+        {
+          "text": "a",
+          "start": 13.28,
+          "end": 13.36
+        },
+        {
+          "text": "prepaid",
+          "start": 13.48,
+          "end": 13.84
+        },
+        {
+          "text": "asset.",
+          "start": 13.92,
+          "end": 14.84
+        },
+        {
+          "text": "Either",
+          "start": 14.88,
+          "end": 15.12
+        },
+        {
+          "text": "way,",
+          "start": 15.2,
+          "end": 15.8
+        },
+        {
+          "text": "revenue",
+          "start": 15.84,
+          "end": 16.32
+        },
+        {
+          "text": "or",
+          "start": 16.36,
+          "end": 16.4
+        },
+        {
+          "text": "expense",
+          "start": 16.48,
+          "end": 17.12
+        },
+        {
+          "text": "increases.",
+          "start": 17.2,
+          "end": 18.48
+        }
+      ]
+    },
+    "missed": {
+      "hash": "ac1d3066629b0a75",
+      "normalized": true,
+      "duration": 22.15,
+      "cues": {
+        "both": 4.24,
+        "skips": 7.52,
+        "prepaid": 9.96,
+        "expense": 14.16,
+        "income": 18.32,
+        "missing": 3.28,
+        "suppose": 6.08,
+        "over1": 11.28,
+        "tw1": 12.24,
+        "under": 15.6,
+        "tw2": 16.48,
+        "over2": 19.68,
+        "tw3": 20.6
+      },
+      "words": [
+        {
+          "text": "Because",
+          "start": 0,
+          "end": 0.48
+        },
+        {
+          "text": "every",
+          "start": 0.56,
+          "end": 0.8
+        },
+        {
+          "text": "adjustment",
+          "start": 1,
+          "end": 1.44
+        },
+        {
+          "text": "touches",
+          "start": 1.52,
+          "end": 1.92
+        },
+        {
+          "text": "both",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "text": "statements,",
+          "start": 2.32,
+          "end": 3.24
+        },
+        {
+          "text": "missing",
+          "start": 3.28,
+          "end": 3.68
+        },
+        {
+          "text": "one",
+          "start": 3.76,
+          "end": 4.16
+        },
+        {
+          "text": "misstates",
+          "start": 4.24,
+          "end": 4.8
+        },
+        {
+          "text": "both.",
+          "start": 4.88,
+          "end": 6.04
+        },
+        {
+          "text": "Suppose",
+          "start": 6.08,
+          "end": 6.56
+        },
+        {
+          "text": "Bear",
+          "start": 6.64,
+          "end": 6.88
+        },
+        {
+          "text": "Co.",
+          "start": 7.16,
+          "end": 7.44
+        },
+        {
+          "text": "skips",
+          "start": 7.52,
+          "end": 7.84
+        },
+        {
+          "text": "its",
+          "start": 7.92,
+          "end": 8
+        },
+        {
+          "text": "insurance",
+          "start": 8.24,
+          "end": 8.48
+        },
+        {
+          "text": "adjustment.",
+          "start": 8.68,
+          "end": 9.84
+        },
+        {
+          "text": "Prepaid",
+          "start": 9.96,
+          "end": 10.24
+        },
+        {
+          "text": "insurance",
+          "start": 10.32,
+          "end": 10.96
+        },
+        {
+          "text": "is",
+          "start": 11.08,
+          "end": 11.2
+        },
+        {
+          "text": "overstated",
+          "start": 11.28,
+          "end": 11.92
+        },
+        {
+          "text": "by",
+          "start": 12,
+          "end": 12.16
+        },
+        {
+          "text": "twelve",
+          "start": 12.24,
+          "end": 12.56
+        },
+        {
+          "text": "thousand",
+          "start": 12.64,
+          "end": 12.96
+        },
+        {
+          "text": "dollars.",
+          "start": 13.08,
+          "end": 14.12
+        },
+        {
+          "text": "Insurance",
+          "start": 14.16,
+          "end": 14.64
+        },
+        {
+          "text": "expense",
+          "start": 14.72,
+          "end": 15.28
+        },
+        {
+          "text": "is",
+          "start": 15.4,
+          "end": 15.52
+        },
+        {
+          "text": "understated",
+          "start": 15.6,
+          "end": 16.24
+        },
+        {
+          "text": "by",
+          "start": 16.32,
+          "end": 16.4
+        },
+        {
+          "text": "twelve",
+          "start": 16.48,
+          "end": 16.72
+        },
+        {
+          "text": "thousand.",
+          "start": 16.8,
+          "end": 17.92
+        },
+        {
+          "text": "So",
+          "start": 18.04,
+          "end": 18.16
+        },
+        {
+          "text": "pretax",
+          "start": 18.32,
+          "end": 18.72
+        },
+        {
+          "text": "income",
+          "start": 18.8,
+          "end": 19.28
+        },
+        {
+          "text": "is",
+          "start": 19.36,
+          "end": 19.6
+        },
+        {
+          "text": "overstated",
+          "start": 19.68,
+          "end": 20.32
+        },
+        {
+          "text": "by",
+          "start": 20.4,
+          "end": 20.56
+        },
+        {
+          "text": "twelve",
+          "start": 20.6,
+          "end": 20.8
+        },
+        {
+          "text": "thousand.",
+          "start": 20.88,
+          "end": 22.16
+        }
+      ]
+    },
+    "correcting": {
+      "hash": "026406eb8635ed5d",
+      "normalized": true,
+      "duration": 23.51,
+      "cues": {
+        "confuse": 1.04,
+        "adjusting": 5.28,
+        "correcting": 8.347,
+        "example": 11.36,
+        "cash": 15.2,
+        "accounts": 16.92,
+        "dont": 21.44,
+        "wrong": 12.68,
+        "orTwo": 19.04
+      },
+      "words": [
+        {
+          "text": "Finally,",
+          "start": 0,
+          "end": 0.96
+        },
+        {
+          "text": "don't",
+          "start": 1.04,
+          "end": 1.28
+        },
+        {
+          "text": "confuse",
+          "start": 1.44,
+          "end": 1.84
+        },
+        {
+          "text": "adjusting",
+          "start": 2.08,
+          "end": 2.48
+        },
+        {
+          "text": "entries",
+          "start": 2.56,
+          "end": 3.12
+        },
+        {
+          "text": "with",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "text": "correcting",
+          "start": 3.6,
+          "end": 3.92
+        },
+        {
+          "text": "entries.",
+          "start": 4,
+          "end": 5.24
+        },
+        {
+          "text": "An",
+          "start": 5.28,
+          "end": 5.36
+        },
+        {
+          "text": "adjusting",
+          "start": 5.44,
+          "end": 6
+        },
+        {
+          "text": "entry",
+          "start": 6.24,
+          "end": 6.48
+        },
+        {
+          "text": "updates",
+          "start": 6.56,
+          "end": 7.04
+        },
+        {
+          "text": "timing.",
+          "start": 7.12,
+          "end": 8.293
+        },
+        {
+          "text": "A",
+          "start": 8.347,
+          "end": 8.4
+        },
+        {
+          "text": "correcting",
+          "start": 8.48,
+          "end": 8.96
+        },
+        {
+          "text": "entry",
+          "start": 9.04,
+          "end": 9.52
+        },
+        {
+          "text": "fixes",
+          "start": 9.64,
+          "end": 9.84
+        },
+        {
+          "text": "an",
+          "start": 9.92,
+          "end": 10.08
+        },
+        {
+          "text": "error,",
+          "start": 10.16,
+          "end": 10.92
+        },
+        {
+          "text": "such",
+          "start": 10.96,
+          "end": 11.12
+        },
+        {
+          "text": "as",
+          "start": 11.16,
+          "end": 11.2
+        },
+        {
+          "text": "a",
+          "start": 11.36,
+          "end": 11.4
+        },
+        {
+          "text": "payment",
+          "start": 11.44,
+          "end": 11.84
+        },
+        {
+          "text": "posted",
+          "start": 11.92,
+          "end": 12.24
+        },
+        {
+          "text": "to",
+          "start": 12.32,
+          "end": 12.4
+        },
+        {
+          "text": "the",
+          "start": 12.48,
+          "end": 12.56
+        },
+        {
+          "text": "wrong",
+          "start": 12.68,
+          "end": 12.8
+        },
+        {
+          "text": "account.",
+          "start": 13.4,
+          "end": 14.08
+        },
+        {
+          "text": "Correcting",
+          "start": 14.28,
+          "end": 14.64
+        },
+        {
+          "text": "entries",
+          "start": 14.88,
+          "end": 15.12
+        },
+        {
+          "text": "may",
+          "start": 15.2,
+          "end": 15.36
+        },
+        {
+          "text": "involve",
+          "start": 15.48,
+          "end": 15.84
+        },
+        {
+          "text": "cash,",
+          "start": 16.24,
+          "end": 16.693
+        },
+        {
+          "text": "and",
+          "start": 16.747,
+          "end": 16.8
+        },
+        {
+          "text": "may",
+          "start": 16.92,
+          "end": 17.04
+        },
+        {
+          "text": "touch",
+          "start": 17.24,
+          "end": 17.44
+        },
+        {
+          "text": "two",
+          "start": 17.56,
+          "end": 17.68
+        },
+        {
+          "text": "balance",
+          "start": 17.76,
+          "end": 18.08
+        },
+        {
+          "text": "sheet",
+          "start": 18.16,
+          "end": 18.24
+        },
+        {
+          "text": "accounts",
+          "start": 18.32,
+          "end": 18.96
+        },
+        {
+          "text": "or",
+          "start": 19.04,
+          "end": 19.2
+        },
+        {
+          "text": "two",
+          "start": 19.28,
+          "end": 19.52
+        },
+        {
+          "text": "income",
+          "start": 19.6,
+          "end": 19.92
+        },
+        {
+          "text": "statement",
+          "start": 20,
+          "end": 20.24
+        },
+        {
+          "text": "accounts.",
+          "start": 20.32,
+          "end": 21.4
+        },
+        {
+          "text": "Adjusting",
+          "start": 21.44,
+          "end": 22
+        },
+        {
+          "text": "entries",
+          "start": 22.28,
+          "end": 22.56
+        },
+        {
+          "text": "don't.",
+          "start": 22.64,
+          "end": 23.6
+        }
+      ]
+    },
+    "close": {
+      "hash": "b888d2b938c941ba",
+      "normalized": true,
+      "duration": 13.11,
+      "cues": {
+        "ask": 2.8,
+        "question": 5.16,
+        "perf": 8.56,
+        "cash": 11.12
+      },
+      "words": [
+        {
+          "text": "So",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "when",
+          "start": 0.24,
+          "end": 0.4
+        },
+        {
+          "text": "you",
+          "start": 0.48,
+          "end": 0.56
+        },
+        {
+          "text": "see",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "text": "an",
+          "start": 0.8,
+          "end": 0.88
+        },
+        {
+          "text": "adjustment",
+          "start": 1.08,
+          "end": 1.52
+        },
+        {
+          "text": "on",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "the",
+          "start": 1.72,
+          "end": 1.76
+        },
+        {
+          "text": "exam,",
+          "start": 2.04,
+          "end": 2.72
+        },
+        {
+          "text": "ask",
+          "start": 2.8,
+          "end": 3.12
+        },
+        {
+          "text": "one",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "text": "question",
+          "start": 3.44,
+          "end": 3.92
+        },
+        {
+          "text": "first.",
+          "start": 4,
+          "end": 5.04
+        },
+        {
+          "text": "Did",
+          "start": 5.16,
+          "end": 5.28
+        },
+        {
+          "text": "cash",
+          "start": 5.56,
+          "end": 5.84
+        },
+        {
+          "text": "or",
+          "start": 5.92,
+          "end": 6
+        },
+        {
+          "text": "performance",
+          "start": 6.08,
+          "end": 6.72
+        },
+        {
+          "text": "come",
+          "start": 6.84,
+          "end": 6.96
+        },
+        {
+          "text": "first?",
+          "start": 7.04,
+          "end": 8.24
+        },
+        {
+          "text": "Performance",
+          "start": 8.56,
+          "end": 8.88
+        },
+        {
+          "text": "first:",
+          "start": 9.12,
+          "end": 9.76
+        },
+        {
+          "text": "accrue.",
+          "start": 9.88,
+          "end": 11.04
+        },
+        {
+          "text": "Cash",
+          "start": 11.12,
+          "end": 11.44
+        },
+        {
+          "text": "first:",
+          "start": 11.52,
+          "end": 12.4
+        },
+        {
+          "text": "defer.",
+          "start": 12.68,
+          "end": 13.2
+        }
+      ]
+    }
+  }
+}
